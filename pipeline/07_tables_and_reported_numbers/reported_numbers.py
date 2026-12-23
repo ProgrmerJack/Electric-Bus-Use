@@ -86,9 +86,6 @@ def share_with_interval(x):
 
 def abstract():
     p, state = load('since_purchase')['all_makers'], load('state_vehicles')['all']
-    registered = load('national_statistics')['united_states']['2025']['ratio']
-    odometers = load('finland_and_us_odometers')['united_states']['all makers']['same_agency']['ratio']
-    government = load('owners_in_new_york')['electric_over_other']['government']
     return [
         (
             f'have covered {percent(p["ratio"])}% (95% interval {percent(p["low"])}–{percent(p["high"])}%) of the '
@@ -96,18 +93,11 @@ def abstract():
             'since_purchase: all_makers',
         ),
         (
-            f'overstates the distance electrified, and the carbon avoided, {one(1 / p["ratio"])}-fold',
+            f'overstates the carbon avoided {one(1 / p["ratio"])}-fold',
             'since_purchase: all_makers; shortfall: carbon',
         ),
         (
-            f'on comparable measures US electric buses run {percent(odometers)}–{percent(registered)}% as far as '
-            'conventional ones',
-            'national_statistics: united_states; finland_and_us_odometers: united_states',
-        ),
-        (
-            f"The gap extends to California's electric state vehicles ({percent(state['ratio'])}%, {percent(state['low'])}–"
-            f"{percent(state['high'])}%), less clearly to New York's government cars ({percent(government['ratio'])}%, "
-            f'{percent(government["low"])}–{percent(government["high"])}%)',
+            f"California's electric state vehicles lag too ({percent(state['ratio'])}%), New York's less clearly",
             'state_vehicles: all; owners_in_new_york: electric_over_other',
         ),
     ]
@@ -162,8 +152,8 @@ def since_purchase():
             'shortfall: electric_buses_per_combustion_bus',
         ),
         (
-            f'The ratio lies between {two(min(by_build_year))} and {two(max(by_build_year))} in every build year, and later '
-            f'ones do somewhat better (+{change(trend)} {between(trend["low"] - 1, trend["high"] - 1, percent)}% a year)',
+            f'The ratio is {two(min(by_build_year))}–{two(max(by_build_year))} by build year, with later ones somewhat better '
+            f'(+{change(trend)} {between(trend["low"] - 1, trend["high"] - 1, percent)}% a year), but it has not risen since 2020',
             'since_purchase: by_build_year, change_in_ratio_per_later_build_year',
         ),
         (
@@ -215,6 +205,11 @@ def technologies():
     r = load('earlier_technologies')
     battery, pooled = r['battery_against_diesel'], r['pooled']
     highest = max(x['ratio'] for x in battery.values())
+
+    def a_year(sample):
+        x = load('age_and_experience')[sample]['yearly_change_in_ratio_ages_1_to_6']
+        return minus(f'{percent(x["ratio"] - 1)} {between(x["low"] - 1, x["high"] - 1, percent)}%')
+
     return [
         (
             f'Hybrid buses up to six years old ran {with_interval(pooled["hybrid_or_dual_fuel_2004_2012"])} of the '
@@ -234,6 +229,11 @@ def technologies():
             f'their ratio to diesel was {two(battery["2018"]["ratio"])} in 2018, {two(battery["2020"]["ratio"])} '
             f'in 2020 and {two(battery["2025"]["ratio"])} in 2025, and never above {two(highest)}',
             'earlier_technologies: battery_against_diesel',
+        ),
+        (
+            'Without Proterra the ratio to all combustion buses may be rising slowly, by '
+            f'{a_year("without_proterra")} a year since 2018, against {a_year("all_makers")} for all makers',
+            'age_and_experience: yearly_change_in_ratio_ages_1_to_6',
         ),
     ]
 
@@ -279,21 +279,31 @@ def other_countries():
             'national_statistics: norway_by_age; in_2025: on_european_basis',
         ),
         (
+            f'at equal age the ratio is {two(finnish["same_municipality"]["ratio"])} in Finland, '
+            f'{two(danish["scheduled_service_only"]["ratio"]["ratio"])} in Denmark and '
+            f'{two(israel["against_diesel"]["ratio"])} in Israel, against '
+            f'{two(us["all makers"]["same_agency"]["ratio"])} in the United States',
+            'finland_and_us_odometers; denmark_odometers; israel_odometers',
+        ),
+        (
             f'Electric city buses ran {with_interval(finnish["same_municipality"])} of the yearly distance of others with the '
-            'same years of service in the same municipality in Finland, and '
-            f'{with_interval(danish["scheduled_service_only"]["ratio"])} at the same age in Denmark, or '
-            f'{two(danish["all_route_licences"]["ratio"]["ratio"])} when buses also licensed for other use are included',
-            'finland_and_us_odometers: finland; denmark_odometers',
+            'same years of service in the same municipality',
+            'finland_and_us_odometers: finland',
         ),
         (
-            f'they ran {with_interval(israel["against_diesel"])} of the distance of diesel buses of the same '
-            f'operator and build year, and {with_interval(israel["built_since_2022_against_diesel"])} of it if built since 2022',
-            'israel_odometers',
-        ),
-        (
-            f'Measured as in Finland, US electric buses ran {with_interval(us["all makers"]["same_agency"])} of the distance '
-            'of others at the same agency',
+            f'there electric buses ran {with_interval(us["all makers"]["same_agency"])} of the distance of others at the same '
+            'agency',
             'finland_and_us_odometers: united_states',
+        ),
+        (
+            f'Electric buses ran {with_interval(danish["scheduled_service_only"]["ratio"])} of the distance of others at the same '
+            f'age, or {two(danish["all_route_licences"]["ratio"]["ratio"])} when buses also licensed for other use are included',
+            'denmark_odometers',
+        ),
+        (
+            f'They ran {with_interval(israel["against_diesel"])} of the distance of diesel buses of the same operator and build '
+            f'year, and {with_interval(israel["built_since_2022_against_diesel"])} of it if built since 2022',
+            'israel_odometers',
         ),
     ]
 
@@ -322,6 +332,7 @@ def where_the_distance_is_lost():
     gap = load('what_holds_the_gap')
     pooled, better, duties = gap['pooled']['all_fleets'], gap['pooled']['better_used'], gap['by_length_of_duties']
     dutch = load('netherlands_bus_days')['all_operators']['battery']
+    rotterdam = load('netherlands_bus_days')['rotterdam_battery_against_hybrid']
     others = [fleet for fleet in fleets if fleet not in NOT_AWAY]
 
     def distance(some):
@@ -356,8 +367,10 @@ def where_the_distance_is_lost():
         ),
         (
             f'{thousands(dutch["buses"])} electric buses of two makers were in service on '
-            f'{percent(dutch["days_in_service"]["value"])}% of bus-days',
-            'netherlands_bus_days: all_operators.battery',
+            f'{percent(dutch["days_in_service"]["value"])}% of bus-days, and in Rotterdam they were out nearly as often and as long '
+            f'as hybrids of the same maker, on {with_interval(rotterdam["days_in_service"])} of the days and for '
+            f'{with_interval(rotterdam["hours_on_such_days"])} of the hours, though at lower speed',
+            'netherlands_bus_days: all_operators.battery, rotterdam_battery_against_hybrid',
         ),
         (
             f'the ratio is {two(duties["short"]["ratio"])}, {two(duties["middling"]["ratio"])} and '
@@ -572,8 +585,7 @@ def after_the_maker_fails():
 
     return [
         (
-            f'Proterra had built {percent(p["share_of_battery_buses"]["2023"])}% of the battery-electric buses in '
-            'service',
+            f'It had built {percent(p["share_of_battery_buses"]["2023"])}% of the battery-electric buses in service',
             'proterra: share_of_battery_buses',
         ),
         (
@@ -790,12 +802,13 @@ def discussion():
         ),
         (f'equal to {million(s["gallons_not_saved"])} million gallons of diesel', 'shortfall: gallons_not_saved'),
         (
-            'At their average since purchase, electric buses would need '
-            f'{thousands(s["years_to_500000_miles"]["electric"])} years to run that far',
+            'At their averages since purchase, electric buses would need '
+            f'{thousands(s["years_to_500000_miles"]["electric"])} years to run that far, combustion buses '
+            f'{thousands(s["years_to_500000_miles"]["combustion"])}',
             'shortfall: years_to_500000_miles',
         ),
         (
-            f'electric buses are few: in 2025 they were {one(100 * filed["buses"])}% of full-size buses and ran '
+            f'In 2025 electric buses were {one(100 * filed["buses"])}% of US full-size buses but ran '
             f'{one(100 * filed["miles"])}% of the miles',
             'shortfall: fleet_to_replace_in_2025',
         ),
@@ -893,7 +906,8 @@ def table_1():
         (
             f'{two(load("since_purchase")["without_proterra"]["ratio"])} since purchase without Proterra; BYD '
             f'{two(odometers["finland"]["by_maker"]["BYD"]["ratio"])} in Finland, {two(danish["ratio"])} in Denmark, '
-            f'{two(odometers["united_states"]["BYD"]["against_all_transit_buses"]["ratio"])} in the United States',
+            f'{two(odometers["united_states"]["BYD"]["against_all_transit_buses"]["ratio"])} in the United States, against '
+            'all buses of the same age',
             'since_purchase, finland_and_us_odometers, denmark_odometers',
         ),
         (
@@ -1259,6 +1273,7 @@ def claims():
     km = {c: statistics[c]['2025'] for c in ('netherlands', 'sweden', 'united_states')}
     peak = {name: x['at_the_same_agency'] for name, x in load('need_for_electric_buses')['by_cover_of_peak'].items()}
     tonnes = s['carbon']['average_grid']['tonnes_a_year']
+    battery, built = load('earlier_technologies')['battery_against_diesel'], load('since_purchase')['by_build_year']
     return [
         (
             'none of the subgroups in Fig. 1b comes near parity',
@@ -1276,7 +1291,7 @@ def claims():
             'national_statistics, finland_and_us_odometers, denmark_odometers, israel_odometers',
         ),
         (
-            'Electric buses run further where agencies need them',
+            'Across agencies, electric buses run further where combustion buses cannot cover the peak',
             peak['not_covered']['low'] > max(x['high'] for name, x in peak.items() if name != 'not_covered'),
             'need_for_electric_buses: by_cover_of_peak',
         ),
@@ -1294,11 +1309,6 @@ def claims():
             'Without these agencies the ratio since purchase stays at 0.38',
             two(load('since_purchase')['service_returns']['since_purchase_without_them']['ratio']) == '0.38',
             'since_purchase: service_returns',
-        ),
-        (
-            'those of seven other countries at least 70%',
-            min(ratios_abroad()) >= 0.70,
-            'national_statistics, finland_and_us_odometers, denmark_odometers, israel_odometers',
         ),
         (
             'Most private ones in New York are Teslas, which run further than other makes',
@@ -1334,9 +1344,8 @@ def claims():
             'state_fleet_log: share_without_mileage',
         ),
         (
-            'long absences and shorter working days each make up about two-fifths of it',
-            all(0.35 < pooled[part]['share'] < 0.45 for part in ('long_absences', 'shorter_hours'))
-            and pooled['range_if_days_are_cut']['low'] > 0,
+            'In eight US cities most of the loss lies in long absences and shorter days',
+            pooled['long_absences']['share'] + pooled['shorter_hours']['share'] > 0.5,
             'what_holds_the_gap: pooled',
         ),
         (
@@ -1379,9 +1388,10 @@ def claims():
             'duties: if_duties_were_traded',
         ),
         (
-            'shorter days mostly reflect lighter duties, not duties cut short',
-            known['pooled']['by_all_buses_that_day']['each_fleet_alike']['duties_given']['low'] > 0.5,
-            'duties: pooled',
+            'shorter days mostly reflect lighter duties; range explains only part of the loss',
+            known['pooled']['by_all_buses_that_day']['each_fleet_alike']['duties_given']['low'] > 0.5
+            and pooled['range_if_duties_cannot_be_split']['high'] < 1,
+            'duties: pooled; what_holds_the_gap: pooled',
         ),
         (
             'Three of six versions of this test set Proterra apart; the other three, among them the two limited to ages seen '
@@ -1402,11 +1412,16 @@ def claims():
             'in_2025: agency_by_agency',
         ),
         (
-            'Most of the loss lies in long absences and in shorter days; the shorter days mostly reflect the lighter work that '
-            'electric buses are given',
+            'In eight US cities most of the loss lies in long absences and in shorter days, and the shorter days mostly reflect '
+            'lighter work',
             pooled['long_absences']['share'] + pooled['shorter_hours']['share'] > 0.5
             and known['pooled']['by_all_buses_that_day']['each_fleet_alike']['duties_given']['low'] > 0.5,
             'what_holds_the_gap: pooled; duties: pooled',
+        ),
+        (
+            'an electric bus in seven other countries does 1.7 to 2.5 times the work of a US one',
+            (one(min(against_us)), one(max(against_us))) == ('1.7', '2.5'),
+            'national_statistics, finland_and_us_odometers, denmark_odometers, israel_odometers',
         ),
         (
             'electric ones run 1.7 to 2.5 times as far in seven other countries as in the United States',
@@ -1426,10 +1441,24 @@ def claims():
             'national_statistics: netherlands, sweden, united_states',
         ),
         (
-            'and the carbon avoided',
+            'overstates the carbon avoided',
             abs(tonnes['at_combustion_distance'] / tonnes['at_own_distance'] - s['electric_buses_per_combustion_bus'])
             < 0.01,
             'shortfall: carbon, electric_buses_per_combustion_bus',
+        ),
+        (
+            'gap has not narrowed since 2020',
+            battery['2025']['ratio'] <= battery['2020']['ratio']
+            and max(battery[str(year)]['ratio'] for year in range(2021, 2026)) < battery['2020']['ratio'] + 0.02
+            and max(built['2021']['ratio'], built['2022']['ratio']) < built['2020']['ratio']
+            and statistics['united_states']['2025']['ratio'] <= statistics['united_states']['2020']['ratio'],
+            'earlier_technologies: battery_against_diesel; since_purchase: by_build_year; national_statistics: united_states',
+        ),
+        (
+            'hybrid buses showed almost none when new',
+            technologies_['hybrid_or_dual_fuel_2004_2012']['ratio'] > 0.95
+            and technologies_['hybrid_or_dual_fuel_2004_2012']['high'] > 1,
+            'earlier_technologies: pooled',
         ),
         (
             'Two links account for most of the gap',
@@ -1466,7 +1495,7 @@ def claims():
             'bus_positions',
         ),
         (
-            'Within agencies we find no such link over four years',
+            'within agencies over four years we find no such link',
             within['low'] < 1 < within['high'],
             'need_for_electric_buses',
         ),
@@ -1474,13 +1503,6 @@ def claims():
             'Five makers of diesel and gas buses closed, were sold or announced their exit without such a break',
             five['low'] > 0.85,
             'other_makers: together_each_agency_alike',
-        ),
-        (
-            'hybrids with drives by ISE, a supplier bankrupt in 2010, ran less, though only nine agencies have them; and Dutch '
-            'hydrogen buses by Van Hool, bankrupt in 2024, on the whole went out as often as before',
-            load('ise_drives')['model']['each_agency_alike']['high'] < 1
-            and load('dutch_makers')['van_hool']['out_by_noon']['ratio'] > 1,
-            'ise_drives: model; dutch_makers: van_hool',
         ),
         (
             'without its buses the ratio since purchase is still 0.46',
