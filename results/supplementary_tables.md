@@ -262,7 +262,26 @@ Distance per bus owned is the share of days outside long absences (14 days or mo
 
 Six days read from morning to night: 2025-03-06, 2025-07-12, 2025-11-17, 2026-03-25, 2026-07-31, 2026-12-06. In service on a day means 30 minutes or more of messages. A block of bus numbers counts from the day on which half of it has appeared to the last on which a quarter of it is out; buses of the block that stay in count as days without service. If blocks of electric buses that have gone from service were counted as idle, the share of days for all battery-electric buses would be 74%. In Rotterdam, lower speed accounts for 73% of the gap in distance.
 
-## Supplementary Table 13. Duties: are the days of electric buses shorter because of the duties they are given?
+## Supplementary Table 13. One week in Israel and the same days in US cities
+
+| Buses | Electric and other buses | In service on a working day | Hours on such a day | Out on none of six days |
+|---|---|---|---|---|
+| Chicago | 23 and 522 | 27% / 92% | 8.9 / 11.4 | 64% / 3% |
+| New York, 40 ft | 60 and 835 | 56% / 86% | 7.3 / 11.1 | 30% / 7% |
+| New York, 60 ft | 15 and 161 | 46% / 83% | 5.3 / 11.3 | 42% / 8% |
+| San Francisco | 12 and 200 | 25% / 70% | 10.4 / 13.0 | 48% / 14% |
+| Boston, 60 ft | 5 and 89 | 21% / 64% | 3.6 / 10.2 | 68% / 22% |
+| Oakland | 28 and 135 | 63% / 86% | 11.3 / 12.2 | 29% / 4% |
+| Santa Monica | 33 and 38 | 82% / 79% | 8.7 / 12.7 | 6% / 8% |
+| Seattle, 40 ft | 88 and 195 | 53% / 79% | 7.2 / 8.7 | 30% / 8% |
+| Seattle, 60 ft | 20 and 83 | 23% / 72% | 2.6 / 9.3 | 71% / 9% |
+| Madison, 60 ft | 62 and 42 | 72% / 74% | 8.9 / 12.2 | 17% / 17% |
+| Ten US fleets, mean | – | 47% / 78% | 7.4 / 11.2 | 41% / 10% |
+| Israel, city buses built since 2022 | 1,430 and 1,220 | 87% / 84% | 9.1 / 9.6 | 6% / 9% |
+
+Electric / other buses. In service means 30 minutes or more on trips. United States: weekdays of the windows of Supplementary Tables 9 and 10; the last column takes all spells of six days that begin on a Thursday. Israel: every city bus of the country built in 2022–2025 at an operator with electric and diesel buses of the same build year, read every ten minutes from 2026-12-17 to 2026-12-22: four working days (Sunday to Thursday), a Friday and a Saturday; diesel buses are weighted to the operators and build years of the electric ones. Electric over other buses, each US fleet alike and with an interval from leaving out one city at a time: days 0.54 [0.39, 0.75], hours 0.61 [0.48, 0.78]. In Israel, compared within operator, build year and size with intervals clustered by 12 operators: days 0.99 [0.93, 1.05], hours 0.89 [0.83, 0.95], speed 0.97 [0.93, 1.01], distance 0.85 [0.82, 0.89]; the odometers of the same build years give 0.83 [0.80, 0.87]. Days, hours and distance within clusters of lines: 0.99 [0.94, 1.05], 0.89 [0.83, 0.95] and 0.87 [0.85, 0.89]; against diesel and gas buses: 1.01 [0.96, 1.07], 0.91 [0.85, 0.97] and 0.93 [0.85, 1.00]; built since 2018: 0.91 [0.78, 1.07], 0.88 [0.83, 0.93] and 0.80 [0.72, 0.89]. Days in service with a break of two hours or more: electric 22%, diesel 18%.
+
+## Supplementary Table 14. Duties: are the days of electric buses shorter because of the duties they are given?
 
 | Fleet | Buses, days read | Hours a day | Duties a day | Hours held | Done, up to 9 h | Done, over 9 h | Due to the duties given | Miles, ratio now | Trade, 1 in 4 | Trade, 1 in 20 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -278,7 +297,7 @@ Six days read from morning to night: 2025-03-06, 2025-07-12, 2025-11-17, 2026-03
 
 Electric / comparison buses: number seen in service, hours on a day in service, duties begun a day, hours that a duty holds, share finished of duties that hold up to nine hours and of longer ones; then the part of the shorter hours that lies in the duties given. A duty is what one vehicle is meant to do between leaving the depot and coming back. Days read: every 10th day from 2023 on in Chicago; in Boston the sampled days of 2024 and 2025 on which an electric bus went out; every eighth day of autumn 2026 in New York, Oakland and Seattle; 6 to 20 December 2026 in Madison. The first bus seen on a duty has begun it, and has finished it if it was still on it half an hour before the end by the timetable (in Chicago and Boston, before the last report of any bus on it). A duty holds what all buses together ran on it that day. Hours on a day in service are the hours held by the duties begun that day times what comes of them, so the two parts add up in logs. Intervals from resampling buses; for all fleets from leaving out one city at a time. With each electric bus alike the part is 89 [76, 102]%; with what the timetable gives a duty (in Chicago and Boston, the median of like days) it is 86 [64, 108]%. The means of duties finished are over the six fleets with at least five long duties of electric buses; without New York, 60 ft, which has 8 of them, those of long duties are 68% / 85%. Last columns: miles on a day in service over those of the comparison buses, now and if duties were traded. Every electric bus that went out may take one duty of a comparison bus that brings it more miles, within the miles and the hours that its series exceeds in one outing on one day in four or in twenty; the duty counts for the part that electric buses run of duties of that length. That would close 12 [3, 21]% and 30 [15, 45]% of the shortfall in miles, or 6 [1, 12]% and 16 [10, 23]% with duties only on routes that electric buses of the fleet served on the days read. Santa Monica's timetable leaves the duty blank, and for San Francisco no timetable of the days read was found.
 
-## Supplementary Table 14. Distance by electric share of the fleet and by need, 2022–2025
+## Supplementary Table 15. Distance by electric share of the fleet and by need, 2022–2025
 
 | Group | Against the national combustion average | Same, without Proterra | Same, without Antelope Valley | Against combustion buses at the same agency | Share of all battery buses, 2025 |
 |---|---|---|---|---|---|
@@ -293,7 +312,7 @@ Electric / comparison buses: number seen in service, hours on a day in service, 
 
 Number of agencies in round brackets. Effect of ten more points of electric share within the same agency, 2018–2025: a factor of 1.16 [1.06, 1.28] comparing all buses, 1.20 [1.04, 1.38] following the same buses, 1.18 [1.08, 1.30] following the same buses with every agency weighted alike, 1.06 [0.97, 1.15] following the same buses without Proterra. With this year's and next year's share together: 1.09 [0.99, 1.19] and 1.06 [0.94, 1.18], so the direction of the link is open. Need: the ratio where combustion buses do not cover the peak is 1.71 [1.29, 2.27] times that where they cover it with 20% to spare; within agencies over time each tenth of the peak less covered by combustion buses changes it by 1.00 [0.95, 1.05]. By number of electric buses owned: 1–5, 0.30 [0.26, 0.35]; 6–15, 0.36 [0.30, 0.42]; 16–40, 0.39 [0.34, 0.45]; 41 or more, 0.50 [0.30, 0.83]. Antelope Valley's electric buses up to six years old ran 37,865 miles a year in 2022–2025, its own combustion buses of that age 54,801 in 2015–2019 (ratio 0.69). In 2024 it leased 25 diesel coaches, "to temporarily replace" its electric coaches, which ran 139,576 miles.
 
-## Supplementary Table 15. Electric buses at agencies whose combustion buses cover the peak with 20% to spare
+## Supplementary Table 16. Electric buses at agencies whose combustion buses cover the peak with 20% to spare
 
 | Year | Electric buses | Share, peak of the same year | Share, peak of 2019 | Vehicles needed at peak, all agencies |
 |---|---|---|---|---|
@@ -309,7 +328,7 @@ Number of agencies in round brackets. Effect of ten more points of electric shar
 
 At agencies with electric buses in 2025, both the peak and the number of combustion buses had fallen to 0.89 and 0.91 of their 2019 level.
 
-## Supplementary Table 16. Combustion buses leaving the fleet for each battery bus joining, 2018 to 2025
+## Supplementary Table 17. Combustion buses leaving the fleet for each battery bus joining, 2018 to 2025
 
 | Specification | Estimate [95% interval] |
 |---|---|
@@ -320,7 +339,7 @@ At agencies with electric buses in 2025, both the peak and the number of combust
 
 435 agencies with at least ten full-size buses in 2018, of which 176 own battery buses. One is full replacement. The elasticity of battery-bus miles to combustion-bus miles across agencies is 0.59 [0.03, 1.16], where 0 is a fixed ceiling set by range and 1 is proportional use: too wide an interval to tell the two apart. Supplementary Table 11 gives a closer test.
 
-## Supplementary Table 17. Buses described as out of service in agencies' notes to the federal inventory, by edition
+## Supplementary Table 18. Buses described as out of service in agencies' notes to the federal inventory, by edition
 
 |  | 2021 | 2022 | 2023 | 2024 | 2025 |
 |---|---|---|---|---|---|
@@ -340,7 +359,7 @@ At agencies with electric buses in 2025, both the peak and the number of combust
 
 Full-size buses. A fleet listed as active counts when its note says that it is out of service. Makers in 2025: parts or support missing, Proterra 36, New Flyer 3, maker not given 13 (Park City, which names "the vendor's bankruptcy"); fault or major repair, Proterra 19 of 22; recall, Proterra 3 and New Flyer 3; waiting for leave, all Proterra. Three more Proterra buses were used less for want of parts. Notes may be carried over from one edition to the next. The coded notes and their full text are deposited as agency_notes_on_electric_buses.csv. Boston's note names buses 1296, 1297 and 1299 as waiting for parts; from 1 February to 31 May 2025 they spent 77, 87 and 120 of 120 days in long absences, and buses 1295 and 1298, not named, 120 and 14.
 
-## Supplementary Table 18. Why planned bus-days were lost: logs of seven evaluated fleets added up, and readiness in Oakland
+## Supplementary Table 19. Why planned bus-days were lost: logs of seven evaluated fleets added up, and readiness in Oakland
 
 | Cause | Battery-electric buses | Diesel, gas and hybrid buses |
 |---|---|---|
@@ -356,7 +375,7 @@ Full-size buses. A fleet listed as active counts when its note says that it is o
 
 Bus-days, with the share of planned bus-days. Sources: Foothill Transit, Pomona (NREL/TP-5400-80022, Table 5); Foothill Transit, 40 ft depot buses (same report, Table 18); Duluth Transit (NREL/TP-5400-83038, Table 5); Long Beach Transit (NREL/TP-5400-75582); County Connection (NREL/TP-5400-72864, Table 2-5); King County Metro (FTA Report 0118, Table 3-4), against ten hybrids. Repair after accidents is not counted by the evaluators. General bus maintenance holds everything outside the other classes. Proterra buses supply 86% of the electric bus-days. Share of the gap in monthly miles that lost days explain, and lower average speed where given: Pomona, 35 ft fast-charge (Proterra) 17% and 57%; Pomona, 40 ft fast-charge (Proterra) 20% and 48%; Arcadia, 40 ft depot-charge (Proterra) 30% and −48%; Duluth (Proterra) 41%; Long Beach (BYD) 19%; County Connection (Gillig) 19% and 122%; King County (Proterra), against hybrids 26% and 6%. The evaluators call the lower mileage a result of the planned operation of the fleets at Pomona, Long Beach, County Connection and King County. There the electric buses ran 1.20 times as far as three diesel buses, which were used on one route on weekdays only. In Oakland in 2025 (AC Transit, *Zero Emission Program Annual Progress Report*, 24 June 2026) diesel buses were ready 89% of the time and ran 52,719 miles each, battery-electric buses were ready 65% of the time and ran 15,926 miles each, and hydrogen buses were ready 57% of the time and ran 27,508 miles each. Lack of readiness explains 26% of the gap to diesel buses for battery-electric and 68% for hydrogen buses.
 
-## Supplementary Table 19. Proterra: distance in 2024–2025 against 2021–2023, relative to other battery buses
+## Supplementary Table 20. Proterra: distance in 2024–2025 against 2021–2023, relative to other battery buses
 
 | Specification | Ratio [95% interval] |
 |---|---|
@@ -410,7 +429,7 @@ Bus-days, with the share of planned bus-days. Sources: Foothill Transit, Pomona 
 
 Los Angeles reports 72,618 miles per Proterra bus in 2025, after 19,600 to 23,600 in each of the three years before: about 19 hours of service a day at the average speed of the city's local buses, on 0.76 kWh a mile. The record is implausible, so the estimate without it is the one to read when buses are weighted alike. Without a model: at the median of 53 agencies with only Proterra electric buses, distance relative to the agency's combustion buses fell to 0.46 of its earlier level, against 1.05 at 66 agencies with only other makers (permutation p = 0.0001); it fell below half at 51% and 17%. The straight trend is fitted to the relative distance of Proterra's buses up to 2023 only: 0.96 [0.87, 1.06] a year from 2018, each agency alike.
 
-## Supplementary Table 20. Makers of diesel and gas buses that closed, were sold or announced their exit
+## Supplementary Table 21. Makers of diesel and gas buses that closed, were sold or announced their exit
 
 | Specification | Neoplan USA (2006) | Orion (2012) | NABI (2013) | Nova (2023) | ENC (2024) |
 |---|---|---|---|---|---|
@@ -427,7 +446,7 @@ Los Angeles reports 72,618 miles per Proterra bus in 2025, after 19,600 to 23,60
 
 First two available report years after the exit against the last three before. In one model with errors clustered by agency across exits, each agency weighted alike: all five 0.98 [0.90, 1.08]; the three earlier exits 1.00 [0.89, 1.12]; Nova and ENC 0.94 [0.84, 1.06]. Proterra's change over that of the five: 0.56 [0.41, 0.76]; over that of Nova and ENC: 0.59 [0.43, 0.80]. Four to seven years after, each agency alike, the three earlier exits together: 0.84 [0.69, 1.02]. Only agencies that held buses of the maker and of a comparison maker enter. Weighting each bus alike: the three earlier exits 1.06 [0.95, 1.18]; Nova and ENC 0.98 [0.87, 1.11].
 
-## Supplementary Table 21. Who went on supplying parts after a maker failed, closed or left, and what became of the use of its buses
+## Supplementary Table 22. Who went on supplying parts after a maker failed, closed or left, and what became of the use of its buses
 
 | Maker | Supply of parts afterwards | Change in use, relative to other makers' buses |
 |---|---|---|
@@ -441,9 +460,9 @@ First two available report years after the exit against the last three before. I
 | ISE, hybrid drives, bankrupt 2010 (l) | Not known | 0.38 [0.21, 0.71], unstable: 9 agencies |
 | Proterra, bankrupt 2023 | The buyer, Phoenix, took on some warranties (m); in the inventory of 2025 Racine writes that it "no longer maintains an inventory of parts" | 0.55 [0.42, 0.73] |
 
-United States: distance in the first two available report years after against the last three before, each agency weighted alike. Netherlands: days on which a bus is in service by noon, after against before. The table sets published statements beside estimates from Supplementary Tables 19, 20, 22 and 32. It was drawn up when the estimates were known, and nine cases are too few for a test. Sources: (a) Bus maker Neoplan to shut down Colorado plant, *Metro Magazine*, 16 November 2005. (b) Neopart purchased by Pinon LLC, *Metro Magazine*, 16 October 2007. (c) Daimler Buses reconfigures operations in North America, press release, PR Newswire, 25 April 2012. (d) New Flyer announces acquisition of aftermarket parts business from Daimler Buses North America, Torys LLP, March 2013. (e) New Flyer announces the acquisition of North American Bus Industries, *Mass Transit*, 21 June 2013. (f) Nova Bus to cease bus production in the U.S. in early 2025, *Mass Transit*, 22 June 2023. (g) Rev Group to close ENC by the end of 2024, *Mass Transit*, 29 January 2024. (h) Van Hool's take-over by VDL: only 250 Belgian jobs remain, *newmobility.news*, 12 June 2024. (i) VDL "has not taken over the warranty obligations on Van Hool buses and coaches already delivered", *Sustainable Bus*, 8 July 2024. (j) Rekeningen bevroren en orders geannuleerd: cruciale week voor busbouwer Ebusco, *NOS*, 21 October 2024. (k) Bussenbouwer Ebusco haalt 36 miljoen euro op en voorkomt faillissement, *NOS*, 20 November 2024. (l) ISE files for Chapter 11, *socalTECH*, 11 August 2010. (m) Federal Transit Administration, Dear Colleague letter, 16 December 2025. (n) ElDorado National California to restart bus production under new ownership, *Sustainable Bus*, 24 April 2025.
+United States: distance in the first two available report years after against the last three before, each agency weighted alike. Netherlands: days on which a bus is in service by noon, after against before. The table sets published statements beside estimates from Supplementary Tables 20, 21, 23 and 33. It was drawn up when the estimates were known, and nine cases are too few for a test. Sources: (a) Bus maker Neoplan to shut down Colorado plant, *Metro Magazine*, 16 November 2005. (b) Neopart purchased by Pinon LLC, *Metro Magazine*, 16 October 2007. (c) Daimler Buses reconfigures operations in North America, press release, PR Newswire, 25 April 2012. (d) New Flyer announces acquisition of aftermarket parts business from Daimler Buses North America, Torys LLP, March 2013. (e) New Flyer announces the acquisition of North American Bus Industries, *Mass Transit*, 21 June 2013. (f) Nova Bus to cease bus production in the U.S. in early 2025, *Mass Transit*, 22 June 2023. (g) Rev Group to close ENC by the end of 2024, *Mass Transit*, 29 January 2024. (h) Van Hool's take-over by VDL: only 250 Belgian jobs remain, *newmobility.news*, 12 June 2024. (i) VDL "has not taken over the warranty obligations on Van Hool buses and coaches already delivered", *Sustainable Bus*, 8 July 2024. (j) Rekeningen bevroren en orders geannuleerd: cruciale week voor busbouwer Ebusco, *NOS*, 21 October 2024. (k) Bussenbouwer Ebusco haalt 36 miljoen euro op en voorkomt faillissement, *NOS*, 20 November 2024. (l) ISE files for Chapter 11, *socalTECH*, 11 August 2010. (m) Federal Transit Administration, Dear Colleague letter, 16 December 2025. (n) ElDorado National California to restart bus production under new ownership, *Sustainable Bus*, 24 April 2025.
 
-## Supplementary Table 22. Dutch buses whose maker stopped delivering parts or went bankrupt, after against before, relative to VDL electric buses of the same operator
+## Supplementary Table 23. Dutch buses whose maker stopped delivering parts or went bankrupt, after against before, relative to VDL electric buses of the same operator
 
 | Comparison | In service by noon | Minutes in service before noon | Buses, and VDL buses compared | Sampled days before and after |
 |---|---|---|---|---|
@@ -467,7 +486,7 @@ United States: distance in the first two available report years after against th
 
 33 sampled days, 2021-02-23 to 2026-12-06, each to noon. Ebusco: before is up to June 2023, after is from January 2024. Van Hool: before and after April 2024. Poisson models with bus and operator-by-day effects, errors clustered by bus. Before and after, Ebusco's buses were in service by noon on 72% and 69% of days, VDL's on 72% and 69%. Year by year, 2023 = 1: Ebusco, both operators 2021 1.08 [0.99, 1.19], 2022 1.04 [0.96, 1.12], 2023 1.00, 2024 1.02 [0.94, 1.11], 2025 1.02 [0.94, 1.11], 2026 1.04 [0.97, 1.12]; Van Hool 2021 0.60 [0.39, 0.92], 2022 0.97 [0.81, 1.16], 2023 1.00, 2024 1.15 [0.93, 1.42], 2025 0.75 [0.58, 0.98], 2026 1.14 [0.91, 1.42].
 
-## Supplementary Table 23. Electric cars, sport utility vehicles and pickups of California's state agencies
+## Supplementary Table 24. Electric cars, sport utility vehicles and pickups of California's state agencies
 
 | Comparison | Ratio [95% interval] | Agencies | Electric vehicles | Other vehicle-years | Miles a year, electric and others |
 |---|---|---|---|---|---|
@@ -501,7 +520,7 @@ United States: distance in the first two available report years after against th
 
 Vehicles with an engine (combustion, hybrid, plug-in hybrid) of the same agency, year, class and use unless stated, with effects for years since delivery by year. Patrol cars, ambulances and fire engines are left out. In the edition of 2021 100% of vehicles repeat the miles of 2020, in that of 2019 60% repeat 2018; neither is used. Lifetime readings were found, outside 2019, in 7 agency-years. Median of filed yearly miles over the yearly miles that follow from the odometer at disposal: 0.94 for 1,989 combustion vehicles and 1.20 for 40 electric ones, which had run 4,019 miles a year by their odometers, against 12,680 for combustion vehicles of the same agencies. Mean miles of electric over other vehicles, not adjusted, at agencies with 20 or more vehicle-years of both: transportation 0.53; parks and recreation 0.72; general services 0.51; corrections and rehabilitation 0.80; water resources 0.41; fish and wildlife 0.45; food and agriculture 0.33; employment development department 0.39; consumer affairs 0.94; state hospitals 0.25; conservation corps 0.31. Not adjusted for age, the ratio is 0.59 [0.51, 0.68] for cars, 0.45 [0.43, 0.46] for sport utility vehicles, of which hardly any others are of the same age and most others at the transportation department are a larger model (Chevrolet Tahoe); their ratio rests on six agencies, and leaving out one at a time widens its interval to [0.19, 0.65]. It is 0.63 [0.59, 0.67] for pickups. The transportation department has no other cars of the age of most of its electric ones either; in 2025 its 408 electric cars, 3.1 years old on average, ran 0.74 of the miles of its 117 others, 6.9 years old.
 
-## Supplementary Table 24. New York State: electric against other cars and sport utility vehicles, by owner
+## Supplementary Table 25. New York State: electric against other cars and sport utility vehicles, by owner
 
 | Owner | Ratio [95% interval] | Without regions | Same station | Electric and other vehicles | Miles a year, electric and others |
 |---|---|---|---|---|---|
@@ -513,7 +532,7 @@ Vehicles with an engine (combustion, hybrid, plug-in hybrid) of the same agency,
 
 Miles between the first and the last inspection, at least 200 days apart, vehicles built from 2016 on. Effects for body type by build year and for body type by owner by region; errors clustered by 572 stations. Governments: every vehicle with a mark of government, the police included; police models are left out, and with them the ratio would be 0.65 [0.53, 0.80]. Others: random stations. Teslas are 71% of private, 45% of ride-hail and 2% of government electric cars. Ratio of governments over that of private owners: 0.81 [0.69, 0.96]; without Teslas 0.94 [0.78, 1.13]; on the four models that governments own most (Chevrolet Bolt EV, Ford Mustang Mach-E, Nissan Leaf, Chevrolet Bolt EUV) 0.86 [0.71, 1.05]. Over that of ride-hail cars: 1.00 [0.84, 1.18]. Miles a year by model, with the number of cars in brackets: Chevrolet Bolt EV: private 10,293 (293), ride-hail 25,080 (92), government 4,834 (326); Nissan Leaf: private 7,589 (174), ride-hail 21,321 (108), government 3,379 (22); Ford Mustang Mach-E: private 11,112 (386), ride-hail 31,449 (124), government 9,605 (52).
 
-## Supplementary Table 25. Massachusetts: electric against other cars by use, 2023–2025
+## Supplementary Table 26. Massachusetts: electric against other cars by use, 2023–2025
 
 | Use | Against all others | Against cars with an engine only | Against hybrids | Against plug-in hybrids | Two to five years old, against all others | Electric and other car-years | Miles a year, electric and engine only |
 |---|---|---|---|---|---|---|---|
@@ -522,9 +541,9 @@ Miles between the first and the last inspection, at least 200 days apart, vehicl
 | Municipal | 0.47 [0.44, 0.51] | 0.50 [0.47, 0.54] | 0.40 [0.35, 0.46] | 0.80 [0.58, 1.09] | 0.45 [0.40, 0.50] | 2,174 and 77,510 | 4,205 and 6,909 |
 | State | 0.49 [0.44, 0.55] | 0.49 [0.43, 0.56] | 0.48 [0.43, 0.54] | 0.43 [0.36, 0.52] | 0.52 [0.45, 0.60] | 892 and 30,628 | 5,150 and 10,161 |
 
-Light vehicles of the census type "passenger" (cars, sport utility vehicles and pickups) registered on 1 October of each year; effects for municipality and for age class by year, errors clustered by municipality. A dash means fewer than ten municipalities with both kinds of car. The census gives neither make nor body type, and patrol cars are among the others, so public cars are not compared like with like, and only the ratio of private cars is used in the text. New York shows what such a crude comparison does. There, against cars with an engine only and with effects for region and for age class by year, it gives 1.05 [1.00, 1.10] for private cars, close to the full model in Supplementary Table 24, but 0.53 [0.44, 0.63] for government cars; without police models that is 0.70 [0.59, 0.82], and within body types as well 0.88 [0.75, 1.03]. Commercial vehicles of the census type "anonymous" are left out, 1,905 electric ones against 1,391 of the type "passenger". Leaving out one municipality at a time gives wider intervals against all others: [0.44, 0.51] for municipal cars and [0.38, 0.62] for those of the state; against plug-in hybrids [0.53, 1.19] and [0.12, 1.49]. Of the electric cars of the state 63% are registered in Boston. By year, against all others: private 0.90 in 2020, 0.95 in 2021, 1.03 in 2022, 1.06 in 2023, 1.05 in 2024, 1.04 in 2025; municipal 0.41 in 2020, 0.36 in 2021, 0.40 in 2022, 0.45 in 2023, 0.46 in 2024, 0.50 in 2025; state 0.44 in 2021, 0.40 in 2022, 0.43 in 2023, 0.47 in 2024, 0.52 in 2025.
+Light vehicles of the census type "passenger" (cars, sport utility vehicles and pickups) registered on 1 October of each year; effects for municipality and for age class by year, errors clustered by municipality. A dash means fewer than ten municipalities with both kinds of car. The census gives neither make nor body type, and patrol cars are among the others, so public cars are not compared like with like, and only the ratio of private cars is used in the text. New York shows what such a crude comparison does. There, against cars with an engine only and with effects for region and for age class by year, it gives 1.05 [1.00, 1.10] for private cars, close to the full model in Supplementary Table 25, but 0.53 [0.44, 0.63] for government cars; without police models that is 0.70 [0.59, 0.82], and within body types as well 0.88 [0.75, 1.03]. Commercial vehicles of the census type "anonymous" are left out, 1,905 electric ones against 1,391 of the type "passenger". Leaving out one municipality at a time gives wider intervals against all others: [0.44, 0.51] for municipal cars and [0.38, 0.62] for those of the state; against plug-in hybrids [0.53, 1.19] and [0.12, 1.49]. Of the electric cars of the state 63% are registered in Boston. By year, against all others: private 0.90 in 2020, 0.95 in 2021, 1.03 in 2022, 1.06 in 2023, 1.05 in 2024, 1.04 in 2025; municipal 0.41 in 2020, 0.36 in 2021, 0.40 in 2022, 0.45 in 2023, 0.46 in 2024, 0.50 in 2025; state 0.44 in 2021, 0.40 in 2022, 0.43 in 2023, 0.47 in 2024, 0.52 in 2025.
 
-## Supplementary Table 26. Editions of the federal vehicle inventory used
+## Supplementary Table 27. Editions of the federal vehicle inventory used
 
 | Report year | Rows in file | Bus rows without mileage, dropped |
 |---|---|---|
@@ -552,7 +571,7 @@ Light vehicles of the census type "passenger" (cars, sport utility vehicles and 
 
 Editions for 2008, 2013 and 2016 were not available. Of 163,339 rows for full-size buses, 146,793 remain after leaving out reporters that never file mileage and buses reported by another agency; 266 rows above 120,000 miles per bus were dropped.
 
-## Supplementary Table 27. Distance since purchase, by build year
+## Supplementary Table 28. Distance since purchase, by build year
 
 | Built | Ratio [95% interval] | Electric buses bought | Miles a year per electric bus bought | Miles a year per combustion bus bought |
 |---|---|---|---|---|
@@ -567,7 +586,7 @@ Editions for 2008, 2013 and 2016 were not available. Of 163,339 rows for full-si
 
 Rows for single build years use only agencies that bought both kinds in that year, so they do not add up to the total. Change in the ratio per later build year: 1.09 [1.01, 1.17]. Only buses owned outright, or under lease-purchase, by a public agency: 0.38 [0.33, 0.44]. Without agency-years whose fleets exceed the service return by more than a quarter: 0.38 [0.33, 0.44]. Share of buses gone by 2025, built 2017–2019: Proterra 30% of 294; combustion 3% of 8,361; other electric 16% of 286.
 
-## Supplementary Table 28. Battery-electric ratio by age and experience, 2018–2025
+## Supplementary Table 29. Battery-electric ratio by age and experience, 2018–2025
 
 | Group | All makers | Without Proterra |
 |---|---|---|
@@ -587,14 +606,14 @@ Rows for single build years use only agencies that bought both kinds in that yea
 
 Older ages are observed only for earlier models.
 
-## Supplementary Table 29. Further checks
+## Supplementary Table 30. Further checks
 
 | Question | Result |
 |---|---|
 | How much of the gap is availability? | Availability is 73% for battery buses against 87% for diesel buses in published evaluations, and 70% against 85% in a survey of Californian agencies (both from *Comprehensive Review of California's Zero-Emission Bus Program Readiness: Phase II Summary Report*, 2026). That accounts for 18% and 20% of the gap since purchase, and for 23% and 25% of the gap without Proterra. |
 | What became of the first electric buses in Finland? | The Finnish maker Linkker had ten electric buses in service in Helsinki in January 2019 (Yle, 3 January 2019) and ceased operating in August 2023 (Yle, 24 October 2023). At the end of 2018, 21 electric buses were in traffic in the country. Of the full-size electric buses first used before 2019, 1 is still in traffic, a Linkker bus of 2016 registered anew in 2020; most other buses of those years still run. When and why they left is not recorded in the register. |
 
-## Supplementary Table 30. Toronto: days a year on which a bus appears in an incident that is not a fault of the vehicle, per bus
+## Supplementary Table 31. Toronto: days a year on which a bus appears in an incident that is not a fault of the vehicle, per bus
 
 | Year | Proterra (25) | New Flyer (25) | BYD (10) | Hybrids built 2018–2019 (255) |
 |---|---|---|---|---|
@@ -609,7 +628,7 @@ Older ages are observed only for earlier models.
 
 Such incidents (security, emergencies, collisions, diversions, staff) happen to buses on the street, so their number traces use. In 2021–2025 the electric buses appeared 0.25 times as often as the hybrids. The buses of the maker that failed did not fall behind those of the two that did not: this test does not repeat the US result. By 2026 the electric buses of all three makers had almost left the street: 8 of 25 from New Flyer appear that year, none of the others. 2026 runs to November.
 
-## Supplementary Table 31. Miami-Dade: electric buses out of service on 1 March 2026, by cause
+## Supplementary Table 32. Miami-Dade: electric buses out of service on 1 March 2026, by cause
 
 | Cause | Proterra | New Flyer |
 |---|---|---|
@@ -622,7 +641,7 @@ Such incidents (security, emergencies, collisions, diversions, staff) happen to 
 
 From Attachment 2 of the county's report of 16 April 2026, which counts a bus as out of service after 30 days. The text of the report gives 66 of 69 Proterra buses out of service and 86 of 92 New Flyer buses in service (93%). In the federal inventory the Proterra buses ran 15,692 miles each in 2023, 8,123 in 2024 and 2,551 in 2025.
 
-## Supplementary Table 32. Petrol-electric hybrids with drives by ISE, bankrupt in August 2010: miles a year per bus
+## Supplementary Table 33. Petrol-electric hybrids with drives by ISE, bankrupt in August 2010: miles a year per bus
 
 | Report year | All ISE buses built 2004–2009 | ISE buses in Long Beach | Other buses in Long Beach built 1999–2009 |
 |---|---|---|---|
@@ -638,7 +657,7 @@ From Attachment 2 of the county's report of 16 April 2026, which counts a bus as
 
 Number of buses in round brackets. The buses were built by New Flyer and NABI. The model used for bus makers gives 0.50 [0.28, 0.91] weighting buses alike and 0.38 [0.21, 0.71] weighting agencies alike, but rests on 9 agencies, several with two to six such buses, and whether the decline began before 2010 is unclear (2007 against 2010: 1.84 [0.65, 5.24]). Agency by agency, the change relative to conventional buses was 0.94 at the median of 9 agencies, against 1.31 for hybrids with other drives at 67 agencies. ISE hybrids thus lost ground to other hybrids, but the main fleets kept running.
 
-## Supplementary Table 33. Fisker's electric cars in New York after the bankruptcy of June 2024
+## Supplementary Table 34. Fisker's electric cars in New York after the bankruptcy of June 2024
 
 | Ride-hail cars, quarter | Fisker, miles a year | Other electric | With an engine | Fisker over other electric |
 |---|---|---|---|---|
@@ -653,7 +672,7 @@ Number of buses in round brackets. The buses were built by New Flyer and NABI. T
 
 Ride-hail: 2,621 Fisker cars and 9,780 other electric cars built from 2022 on; effects for the quarter, errors clustered by car. Against cars with an engine: 0.90 [0.88, 0.91]; against electric cars other than Teslas: 1.04 [1.03, 1.06]. Of the cars seen before July 2025, 93% of the Fiskers and 74% of the other electric cars were inspected again after March 2026. Private owners: 99 Fisker cars ran 8,740 miles a year, 1,857 other electric sport utility vehicles built in 2023 11,367: 0.77 [0.65, 0.91], with an interval from resampling cars; against the 625 that are not Teslas 0.86 [0.71, 1.02].
 
-## Supplementary Table 34. California's minimum mileage: vehicles just below a line against vehicles just above it
+## Supplementary Table 35. California's minimum mileage: vehicles just below a line against vehicles just above it
 
 | Sample | At the minimum: miles a year | Still in the fleet, points | At three-quarters of it: miles a year | Still in the fleet, points | Vehicles with miles, at each line |
 |---|---|---|---|---|---|

@@ -11,7 +11,7 @@ The state and local governments are one group, because the marks that tell them 
 
 Reads   data/extracts/new_york_vehicles.csv.gz (stage 00, new_york_inspections.py)
 Writes  results/owners_in_new_york.json
-Paper   Abstract; section 2.6; Fig. 4c; Supplementary Note 4; Supplementary Tables 24 and 25
+Paper   Abstract; section 2.6; Fig. 5c; Supplementary Note 4; Supplementary Tables 25 and 26
 """
 
 import pathlib

@@ -5,7 +5,7 @@ sampled day was read to noon, so all days count alike.
 
 Reads   data/extracts/dutch_bus_days/ and data/coded/dutch_fleets.csv
 Writes  results/dutch_makers.json
-Paper   Section 2.5; Supplementary Note 3; Supplementary Figs. 2 and 3h; Supplementary Table 22
+Paper   Section 2.5; Supplementary Note 3; Supplementary Figs. 2 and 3h; Supplementary Table 23
 """
 
 import pathlib

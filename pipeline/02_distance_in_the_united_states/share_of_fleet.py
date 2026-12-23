@@ -6,7 +6,7 @@ build year, type and year. Within agencies, 2018-2025, the ratio of electric to 
 the electric share changes.
 
 Writes  results/share_of_fleet.json
-Paper   Section 2.4; Supplementary Note 1; Supplementary Table 14
+Paper   Section 2.4; Supplementary Note 1; Supplementary Table 15
 """
 
 import pathlib

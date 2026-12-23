@@ -8,7 +8,7 @@ average speed.
 
 Reads   data/coded/evaluation_logs.csv and evaluated_fleets.csv (typed from the reports named there)
 Writes  results/evaluation_logs.json
-Paper   Section 2.5; Supplementary Table 18
+Paper   Section 2.5; Supplementary Table 19
 """
 
 import pathlib

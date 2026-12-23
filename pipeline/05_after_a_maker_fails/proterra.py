@@ -4,7 +4,7 @@ Miles per Proterra bus in 2024-2025 against 2021-2023, relative to other makers'
 held electric buses in 2023. Combustion buses at the same agencies carry the agency's changes over time.
 
 Writes  results/proterra.json
-Paper   Section 2.5; Supplementary Note 3; Supplementary Figs. 2 and 3f; Supplementary Table 19
+Paper   Section 2.5; Supplementary Note 3; Supplementary Figs. 2 and 3f; Supplementary Table 20
 """
 
 import pathlib

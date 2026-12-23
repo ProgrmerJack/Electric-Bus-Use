@@ -4,7 +4,7 @@ All full-size buses built in 2017-2022, from the first full year to 2025, at age
 bus that left the inventory counts as one that runs nothing.
 
 Writes  results/since_purchase.json
-Paper   Abstract; section 2.1; Fig. 1a; Supplementary Table 27
+Paper   Abstract; section 2.1; Fig. 1a; Supplementary Table 28
 """
 
 import pathlib

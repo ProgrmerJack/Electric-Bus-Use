@@ -1,0 +1,36 @@
+{
+ "martinez_and_samaras_2024": {
+  "diesel_dollars_a_mile": 4.462269839,
+  "running_cost_saved_a_mile": 1.005377176,
+  "extra_cost_a_year_before_running_cost": 27529.40005,
+  "at_own_distance": {
+   "dollars_a_mile": 7.816575765,
+   "over_diesel": 1.751703964,
+   "dollars_per_tonne_avoided": 631.0092834,
+   "low": 1.621203537,
+   "high": 2.056736537
+  },
+  "at_the_distance_of_combustion_buses": {
+   "dollars_a_mile": 4.183111026,
+   "over_diesel": 0.9374401765,
+   "dollars_per_tonne_avoided": -202.2339846
+  }
+ },
+ "national_laboratory_2020": {
+  "diesel_dollars_a_mile": 2.791459272,
+  "running_cost_saved_a_mile": 0.7088432465,
+  "extra_cost_a_year_before_running_cost": 48115.49693,
+  "at_own_distance": {
+   "dollars_a_mile": 7.098116539,
+   "over_diesel": 2.542797816,
+   "dollars_per_tonne_avoided": 1902.121537,
+   "low": 2.327713113,
+   "high": 3.045538244
+  },
+  "at_the_distance_of_combustion_buses": {
+   "dollars_a_mile": 3.351890232,
+   "over_diesel": 1.200766304,
+   "dollars_per_tonne_avoided": 405.9989535
+  }
+ }
+}

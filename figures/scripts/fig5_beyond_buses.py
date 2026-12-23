@@ -1,4 +1,4 @@
-"""Fig. 4: California's state vehicles in 2022-2025 (a) and by year (b), and electric cars by owner in two states (c)."""
+"""Fig. 5: California's state vehicles in 2022-2025 (a) and by year (b), and electric cars by owner in two states (c)."""
 
 from style import ALL, BLUE, GREY, PART, dashed, forest, load, plt, save, tag
 
@@ -60,4 +60,4 @@ forest(
     right=1.27,
 )
 tag(c, 'c')
-save(fig, 'fig4_beyond_buses')
+save(fig, 'fig5_beyond_buses')

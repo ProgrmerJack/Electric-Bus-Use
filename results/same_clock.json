@@ -1,0 +1,240 @@
+{
+ "fleets": {
+  "chicago": {
+   "electric": {
+    "buses": 23,
+    "days_in_service": 0.2705882353,
+    "hours_on_such_days": 8.889098929,
+    "out_on_none_of_six_days": 0.6440217391
+   },
+   "combustion": {
+    "buses": 522,
+    "days_in_service": 0.9155887028,
+    "hours_on_such_days": 11.36418467,
+    "out_on_none_of_six_days": 0.03151041667
+   }
+  },
+  "newyork40": {
+   "electric": {
+    "buses": 60,
+    "days_in_service": 0.5556862745,
+    "hours_on_such_days": 7.327593507,
+    "out_on_none_of_six_days": 0.3041666667
+   },
+   "combustion": {
+    "buses": 835,
+    "days_in_service": 0.8578654456,
+    "hours_on_such_days": 11.12228527,
+    "out_on_none_of_six_days": 0.06526946108
+   }
+  },
+  "newyork60": {
+   "electric": {
+    "buses": 15,
+    "days_in_service": 0.4580392157,
+    "hours_on_such_days": 5.280022831,
+    "out_on_none_of_six_days": 0.425
+   },
+   "combustion": {
+    "buses": 161,
+    "days_in_service": 0.8314212642,
+    "hours_on_such_days": 11.33632888,
+    "out_on_none_of_six_days": 0.07919254658
+   }
+  },
+  "sanfrancisco": {
+   "electric": {
+    "buses": 12,
+    "days_in_service": 0.2507374631,
+    "hours_on_such_days": 10.39901961,
+    "out_on_none_of_six_days": 0.484375
+   },
+   "combustion": {
+    "buses": 200,
+    "days_in_service": 0.701,
+    "hours_on_such_days": 13.01740231,
+    "out_on_none_of_six_days": 0.1425
+   }
+  },
+  "boston": {
+   "electric": {
+    "buses": 5,
+    "days_in_service": 0.2141176471,
+    "hours_on_such_days": 3.57985348,
+    "out_on_none_of_six_days": 0.675
+   },
+   "combustion": {
+    "buses": 89,
+    "days_in_service": 0.6371447455,
+    "hours_on_such_days": 10.19551176,
+    "out_on_none_of_six_days": 0.2219101124
+   }
+  },
+  "oakland": {
+   "electric": {
+    "buses": 28,
+    "days_in_service": 0.633363472,
+    "hours_on_such_days": 11.30252206,
+    "out_on_none_of_six_days": 0.2880952381
+   },
+   "combustion": {
+    "buses": 135,
+    "days_in_service": 0.8561650258,
+    "hours_on_such_days": 12.1589003,
+    "out_on_none_of_six_days": 0.0449382716
+   }
+  },
+  "santamonica": {
+   "electric": {
+    "buses": 33,
+    "days_in_service": 0.8177982355,
+    "hours_on_such_days": 8.676918285,
+    "out_on_none_of_six_days": 0.06262626263
+   },
+   "combustion": {
+    "buses": 38,
+    "days_in_service": 0.7908061292,
+    "hours_on_such_days": 12.72636717,
+    "out_on_none_of_six_days": 0.07894736842
+   }
+  },
+  "seattle40": {
+   "electric": {
+    "buses": 88,
+    "days_in_service": 0.5321922111,
+    "hours_on_such_days": 7.160793184,
+    "out_on_none_of_six_days": 0.2995918367
+   },
+   "combustion": {
+    "buses": 195,
+    "days_in_service": 0.7882683527,
+    "hours_on_such_days": 8.72646624,
+    "out_on_none_of_six_days": 0.08241758242
+   }
+  },
+  "seattle60": {
+   "electric": {
+    "buses": 20,
+    "days_in_service": 0.2349315068,
+    "hours_on_such_days": 2.583286783,
+    "out_on_none_of_six_days": 0.7107142857
+   },
+   "combustion": {
+    "buses": 83,
+    "days_in_service": 0.7217362601,
+    "hours_on_such_days": 9.314418252,
+    "out_on_none_of_six_days": 0.09036144578
+   }
+  },
+  "madison": {
+   "electric": {
+    "buses": 62,
+    "days_in_service": 0.7182523479,
+    "hours_on_such_days": 8.93984566,
+    "out_on_none_of_six_days": 0.1688172043
+   },
+   "combustion": {
+    "buses": 42,
+    "days_in_service": 0.7359855335,
+    "hours_on_such_days": 12.23292581,
+    "out_on_none_of_six_days": 0.1650793651
+   }
+  }
+ },
+ "mean_of_fleets": {
+  "electric": {
+   "days_in_service": 0.4685706609,
+   "hours_on_such_days": 7.413895432,
+   "out_on_none_of_six_days": 0.4062408233
+  },
+  "combustion": {
+   "days_in_service": 0.7835981459,
+   "hours_on_such_days": 11.21947907,
+   "out_on_none_of_six_days": 0.100212657
+  }
+ },
+ "electric_over_other": {
+  "days_in_service": {
+   "ratio": 0.5392687686,
+   "low": 0.3884408673,
+   "high": 0.7486617123
+  },
+  "hours_on_such_days": {
+   "ratio": 0.6096851063,
+   "low": 0.4760722126,
+   "high": 0.7807973643
+  }
+ },
+ "on_the_road": {
+  "from_hour": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ],
+  "fleets": 8,
+  "electric": [
+   0.02055055368,
+   0.1018490646,
+   0.2076631451,
+   0.3211207943,
+   0.339735404,
+   0.2827556052,
+   0.2539793374,
+   0.2368174146,
+   0.2245349524,
+   0.2348081508,
+   0.2623869577,
+   0.3215388328,
+   0.3428336559,
+   0.3369867404,
+   0.2846580633,
+   0.2041861629,
+   0.1327367743,
+   0.1016080588,
+   0.07725225391,
+   0.0572886498,
+   0.01711940829
+  ],
+  "combustion": [
+   0.04358792635,
+   0.1784018494,
+   0.3722903028,
+   0.5255592009,
+   0.5541019752,
+   0.5068482369,
+   0.463243415,
+   0.4632742747,
+   0.4703272941,
+   0.4765166402,
+   0.4972574622,
+   0.5481167511,
+   0.5775693257,
+   0.5728780112,
+   0.5117965722,
+   0.4081391794,
+   0.3365813976,
+   0.2960048251,
+   0.25297227,
+   0.1933368552,
+   0.07866590584
+  ]
+ }
+}

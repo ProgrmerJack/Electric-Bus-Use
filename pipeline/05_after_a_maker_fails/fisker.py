@@ -9,7 +9,7 @@ year; intervals from resampling cars. Both also without Teslas, which run furthe
 
 Reads   data/extracts/new_york_electric_cars.csv.gz (stage 00, new_york_inspections.py)
 Writes  results/fisker.json
-Paper   Supplementary Note 3; Supplementary Fig. 2; Supplementary Table 33
+Paper   Supplementary Note 3; Supplementary Fig. 2; Supplementary Table 34
 """
 
 import pathlib

@@ -29,12 +29,13 @@ US=pipeline/02_distance_in_the_united_states
 run $US since_purchase in_2025 earlier_technologies age_and_experience fleet_replacement share_of_fleet need_for_electric_buses \
         state_vehicles
 run $US shortfall                                                                        # needs since_purchase
+run $US cost_per_mile spread_across_agencies                                             # the first needs both
 
 run pipeline/03_other_countries national_statistics finland_and_us_odometers denmark_odometers netherlands_bus_days \
-                                israel_odometers
+                                israel_odometers israel_bus_days
 
 WHY=pipeline/04_why_buses_stand_still
-run $WHY bus_positions duties recorded_reasons evaluation_logs oakland_by_technology speed_needed   # the last needs since_purchase
+run $WHY bus_positions duties recorded_reasons evaluation_logs oakland_by_technology speed_needed same_clock   # speed_needed needs since_purchase
 run $WHY long_absences                                                                   # needs bus_positions
 run $WHY what_holds_the_gap                                                              # needs both
 
@@ -44,6 +45,6 @@ run pipeline/06_other_owners_and_a_rule owners_in_new_york owners_in_massachuset
 
 run pipeline/07_tables_and_reported_numbers supplementary_tables reported_numbers
 run figures/scripts fig1_distance_since_purchase fig2_technologies_and_countries fig3_where_the_distance_is_lost \
-                    fig4_beyond_buses figS1_one_yardstick_three_countries \
+                    fig4_same_clock fig5_beyond_buses figS1_one_yardstick_three_countries \
                     figS2_use_after_a_makers_exit figS3_makers_before_and_after figS4_minimum_mileage
 echo "done: results/, docs/FINDINGS.md and figures/output/"

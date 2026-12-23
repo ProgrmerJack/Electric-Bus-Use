@@ -6,7 +6,7 @@ which a bus appears in one trace its use.
 
 Reads   data/extracts/toronto_bus_incidents_2019_2026.csv.gz
 Writes  results/toronto.json
-Paper   Supplementary Note 3; Supplementary Table 30
+Paper   Supplementary Note 3; Supplementary Table 31
 """
 
 import pathlib

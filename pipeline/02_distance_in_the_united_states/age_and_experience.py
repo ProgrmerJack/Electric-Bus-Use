@@ -3,7 +3,7 @@
 Report years 2018-2025, buses one to eight years old, at agencies with both kinds.
 
 Writes  results/age_and_experience.json
-Paper   Table 1; Methods, "Distance since purchase"; Supplementary Table 28
+Paper   Table 1; Methods, "Distance since purchase"; Supplementary Table 29
 """
 
 import pathlib

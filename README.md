@@ -11,6 +11,9 @@ Governments count the clean vehicles they buy. This paper measures how far they 
 | Distance of electric buses bought in 2017–2022, relative to combustion buses bought beside them | 0.38 [0.32, 0.44] |
 | The same in the United States on measures that other countries' records allow | 0.43–0.51 |
 | The lowest figure on these measures in seven other countries, latest year | 0.71 |
+| Electric buses in service on a weekday in ten US fleets, against other buses | 47% and 78% |
+| Days in service of electric city buses in Israel, relative to diesel buses of the same operator and build year | 0.99 [0.93, 1.05] |
+| Cost per mile of an electric bus over a diesel bus, at the distances they run and at equal distance | 1.8–2.5 and 0.9–1.2 |
 | Share of the lost distance that lies in absences of two weeks or more, in eight US cities | 39 [26, 52]% |
 | Share that lies in shorter hours on days in service | 39 [25, 53]% |
 | Part of these shorter hours that lies in the duties the buses were given, in six cities | 84 [62, 107]% |
@@ -19,7 +22,7 @@ Governments count the clean vehicles they buy. This paper measures how far they 
 
 The paper also asks what became of buses after their maker failed, was sold or left the market. Its supplement adds the cars of one failed maker, Fisker, and a test of California's minimum mileage for state vehicles.
 
-Version 1.1.0 holds the same data and gives the same results as 1.0.0, with one figure added (the share of buses whose miles are on file). The two topics moved from the paper to its supplement, so Fig. 4 is drawn anew, there is a Supplementary Fig. 4, and Supplementary Tables 14 to 18 and 23 to 34 are renumbered.
+Version 1.2.0 adds a week of positions of every bus in Israel, the same measures for the US fleets, the cost per mile and the spread across agencies; all earlier results are unchanged. There is a new Fig. 4 and a new Supplementary Table 13, and later tables move up by one. In version 1.1.0 the two topics had moved from the paper to its supplement.
 
 ---
 
@@ -60,8 +63,9 @@ Every script also runs on its own, for example `OMP_NUM_THREADS=4 python pipelin
 2. `pipeline/01_build_data/build_fleet_panel.py`: how 21 yearly workbooks become one panel, with every row dropped or corrected.
 3. `pipeline/02_distance_in_the_united_states/since_purchase.py`: the main result, with `since_purchase()` in `lib/fleets.py`, which counts the buses bought.
 4. `pipeline/04_why_buses_stand_still/duties.py`: how much of the shorter days of electric buses lies in the duties they are given.
-5. `pipeline/01_build_data/clean_state_fleet.py` with `lib/state_fleet.py`: California's register, and the faults in it that had to be handled.
-6. `pipeline/06_other_owners_and_a_rule/owners_in_new_york.py`: the cars of governments, private owners and ride-hail drivers.
+5. `pipeline/03_other_countries/israel_bus_days.py`: every city bus of a country, electric against diesel at the same operator.
+6. `pipeline/01_build_data/clean_state_fleet.py` with `lib/state_fleet.py`: California's register, and the faults in it that had to be handled.
+7. `pipeline/06_other_owners_and_a_rule/owners_in_new_york.py`: the cars of governments, private owners and ride-hail drivers.
 
 Each script starts with the question it answers, the files it reads and writes, and the place in the paper where the result appears.
 
@@ -106,31 +110,34 @@ Folders are given by their number. Each script writes the result file of the sam
 
 | Paper | Script |
 |---|---|
-| Abstract, Fig. 1a, Supplementary Table 27 (buses since purchase) | `02/since_purchase.py` |
+| Abstract, Fig. 1a, Supplementary Table 28 (buses since purchase) | `02/since_purchase.py` |
 | Fig. 1b, Supplementary Table 1 (subgroups in 2025) | `02/in_2025.py` |
-| Supplementary Table 28 (age, experience) | `02/age_and_experience.py` |
+| Supplementary Table 29 (age, experience) | `02/age_and_experience.py` |
 | Fig. 2a, Supplementary Table 2 (gas, hybrid, hydrogen) | `02/earlier_technologies.py` |
 | Fig. 2b, Supplementary Table 3 (national statistics) | `03/national_statistics.py` |
 | Fig. 2b, Supplementary Fig. 1, Supplementary Tables 4–6 (odometers of single buses) | `03/finland_and_us_odometers.py`, `03/denmark_odometers.py`, `03/israel_odometers.py` |
+| Abstract, Fig. 4, Supplementary Table 13 (one week in Israel and the same days in US cities) | `03/israel_bus_days.py`, `04/same_clock.py` |
 | Fig. 3a, Supplementary Tables 7, 8, 10 and 12 (days, hours, speed) | `04/bus_positions.py`, `04/speed_needed.py`, `03/netherlands_bus_days.py` |
 | Fig. 3b, Supplementary Tables 9 and 10 (absences) | `04/long_absences.py` |
 | Abstract, Fig. 3c, Table 1, Supplementary Table 11 (where the distance is lost; range) | `04/what_holds_the_gap.py` |
-| Abstract, Fig. 3d, Table 1, Supplementary Table 13 (duties given and finished, short and long, time of day, trading) | `04/duties.py` |
-| Supplementary Fig. 3i, Supplementary Tables 17 and 31 (recorded reasons) | `04/recorded_reasons.py` |
-| Supplementary Table 18 (evaluated fleets; Oakland) | `04/evaluation_logs.py`, `04/oakland_by_technology.py` |
-| Supplementary Tables 14–16 (need, share of the fleet, replacement) | `02/need_for_electric_buses.py`, `02/share_of_fleet.py`, `02/fleet_replacement.py` |
-| Supplementary Figs. 2 and 3, Supplementary Table 19 (Proterra) | `05/proterra.py` |
+| Abstract, Fig. 3d, Table 1, Supplementary Table 14 (duties given and finished, short and long, time of day, trading) | `04/duties.py` |
+| Supplementary Fig. 3i, Supplementary Tables 18 and 32 (recorded reasons) | `04/recorded_reasons.py` |
+| Supplementary Table 19 (evaluated fleets; Oakland) | `04/evaluation_logs.py`, `04/oakland_by_technology.py` |
+| Supplementary Tables 15–17 (need, share of the fleet, replacement) | `02/need_for_electric_buses.py`, `02/share_of_fleet.py`, `02/fleet_replacement.py` |
+| Supplementary Figs. 2 and 3, Supplementary Table 20 (Proterra) | `05/proterra.py` |
 | Supplementary Fig. 3 (Chicago) | `05/chicago_proterra_buses.py` |
-| Supplementary Figs. 2 and 3, Supplementary Tables 20, 21 and 32 (other makers, who supplied parts, ISE) | `05/other_makers.py`, `05/ise_drives.py` |
-| Supplementary Figs. 2 and 3, Supplementary Table 22 (Ebusco, Van Hool) | `05/dutch_makers.py` |
-| Supplementary Fig. 2, Supplementary Table 33 (Fisker) | `05/fisker.py` |
-| Abstract, Fig. 4a and b, Supplementary Table 23 (state vehicles in California) | `02/state_vehicles.py` |
-| Abstract, Fig. 4c, Supplementary Tables 24 and 25 (electric cars in New York by owner) | `06/owners_in_new_york.py` |
-| Fig. 4c, Supplementary Table 25 (electric cars in Massachusetts) | `06/owners_in_massachusetts.py` |
-| Supplementary Fig. 4, Supplementary Table 34 (the minimum mileage) | `06/minimum_mileage_rule.py` |
-| Supplementary Table 30 (Toronto) | `05/toronto.py` |
-| Discussion (miles, diesel, carbon, buses needed), Supplementary Table 29 | `02/shortfall.py`, `03/finland_and_us_odometers.py` |
-| Supplementary Table 26 (editions of the inventory) | `01/build_fleet_panel.py` |
+| Supplementary Figs. 2 and 3, Supplementary Tables 21, 22 and 33 (other makers, who supplied parts, ISE) | `05/other_makers.py`, `05/ise_drives.py` |
+| Supplementary Figs. 2 and 3, Supplementary Table 23 (Ebusco, Van Hool) | `05/dutch_makers.py` |
+| Supplementary Fig. 2, Supplementary Table 34 (Fisker) | `05/fisker.py` |
+| Abstract, Fig. 5a and b, Supplementary Table 24 (state vehicles in California) | `02/state_vehicles.py` |
+| Abstract, Fig. 5c, Supplementary Tables 25 and 26 (electric cars in New York by owner) | `06/owners_in_new_york.py` |
+| Fig. 5c, Supplementary Table 26 (electric cars in Massachusetts) | `06/owners_in_massachusetts.py` |
+| Supplementary Fig. 4, Supplementary Table 35 (the minimum mileage) | `06/minimum_mileage_rule.py` |
+| Supplementary Table 31 (Toronto) | `05/toronto.py` |
+| Abstract, Discussion, Methods (cost per mile) | `02/cost_per_mile.py` |
+| Section 2.1 (the same maker at different agencies) | `02/spread_across_agencies.py` |
+| Discussion (miles, diesel, carbon, buses needed), Supplementary Table 30 | `02/shortfall.py`, `03/finland_and_us_odometers.py` |
+| Supplementary Table 27 (editions of the inventory) | `01/build_fleet_panel.py` |
 
 ## Choices and corrections that affect results
 
@@ -174,4 +181,4 @@ Random draws (resampling, shuffling) use fixed seeds.
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Results, coded tables and other data made for this study: CC BY 4.0. Files of third parties keep the terms of their publishers, listed file by file in `data/README.md`; note that the extracts from the Bus Observatory are for non-commercial use only (CC BY-NC 4.0), that those from Chicago's bus tracker may be used to promote public transport but not for other purposes without the agency's permission, and that the table of Dutch fleets, taken from Wikipedia, is under CC BY-SA 4.0.
+Code: MIT (see `LICENSE`). Results, coded tables and other data made for this study: CC BY 4.0. Files of third parties keep the terms of their publishers, listed file by file in `data/README.md`; note that the extracts from the Bus Observatory are for non-commercial use only (CC BY-NC 4.0), that those from Chicago's bus tracker may be used to promote public transport but not for other purposes without the agency's permission, and that the table of Dutch fleets, taken from Wikipedia, and the extract from Israel's bus positions are under CC BY-SA 4.0.

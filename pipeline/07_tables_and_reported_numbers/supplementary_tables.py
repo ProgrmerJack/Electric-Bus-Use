@@ -465,6 +465,74 @@ def netherlands():
     )
 
 
+def one_week():
+    us, r = load('same_clock'), load('israel_bus_days')
+    israel, alike = r['levels_built_since_2022'], r['built_since_2022']
+    odometers = load('israel_odometers')['built_since_2022_against_diesel']
+    measures = ('days_in_service', 'hours_on_such_days', 'out_on_none_of_six_days')
+
+    def row(name, buses, electric, other):
+        days, hours, none = ((electric[m], other[m]) for m in measures)
+        return [
+            name,
+            buses,
+            f'{percent(days[0])}% / {percent(days[1])}%',
+            f'{one(hours[0])} / {one(hours[1])}',
+            f'{percent(none[0])}% / {percent(none[1])}%',
+        ]
+
+    def variant(key):
+        x = r[key]
+        return f'{with_interval(x["days_in_service"])}, {with_interval(x["hours_on_such_days"])} and {with_interval(x["km_per_bus"])}'
+
+    fleets = us['fleets']
+    ratio = us['electric_over_other']
+    return (
+        'One week in Israel and the same days in US cities',
+        [
+            'Buses',
+            'Electric and other buses',
+            'In service on a working day',
+            'Hours on such a day',
+            'Out on none of six days',
+        ],
+        [
+            *(
+                row(
+                    ALL_FLEETS[fleet]['name'],
+                    f'{x["electric"]["buses"]} and {x["combustion"]["buses"]}',
+                    x['electric'],
+                    x['combustion'],
+                )
+                for fleet, x in fleets.items()
+            ),
+            row('Ten US fleets, mean', '–', us['mean_of_fleets']['electric'], us['mean_of_fleets']['combustion']),
+            row(
+                'Israel, city buses built since 2022',
+                f'{thousands(israel["electric"]["buses"])} and {thousands(israel["diesel"]["buses"])}',
+                *(
+                    {**israel[kind], 'out_on_none_of_six_days': israel[kind]['out_on_none_of_the_days']}
+                    for kind in ('electric', 'diesel')
+                ),
+            ),
+        ],
+        'Electric / other buses. In service means 30 minutes or more on trips. United States: weekdays of the windows of '
+        'Supplementary Tables 9 and 10; the last column takes all spells of six days that begin on a Thursday. Israel: every city '
+        'bus of the country built in 2022–2025 at an operator with electric and diesel buses of the same build year, read every ten '
+        f'minutes from {r["days_read"][0]} to {r["days_read"][-1]}: four working days (Sunday to Thursday), a Friday and a Saturday; '
+        'diesel buses are weighted to the operators and build years of the electric ones. Electric over other buses, each US fleet '
+        f'alike and with an interval from leaving out one city at a time: days {with_interval(ratio["days_in_service"])}, hours '
+        f'{with_interval(ratio["hours_on_such_days"])}. In Israel, compared within operator, build year and size with intervals '
+        f'clustered by {alike["days_in_service"]["agencies"]} operators: days {with_interval(alike["days_in_service"])}, hours '
+        f'{with_interval(alike["hours_on_such_days"])}, speed {with_interval(alike["km_an_hour"])}, distance '
+        f'{with_interval(alike["km_per_bus"])}; the odometers of the same build years give {with_interval(odometers)}. Days, hours '
+        f'and distance within clusters of lines: {variant("built_since_2022_same_cluster_of_lines")}; against diesel and gas buses: '
+        f'{variant("built_since_2022_against_diesel_and_gas")}; built since 2018: {variant("built_since_2018")}. Days in service '
+        f'with a break of two hours or more: electric {percent(israel["electric"]["days_with_a_break_of_two_hours"])}%, diesel '
+        f'{percent(israel["diesel"]["days_with_a_break_of_two_hours"])}%.',
+    )
+
+
 # ---- why buses stand still
 
 
@@ -811,7 +879,7 @@ def support_after_exits():
         rows,
         'United States: distance in the first two available report years after against the last three before, each agency '
         'weighted alike. Netherlands: days on which a bus is in service by noon, after against before. The table sets '
-        'published statements beside estimates from Supplementary Tables 19, 20, 22 and 32. It was drawn up when the '
+        'published statements beside estimates from Supplementary Tables 20, 21, 23 and 33. It was drawn up when the '
         'estimates were known, and nine cases are too few for a test. '
         'Sources: (a) Bus maker Neoplan to shut down Colorado plant, *Metro Magazine*, 16 November 2005. '
         '(b) Neopart purchased by Pinon LLC, *Metro Magazine*, 16 October 2007. '
@@ -1556,7 +1624,7 @@ def massachusetts():
         'the others, so public cars are not compared like with like, and only the ratio of private cars is used in the text. '
         'New York shows what such a crude comparison does. There, against cars with an engine only and with effects for region '
         f'and for age class by year, it gives {with_interval(crude["private"])} for private cars, close to the full model in '
-        f'Supplementary Table 24, but {with_interval(crude["government"])} for government cars; without police models that is '
+        f'Supplementary Table 25, but {with_interval(crude["government"])} for government cars; without police models that is '
         f'{with_interval(crude["government_without_police_models"])}, and within body types as well '
         f'{with_interval(crude["government_without_police_models_by_body_type"])}. Commercial vehicles of '
         'the census type "anonymous" are left out, 1,905 electric ones against 1,391 of the type "passenger". Leaving out one '
@@ -1713,6 +1781,7 @@ TABLES = [
     autumn_2026,
     parts_of_the_gap,
     netherlands,
+    one_week,
     duties_given,
     share_and_need,
     spare_buses,

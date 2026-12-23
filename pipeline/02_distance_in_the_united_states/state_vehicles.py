@@ -6,7 +6,7 @@ hybrid. Patrol cars, ambulances and fire engines are left out, and so is a vehic
 
 Reads   data/derived/state_vehicles_2016_2025.csv.gz (stage 01)
 Writes  results/state_vehicles.json
-Paper   Abstract; section 2.6; Fig. 4a and b; Supplementary Table 23
+Paper   Abstract; section 2.6; Fig. 5a and b; Supplementary Table 24
 """
 
 import pathlib

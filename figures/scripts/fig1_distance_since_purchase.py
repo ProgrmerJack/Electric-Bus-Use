@@ -1,9 +1,8 @@
 """Fig. 1: miles per bus bought, by build year (a), and the ratio in every subgroup (b)."""
 
-from style import ALL, BLUE, GREEN, GREY, PALE, PART, SMALL, forest, load, plt, save, tag
+from style import ALL, BLUE, GREY, PALE, PART, SMALL, forest, load, plt, save, tag
 
 purchase, now = load('since_purchase'), load('in_2025')
-hydrogen = load('earlier_technologies')['pooled']['hydrogen_2018_2025']
 fig, (a, b) = plt.subplots(1, 2, figsize=(7.2, 3.7), gridspec_kw={'wspace': 1.2, 'width_ratios': [0.95, 1]})
 
 # ---- a: thousand miles a year per bus bought
@@ -49,8 +48,6 @@ forest(
         None,
         ('run by the agency', now['run_by_the_agency'], BLUE, PART),
         ('run by a contractor', now['run_by_a_contractor'], BLUE, PART),
-        None,
-        ('hydrogen buses, 2018–2025', hydrogen, GREEN, PART),
     ],
     'miles per electric bus over miles per combustion bus,\nsame agency, build year and type',
     right=1.08,
