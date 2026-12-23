@@ -100,7 +100,8 @@ def abstract():
             'since_purchase: all_makers; shortfall: carbon',
         ),
         (
-            f'Of buses built since 2022, electric ones have run {percent(p_recent["ratio"])}–{percent(by_odometer["ratio"])}% as far as '
+            f'Of buses built since 2022, electric ones have run {percent(p_recent["ratio"])}% (odometers: '
+            f'{percent(by_odometer["ratio"])}%) as far as '
             'others in the United States '
             f'and {percent(load("israel_odometers")["built_since_2022_against_diesel"]["ratio"])}% in Israel',
             'since_purchase: built_2022_to_2024; finland_and_us_odometers: united_states_built_2022_to_2024; israel_odometers: '

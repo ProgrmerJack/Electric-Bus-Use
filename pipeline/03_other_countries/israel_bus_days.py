@@ -1,4 +1,4 @@
-"""Are electric buses in Israel away more, and out for shorter hours, than diesel buses? One week, every city bus of the country.
+"""Are electric buses in Israel away more, and out for shorter hours, than diesel buses? Six days, every city bus of the country.
 
 Buses built since 2022, when electric buses came in number, are compared with diesel buses of the same operator and build year,
 by the rules used for US cities: a bus is in service on a day with 30 minutes or more on trips. The work of a bus is taken apart

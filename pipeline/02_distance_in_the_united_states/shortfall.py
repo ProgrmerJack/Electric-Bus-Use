@@ -2,7 +2,7 @@
 
 Reads   results/since_purchase.json, the panel, the totals of the inventory and the federal energy returns
 Writes  results/shortfall.json
-Paper   Section 3; Methods, "Miles not run" and "Carbon"; Supplementary Table 30
+Paper   Abstract; section 3; Methods, "Miles not run" and "Carbon"; Supplementary Table 30
 
 Sources of the constants
     Carbon        US Environmental Protection Agency, Emission Factors Hub 2025: diesel; the US grid (eGRID2023) on

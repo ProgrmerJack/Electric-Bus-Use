@@ -9,7 +9,7 @@ Reads   data/raw/national_statistics/, tables as downloaded on 22 December 2026;
     South Korea   Korea Transportation Safety Authority: electric buses and vans, kilometres a day
 
 Writes  results/national_statistics.json
-Paper   Section 2.2; Fig. 2b; Supplementary Table 3
+Paper   Abstract; section 2.2; Fig. 2b; Supplementary Table 3
 """
 
 import itertools

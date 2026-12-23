@@ -8,7 +8,7 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 |---|---|
 | have covered 38% (95% interval 32–44%) of the distance of combustion buses bought beside them | since_purchase: all_makers |
 | overstates the carbon avoided 2.7-fold | since_purchase: all_makers; shortfall: carbon |
-| Of buses built since 2022, electric ones have run 40–45% as far as others in the United States and 83% in Israel | since_purchase: built_2022_to_2024; finland_and_us_odometers: united_states_built_2022_to_2024; israel_odometers: built_since_2022_against_diesel |
+| Of buses built since 2022, electric ones have run 40% (odometers: 45%) as far as others in the United States and 83% in Israel | since_purchase: built_2022_to_2024; finland_and_us_odometers: united_states_built_2022_to_2024; israel_odometers: built_since_2022_against_diesel |
 | California's electric state vehicles lag too (54%) | state_vehicles: all; owners_in_new_york: electric_over_other |
 
 ## Electric buses have covered two-fifths of the distance

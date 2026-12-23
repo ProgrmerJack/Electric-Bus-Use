@@ -117,7 +117,7 @@ Folders are given by their number. Each script writes the result file of the sam
 | Fig. 1b, Supplementary Table 1 (subgroups in 2025) | `02/in_2025.py` |
 | Supplementary Table 29 (age, experience) | `02/age_and_experience.py` |
 | Abstract, Fig. 2a, Supplementary Table 2 (gas, hybrid, hydrogen) | `02/earlier_technologies.py` |
-| Fig. 2b, Supplementary Table 3 (national statistics) | `03/national_statistics.py` |
+| Abstract, Fig. 2b, Supplementary Table 3 (national statistics) | `03/national_statistics.py` |
 | Abstract, Fig. 2b, Supplementary Fig. 1, Supplementary Tables 4–6 (odometers of single buses) | `03/finland_and_us_odometers.py`, `03/denmark_odometers.py`, `03/israel_odometers.py` |
 | Abstract, Fig. 4, Supplementary Table 13 (six days in Israel and the same measures in US cities) | `03/israel_bus_days.py`, `04/same_clock.py` |
 | Fig. 3a, Supplementary Tables 7, 8, 10 and 12 (days, hours, speed) | `04/bus_positions.py`, `04/speed_needed.py`, `03/netherlands_bus_days.py` |
@@ -139,7 +139,7 @@ Folders are given by their number. Each script writes the result file of the sam
 | Supplementary Table 31 (Toronto) | `05/toronto.py` |
 | Abstract, Discussion, Methods (cost per mile) | `02/cost_per_mile.py` |
 | Supplementary Note 1 (fuel not burned) | `02/fuel_not_burned.py` |
-| Discussion (miles, diesel, carbon, buses needed), Supplementary Table 30 | `02/shortfall.py`, `03/finland_and_us_odometers.py` |
+| Abstract, Discussion (miles, diesel, carbon, buses needed), Supplementary Table 30 | `02/shortfall.py`, `03/finland_and_us_odometers.py` |
 | Supplementary Table 27 (editions of the inventory) | `01/build_fleet_panel.py` |
 
 ## Choices and corrections that affect results
