@@ -7,9 +7,9 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 | Statement | Source in `results/` |
 |---|---|
 | have covered 38% (95% interval 32–44%) of the distance of combustion buses bought beside them | since_purchase: all_makers |
-| overstates the distance electrified 2.7-fold | since_purchase: all_makers |
+| overstates the distance electrified, and the carbon avoided, 2.7-fold | since_purchase: all_makers; shortfall: carbon |
 | on comparable measures US electric buses run 43–51% as far as conventional ones | national_statistics: united_states; finland_and_us_odometers: united_states |
-| California's electric state vehicles run 54% (48–60%) as far as others, New York's electric government cars 86% (73–101%) | state_vehicles: all; owners_in_new_york: electric_over_other |
+| The gap extends to California's electric state vehicles (54%, 48–60%), less clearly to New York's government cars (86%, 73–101%) | state_vehicles: all; owners_in_new_york: electric_over_other |
 
 ## Electric buses have covered two-fifths of the distance
 
@@ -32,6 +32,7 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 |---|---|
 | Hybrid buses up to six years old ran 0.98 [0.91, 1.06] of the distance of comparable diesel buses in 2004–2012 | earlier_technologies: pooled |
 | natural-gas buses, already common in 2002, our first year, 0.89 [0.82, 0.97] in 2002–2007 | earlier_technologies: pooled |
+| hydrogen buses, which refuel in minutes, ran only 0.47 [0.36, 0.62] of the distance of comparable combustion buses in 2018–2025 | earlier_technologies: pooled |
 | their ratio to diesel was 0.28 in 2018, 0.41 in 2020 and 0.40 in 2025, and never above 0.42 | earlier_technologies: battery_against_diesel |
 
 ## Electric buses run further elsewhere
@@ -40,6 +41,7 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 |---|---|
 | US electric buses ran 0.51 of the distance of diesel buses in 2025, against 0.86 in the Netherlands, 1.07 in Sweden and 1.27 in Norway | national_statistics |
 | French city buses reached 0.85 in 2024 | national_statistics: france |
+| in 2025 the average electric bus ran 63,000 km in the Netherlands and 53,000 in Sweden, as far as the average US diesel bus (53,000) or further, against 27,000 in the United States | national_statistics: netherlands, sweden, united_states |
 | The Dutch ratio was 0.59–0.68 until 2020 and has been 0.86–0.96 since; the US one rose from 0.35–0.40 to 0.49–0.54 in 2020 and has stayed there | national_statistics: netherlands, united_states |
 | among buses up to four years old the ratio is 0.96 in Norway and 0.48 in the United States | national_statistics: norway_by_age; in_2025: on_european_basis |
 | Electric city buses ran 0.93 [0.80, 1.07] of the yearly distance of others with the same years of service in the same municipality in Finland, and 0.84 [0.75, 0.94] at the same age in Denmark, or 0.74 when buses also licensed for other use are included | finland_and_us_odometers: finland; denmark_odometers |
@@ -57,7 +59,7 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 | 1,594 electric buses of two makers were in service on 76% of bus-days | netherlands_bus_days: all_operators.battery |
 | the ratio is 0.41, 0.40 and 0.38 in thirds of agencies whose combustion buses ran from 82 to 129 miles a day each | what_holds_the_gap: by_length_of_duties |
 | would produce 20 [11, 30]% of the gap, or 39 [24, 54]% if duties cannot be split, and up to 55% in the five better-used fleets | what_holds_the_gap: pooled |
-| Yet even 82 miles mean about 116 on a day in service | what_holds_the_gap: by_length_of_duties, comparison_buses_days_in_service |
+| though even 82 miles mean about 116 on a day in service | what_holds_the_gap: by_length_of_duties, comparison_buses_days_in_service |
 
 ## Electric buses are given less work
 
@@ -69,17 +71,17 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 | Of duties holding more than nine hours electric buses finished 59% and other buses 81%, in the mean of six fleets; of shorter ones 85% and 91% | duties: finished_by_length |
 | has only eight such duties; without it the shares are 68% and 85% | duties: finished_by_length.over_nine_hours |
 | their difference is −22 [−27, −16] points, against −6 [−9, −1] for shorter ones | duties: finished_by_length |
-| would close 12 [3, 21]% of the shortfall in miles on days in service; within what it manages on one day in twenty, 30 [15, 45]% | duties: if_duties_were_traded, any_duty |
+| on one day in four, the shortfall in miles on days in service would shrink by 12 [3, 21]%; at one day in twenty, by 30 [15, 45]% | duties: if_duties_were_traded, any_duty |
 | 6 [1, 12]% and 16 [10, 23]% of the shortfall would go instead of 12% and 30% | duties: if_duties_were_traded, on_routes_served |
 | We read 136 days in Chicago, 30 in Boston on which an electric bus went out, 13 each in Oakland and Seattle, 15 in Madison and 9 in New York | duties: fleets, days_read |
 | With the timetable's own times the part of the duties given is 86 [64, 108]%, and 89 [76, 102]% if each electric bus counts alike | duties: pooled |
 
-## Agencies most often name missing parts and lost support
+## Missing parts and repair explain only part of the gap
 
 | Statement | Source in `results/` |
 |---|---|
 | “less than 40% of the time”; their positions give 37% | bus_positions: newyork60 |
-| agencies describe 99 electric buses as out of service (Supplementary Table 14): 52 for missing parts or lost support, 22 for faults, 6 for recalls, and 19 awaiting leave to dispose of them. At least 77 of the 99 are Proterra's | recorded_reasons: agency_notes |
+| Their notes to the federal inventory of 2025 describe 99 electric buses as out of service (Supplementary Table 17): 52 for missing parts or lost support (49 of them from a vendor that went bankrupt), 22 for faults, 6 for recalls, and 19 awaiting leave to dispose of them. At least 77 of the 99 are Proterra's | recorded_reasons: agency_notes |
 | Among 64,583 combustion buses, notes blame missing parts for two | recorded_reasons: agency_notes |
 | a year later they still spent 56–72% of days in long absences | long_absences: autumn_2026 |
 | In evaluations of seven fleets by the national laboratory, lost days account for 17–41% of the gap in miles | evaluation_logs: share_of_gap_in_miles |
@@ -96,41 +98,27 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 | over 2022–2025, the ratio was 0.37 [0.30, 0.45]; where combustion buses could not cover the peak it was 0.64 [0.49, 0.84] | need_for_electric_buses: by_cover_of_peak |
 | 0.47 combustion buses [0.30, 0.65] left an agency's fleet for each electric bus that joined | fleet_replacement: replacement |
 | its battery buses ran 1.03 times the national average for combustion buses, but 0.69 of what its own had run in 2015–2019 | share_of_fleet: antelope_valley |
-| Ten agencies are more than 80% electric; against the national average of combustion buses theirs reach 0.78 [0.51, 1.20], but 0.54 [0.44, 0.67] without the largest | share_of_fleet: against_national_average, without_antelope_valley |
-| The nine other agencies with fleets more than 80% electric reached 0.54 [0.44, 0.67] | share_of_fleet: without_antelope_valley |
+| Ten agencies are more than 80% electric. Against the national average of combustion buses theirs reach 0.78 [0.51, 1.20], but 0.54 [0.44, 0.67] without the largest | share_of_fleet: against_national_average, without_antelope_valley |
 
-## Proterra's buses ran less after its bankruptcy, and other makers of buses
+## A failed maker, and others that closed, were sold or left
 
 | Statement | Source in `results/` |
 |---|---|
 | Proterra had built 38% of the battery-electric buses in service | proterra: share_of_battery_buses |
 | Proterra's buses ran 0.55 [0.42, 0.73] as far in 2024–2025 as in 2021–2023 | proterra: each_agency_alike |
-| At a given age, Proterra's buses then ran 0.68 [0.53, 0.89] as far as before, and other makers' electric buses 0.96 [0.83, 1.11] | proterra: at_given_age |
+| At a given age its buses then ran 0.68 [0.53, 0.89] as far as before, and other makers' electric buses 0.96 [0.83, 1.11] | proterra: at_given_age |
 | Three set Proterra apart: 0.71 [0.53, 0.96] with each agency weighted alike, 0.67 [0.51, 0.89] with effects shared across build years, and 0.69 [0.55, 0.86] with each bus weighted alike, without Los Angeles | proterra: at_given_age, proterra_against_other_makers |
 | Three do not: 0.86 [0.59, 1.26] with each bus weighted alike and Los Angeles included, and 1.08 [0.71, 1.65] and 0.80 [0.57, 1.14] for the first two limited to ages three to seven, which occur both before and after the failure | proterra: at_given_age, proterra_against_other_makers |
 | Proterra's lost 34–63% at each age from three to six; other makers' changed by −9% to +24% | proterra: ratio_by_age |
 | the break is 0.59 [0.41, 0.85] beyond that of 2018–2023 and 0.54 [0.38, 0.77] beyond that from 2020; with each bus alike it is 0.63 [0.47, 0.83] without Los Angeles and 0.82 [0.53, 1.28] with it | proterra: beyond_the_trend |
 | In Chicago its 23 buses worked 0.46 [0.31, 0.62] of their earlier hours, measured against older diesel buses | chicago_proterra_buses: hours_after_against_before |
-| In Chicago the hours of these buses fell within one quarter from 0.38 of those of older diesel buses to 0.09 | chicago_proterra_buses: by_quarter |
+| within one quarter their hours fell from 0.38 of those of the diesel buses to 0.09 | chicago_proterra_buses: by_quarter |
 | one agency blamed missing parts for idle electric buses in 2023 and ten did in 2025, naming 52 buses, at least 36 of them Proterra's | recorded_reasons: agency_notes |
 | their 17,305 buses ran 0.98 [0.90, 1.08] of their earlier relative distance | other_makers: together_each_agency_alike |
 | whose exits fell in the same years, the figure is 0.94 [0.84, 1.06] | other_makers: together_each_agency_alike |
-| Dutch hydrogen buses by Van Hool, bankrupt in 2024, have on the whole gone out as often as before (1.11 [0.97, 1.26]; | dutch_makers: van_hool |
+| Its hydrogen buses in the Netherlands have on the whole gone out as often as before (1.11 [0.97, 1.26]) | dutch_makers: van_hool |
 | Year by year, with 2023 as 1, Van Hool's buses were at 1.15 [0.93, 1.42] in 2024, 0.75 [0.58, 0.98] in 2025 and 1.14 [0.91, 1.42] in 2026 | dutch_makers: by_year |
-| Hybrids with drives by ISE, bankrupt in 2010, did run less (0.38 [0.21, 0.71]) | ise_drives: model |
 | its buses went out 1.14 [1.04, 1.26] times as often at one operator and 0.91 [0.86, 0.97] times at another | dutch_makers: ebusco |
-
-## Fisker
-
-| Statement | Source in `results/` |
-|---|---|
-| run 1.01 [1.00, 1.03] times as far as others in a New York ride-hail fleet | fisker: ride_hail |
-| but 0.77 [0.65, 0.91] as far in private hands, or 0.86 [0.71, 1.02] without Teslas | fisker: private, private_without_teslas |
-| in the two quarters before, their ratio was 0.17 and 0.70 | fisker: ride_hail.by_quarter |
-| we compared 99 Fisker cars that have two inspections at least 200 days apart with 1,857 other electric sport utility vehicles built in 2023 | fisker: private |
-| 1,232 of them are Teslas | fisker: private, private_without_teslas |
-| Without Teslas the ratio of the ride-hail cars is 1.04 [1.03, 1.06], and that of private ones 0.86 [0.71, 1.02] | fisker: ride_hail |
-| 93% were inspected again after March 2026, against 74% of other electric cars | fisker: ride_hail.seen_again_since_april_2026 |
 
 ## California's state vehicles
 
@@ -146,23 +134,7 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 |---|---|
 | the electric ones ran 0.86 [0.73, 1.01] of the distance of others | owners_in_new_york: electric_over_other |
 | Private electric cars there ran 1.06 [1.01, 1.11] times as far as others, and in the census of Massachusetts 1.05 [1.02, 1.08] times | owners_in_new_york: electric_over_other; owners_in_massachusetts: against |
-| ride-hail cars, also private, ran 0.86 [0.81, 0.91] of the distance of others | owners_in_new_york: electric_over_other |
-
-## California's minimum mileage
-
-| Statement | Source in `results/` |
-|---|---|
-| which are otherwise alike (−2.5 [−7.4, 2.8]%; | minimum_mileage_rule: next_edition |
-| vehicles just below three-quarters of the minimum, which earns a year's grace, ran 19 [5, 31]% less than those just above | minimum_mileage_rule: by_pair |
-| Only 3% of these vehicles are electric | minimum_mileage_rule: electric_only, next_edition |
-| At three-quarters of the minimum the difference in miles is −2.7 [−8.1, 3.1]% | minimum_mileage_rule: next_edition |
-| At the minimum vehicles just below the line were kept +1.0 [−1.0, 3.0] points more often, at three-quarters of it +0.2 [−2.0, 2.5] | minimum_mileage_rule: next_edition |
-| the difference in miles at three-quarters is −0.1 [−6.1, 6.2]%. For the last pair it is −19.1 [−30.9, −5.4]%, between −15% and −35% with windows of 10–40%, and −9 [−21, 3] points of the minimum in miles themselves | minimum_mileage_rule: before_the_stricter_text, under_the_stricter_text |
-| Two years later the differences in miles are −1.6 [−7.9, 5.1]% at the minimum and +0.3 [−6.5, 7.7]% at three-quarters of it | minimum_mileage_rule: two_years_later |
-| At 16 lines without meaning, 50% and 130–200% of the minimum, the t values of the same test have a standard deviation of 0.81 | minimum_mileage_rule: lines_without_meaning |
-| For electric vehicles alone the test is too weak (−5.8 [−28.4, 23.9]%): they are 485 of the 18,561 vehicles near the minimum | minimum_mileage_rule: electric_only, next_edition |
-| 23 different values occur, from 1,890 to 9,000 miles | state_fleet_log: cut_offs_of_the_minimum |
-| hold the same minimums as the present tables (78 of 79 values, with one missing, and all 79) | state_fleet_log: minimums_in_earlier_forms |
+| Ride-hail cars, also private, ran 0.86 [0.81, 0.91] of the distance of others | owners_in_new_york: electric_over_other |
 
 ## Discussion
 
@@ -176,8 +148,9 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 | times miles per combustion bus of any age (33,748) over miles per electric bus (16,758) in that year | shortfall: fleet_to_replace_in_2025 |
 | each electric bus avoids about 20 tonnes of carbon dioxide a year, against 52 if it ran as far as a combustion bus | shortfall: carbon.average_grid |
 | factor for changes in electricity use, 9 against 24 | shortfall: carbon.non_baseload_plants |
-| each tonne costs 2.7 times as much | since_purchase: all_makers |
-| the nine held 11% of the country's electric buses in 2025; their ratio in 2022–2025, 0.42 [0.31, 0.57], is close to that of all other agencies, 0.39 [0.34, 0.44] | bus_positions: the_nine_agencies |
+| each tonne avoided bears 2.7 times as much of it | since_purchase: all_makers |
+| US agencies already file it for 94% of their full-size buses | shortfall: fleet_to_replace_in_2025 |
+| The nine held 11% of the country's electric buses in 2025, and their ratio in 2022–2025, 0.42 [0.31, 0.57], is close to that of all other agencies, 0.39 [0.34, 0.44] | bus_positions: the_nine_agencies |
 | repay the carbon of a 400 kWh battery in 1.5 to 3.3 years | shortfall: carbon |
 
 ## Table 1
@@ -189,7 +162,7 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 | Open – 0.37 where they can, 0.64 where they cannot; no such link within agencies | need_for_electric_buses |
 | Shorter hours on a day in service – 39 [25, 53]% – Less work given (84% of this link in eight fleets); range, which could explain 20–39% of the whole gap | what_holds_the_gap: pooled; duties: pooled |
 | Lower speed – 7 [−6, 20]% – Slower routes | what_holds_the_gap: pooled |
-| Does not fit – 0.71 or more in seven other countries, latest year | national_statistics, finland_and_us_odometers, denmark_odometers, israel_odometers |
+| Does not fit – 0.71 or more in seven other countries, latest year; 63,000 km a year in the Netherlands, more than a US diesel bus | national_statistics, finland_and_us_odometers, denmark_odometers, israel_odometers |
 | Undecided – 0.44 [0.26, 0.73] with other public funds, 0.36–0.39 with federal funds | in_2025: by_source_of_funds |
 | Hybrids 0.98 in 2004–2012; battery-electric buses 0.40 after eight years | earlier_technologies |
 | 0.46 since purchase without Proterra; BYD 1.01 in Finland, 0.88 in Denmark, 0.59 in the United States | since_purchase, finland_and_us_odometers, denmark_odometers |
@@ -214,7 +187,7 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 | with them its ratio of distance is 0.71 instead of 0.75, and 20% of its electric bus-days instead of 16% are in long absences, against 15% for others | bus_positions, long_absences: autumn_2026 |
 | is from 25 sampled days between July 2023 and June 2024 | bus_positions |
 | of 5,031 buses in service in either, 5,030 are so in both, and their hours differ by 0.4% in total | bus_positions: two_archives |
-| Their relative distance then fell to 0.38 [0.21, 0.71] with each agency weighted alike and to 0.50 [0.28, 0.91] with each bus alike | ise_drives: model |
+| The relative distance of these hybrids then fell to 0.38 [0.21, 0.71] with each agency weighted alike and to 0.50 [0.28, 0.91] with each bus alike | ise_drives: model |
 | only nine agencies have such buses | ise_drives: model |
 | (2007 against 2010: 1.84 [0.65, 5.24]) | ise_drives: model |
 | 3,598 of 15,592 of them electric | israel_odometers |
@@ -235,7 +208,7 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 | read every tenth day from May 2022 to October 2026 (159 days) | chicago_proterra_buses: by_quarter |
 | widens the interval from [0.31, 0.62] to [0.29, 0.69] | chicago_proterra_buses: hours_after_against_before |
 | would show 1.8–3.3 times the tracked miles of electric buses in Chicago, San Francisco and Boston. It shows 0.8–1.5 times, against 0.9–1.2 for the other buses. In New York it shows 1.1 times for the 40 ft electric buses, against 1.3 for the others and 1.4 if the absent buses had been running. The 15 buses of 60 ft are the exception: for them it shows 1.4 times, against 1.0 for the others and 1.7 if they had been running | long_absences: silent_trackers |
-| (1.40 [0.93, 1.95]; Supplementary Table 32) | toronto |
+| (1.40 [0.93, 1.95]; Supplementary Table 30) | toronto |
 | For 435 agencies with at least ten full-size buses in 2018 (454 before trimming | fleet_replacement: replacement |
 | (33 days; New Year's Day 2025 | netherlands_bus_days |
 | would lower the share of days from 76% to 74%. Its interval is 75–77% when buses are resampled and 69–82% when the six days are resampled as well | netherlands_bus_days |
@@ -243,6 +216,34 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 | Fuel uses the 2025 national bus average of 4.65 miles per gallon of diesel | shortfall |
 | less electricity per mile (2.42 kWh | shortfall |
 | repaid in 1.5 years (1.2 to 2.3) with the first factor and in 3.3 with the second | shortfall: carbon |
+
+## Supplementary Note 3: Fisker
+
+| Statement | Source in `results/` |
+|---|---|
+| Since July 2025 these cars have run 1.01 [1.00, 1.03] times as far as other electric ride-hail cars in the state | fisker: ride_hail |
+| In private hands Fisker's cars ran 0.77 [0.65, 0.91] as far as other electric cars, or 0.86 [0.71, 1.02] without Teslas in the comparison | fisker: private, private_without_teslas |
+| in the two quarters before, their ratio was 0.17 and 0.70 | fisker: ride_hail.by_quarter |
+| we compared 99 Fisker cars that have two inspections at least 200 days apart with 1,857 other electric sport utility vehicles built in 2023 | fisker: private |
+| 1,232 of them are Teslas | fisker: private, private_without_teslas |
+| Without Teslas the ratio of the ride-hail cars is 1.04 [1.03, 1.06] | fisker: ride_hail |
+| 93% were inspected again after March 2026, against 74% of other electric cars | fisker: ride_hail.seen_again_since_april_2026 |
+
+## Supplementary Note 4: California's minimum mileage
+
+| Statement | Source in `results/` |
+|---|---|
+| which are otherwise alike (−2.5 [−7.4, 2.8]%; | minimum_mileage_rule: next_edition |
+| vehicles just below three-quarters of the minimum, which earns a year's grace, ran 19 [5, 31]% less than those just above | minimum_mileage_rule: by_pair |
+| Only 3% of these vehicles are electric | minimum_mileage_rule: electric_only, next_edition |
+| At three-quarters of the minimum the difference in miles is −2.7 [−8.1, 3.1]% | minimum_mileage_rule: next_edition |
+| At the minimum vehicles just below the line were kept +1.0 [−1.0, 3.0] points more often, at three-quarters of it +0.2 [−2.0, 2.5] | minimum_mileage_rule: next_edition |
+| the difference in miles at three-quarters is −0.1 [−6.1, 6.2]%. For the last pair it is −19.1 [−30.9, −5.4]%, between −15% and −35% with windows of 10–40%, and −9 [−21, 3] points of the minimum in miles themselves | minimum_mileage_rule: before_the_stricter_text, under_the_stricter_text |
+| Two years later the differences in miles are −1.6 [−7.9, 5.1]% at the minimum and +0.3 [−6.5, 7.7]% at three-quarters of it | minimum_mileage_rule: two_years_later |
+| At 16 lines without meaning, 50% and 130–200% of the minimum, the t values of the same test have a standard deviation of 0.81 | minimum_mileage_rule: lines_without_meaning |
+| For electric vehicles alone the test is too weak (−5.8 [−28.4, 23.9]%): they are 485 of the 18,561 vehicles near the minimum | minimum_mileage_rule: electric_only, next_edition |
+| 23 different values occur, from 1,890 to 9,000 miles | state_fleet_log: cut_offs_of_the_minimum |
+| hold the same minimums as the present tables (78 of 79 values, with one missing, and all 79) | state_fleet_log: minimums_in_earlier_forms |
 
 ## Statements without a number
 
@@ -255,26 +256,31 @@ The script checks that the results bear them out.
 | The same technology runs further in all seven other countries we could measure | national_statistics, finland_and_us_odometers, denmark_odometers, israel_odometers |
 | Electric buses run further where agencies need them | need_for_electric_buses: by_cover_of_peak |
 | Neither age nor a short range explains it | state_vehicles: all, exactly_the_same_age, long_range |
-| We find no sign that it raises use near the limit | minimum_mileage_rule: next_edition |
+| we find no sign that it raises use near the limit | minimum_mileage_rule: next_edition |
 | Without these agencies the ratio since purchase stays at 0.38 | since_purchase: service_returns |
 | those of seven other countries at least 70% | national_statistics, finland_and_us_odometers, denmark_odometers, israel_odometers |
 | Most private ones in New York are Teslas, which run further than other makes | owners_in_new_york: share_of_teslas, by_make |
 | the gap is smaller and uncertain | owners_in_new_york: electric_over_other; state_vehicles: all |
-| vehicles just below it ran no further in the next edition than those just above it | minimum_mileage_rule: next_edition |
+| vehicles just below the minimum ran no further in the next edition than those just above it | minimum_mileage_rule: next_edition |
 | the transportation department, which owns most of them | state_vehicles: by_agency |
 | Seven more agency-years | state_fleet_log: agency_years_with_lifetime_readings |
 | since 2022 their share has differed by at most four points between electric and combustion vehicles in any year | state_fleet_log: share_without_mileage |
 | long absences and shorter working days each make up about two-fifths of it | what_holds_the_gap: pooled |
-| It does not: the ratio is | what_holds_the_gap: by_length_of_duties |
+| electric buses come no closer to others where daily distances are short | what_holds_the_gap: by_length_of_duties |
 | Electric buses are given less work | duties: fleets |
 | Over all fleets the gap runs through the day | duties: on_the_road |
 | In Oakland the gap opens only in the evening; in Seattle's 40 ft fleet, the largest, it closes then | duties: on_the_road, fleets |
 | In Chicago and Oakland electric buses were given fewer duties a day, elsewhere mostly shorter ones | duties: fleets |
 | on routes that electric buses already serve it would be about half | duties: if_duties_were_traded |
-| shorter days come mostly from the duties electric buses are given, not from duties cut short | duties: pooled |
-| In three of six versions of this test the fall is larger than that of other makers; the other three, among them the two limited to ages seen before and after the failure, do not set Proterra apart | proterra: at_given_age, proterra_against_other_makers |
+| shorter days mostly reflect lighter duties, not duties cut short | duties: pooled |
+| Three of six versions of this test set Proterra apart; the other three, among them the two limited to ages seen before and after the failure, do not | proterra: at_given_age, proterra_against_other_makers |
 | more than twice what the planning study allows | shortfall; the planning study cited in the paper |
 | Seven agencies in ten were below one half | in_2025: agency_by_agency |
+| Most of the loss lies in long absences and in shorter days; the shorter days mostly reflect the lighter work that electric buses are given | what_holds_the_gap: pooled; duties: pooled |
+| electric ones run 1.7 to 2.5 times as far in seven other countries as in the United States | national_statistics, finland_and_us_odometers, denmark_odometers, israel_odometers |
+| one bad maker and range each explain part of it | what_holds_the_gap: pooled; since_purchase: without_proterra |
+| in the Netherlands and Sweden they cover the distance of an average US diesel bus | national_statistics: netherlands, sweden, united_states |
+| and the carbon avoided | shortfall: carbon, electric_buses_per_combustion_bus |
 | Two links account for most of the gap | what_holds_the_gap: pooled |
 | beyond the longest days of electric buses in half of the ten fleets | what_holds_the_gap: range, by_length_of_duties |
 | they were no more frequent than among other buses | long_absences: autumn_2026 |
@@ -282,7 +288,9 @@ The script checks that the results bear them out.
 | whose combustion buses cannot cover its peak | bus_positions: the_nine_agencies |
 | more than any other city we followed | bus_positions |
 | Within agencies we find no such link over four years | need_for_electric_buses |
-| Five other exits left no such break | other_makers: together_each_agency_alike |
+| Five makers of diesel and gas buses closed, were sold or announced their exit without such a break | other_makers: together_each_agency_alike |
+| hybrids with drives by ISE, a supplier bankrupt in 2010, ran less, though only nine agencies have them; and Dutch hydrogen buses by Van Hool, bankrupt in 2024, on the whole went out as often as before | ise_drives: model; dutch_makers: van_hool |
+| without its buses the ratio since purchase is still 0.46 | since_purchase: without_proterra |
 | cover half of the idle electric buses | recorded_reasons |
 | run as far at agencies that own no electric bus | in_2025: checks |
 | in Long Beach, which ran on | ise_drives: mileage |

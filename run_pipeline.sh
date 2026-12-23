@@ -45,5 +45,5 @@ run pipeline/06_other_owners_and_a_rule owners_in_new_york owners_in_massachuset
 run pipeline/07_tables_and_reported_numbers supplementary_tables reported_numbers
 run figures/scripts fig1_distance_since_purchase fig2_technologies_and_countries fig3_where_the_distance_is_lost \
                     fig4_beyond_buses figS1_one_yardstick_three_countries \
-                    figS2_use_after_a_makers_exit figS3_makers_before_and_after
+                    figS2_use_after_a_makers_exit figS3_makers_before_and_after figS4_minimum_mileage
 echo "done: results/, docs/FINDINGS.md and figures/output/"

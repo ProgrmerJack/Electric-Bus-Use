@@ -5,7 +5,7 @@ July 2023) and after (from January 2024); and days in long absences, February to
 
 Reads   data/extracts/us_bus_positions/ (Chicago)
 Writes  results/chicago_proterra_buses.json
-Paper   Section 2.6; Supplementary Note 3; Supplementary Fig. 3g
+Paper   Supplementary Note 3; Supplementary Fig. 3g
 """
 
 import pathlib

@@ -13,6 +13,7 @@
  "fleet_to_replace_in_2025": {
   "combustion_buses": 64583,
   "electric_share_of_buses": 0.04513868354,
+  "share_of_full_size_buses_with_miles_on_file": 0.9369120892,
   "electric_share_where_miles_are_filed": {
    "buses": 0.04459262022,
    "miles": 0.02265121812

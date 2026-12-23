@@ -14,7 +14,7 @@ record no departures, so whether a vehicle was kept is read from 2018 on.
 
 Reads   data/derived/state_vehicles_2016_2025.csv.gz (stage 01)
 Writes  results/minimum_mileage_rule.json
-Paper   Section 2.7; Fig. 4c; Supplementary Note 4; Supplementary Table 27
+Paper   Section 3; Supplementary Note 4; Supplementary Fig. 4; Supplementary Table 34
 """
 
 import pathlib

@@ -2,7 +2,7 @@
 
 Reads   results/since_purchase.json, the panel, the totals of the inventory and the federal energy returns
 Writes  results/shortfall.json
-Paper   Section 3; Methods, "Miles not run" and "Carbon"; Supplementary Table 31
+Paper   Section 3; Methods, "Miles not run" and "Carbon"; Supplementary Table 29
 
 Sources of the constants
     Carbon        US Environmental Protection Agency, Emission Factors Hub 2025: diesel; the US grid (eGRID2023) on
@@ -118,6 +118,8 @@ def fleet_to_replace(panel):
     return {
         'combustion_buses': combustion,
         'electric_share_of_buses': electric / (electric + combustion),
+        'share_of_full_size_buses_with_miles_on_file': panel[(panel.year == 2025) & ~panel.missing].buses.sum()
+        / in_2025.buses.sum(),
         'electric_share_where_miles_are_filed': {
             measure: sums[measure, True].sum() / sums[measure].to_numpy().sum() for measure in ('buses', 'miles')
         },

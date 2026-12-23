@@ -5,7 +5,7 @@ shown beside the mileage of the main fleet, in Long Beach, and an agency-by-agen
 hybrids.
 
 Writes  results/ise_drives.json
-Paper   Section 2.6; Supplementary Note 3; Supplementary Fig. 2; Supplementary Table 34
+Paper   Section 2.5; Supplementary Note 3; Supplementary Fig. 2; Supplementary Table 32
 """
 
 import pathlib

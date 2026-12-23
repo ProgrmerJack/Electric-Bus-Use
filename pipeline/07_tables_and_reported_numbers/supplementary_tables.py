@@ -299,6 +299,11 @@ def by_country():
     countries = ('netherlands', 'sweden', 'norway', 'france', 'united_states')
     years = [str(year) for year in range(2015, 2026) if year != 2016]
     age = r['norway_by_age']
+    names = ('Netherlands', 'Sweden', 'Norway', 'France', 'United States')
+    latest = [
+        f'{name} {thousands(r[c][max(r[c])]["electric_km"])} and {thousands(r[c][max(r[c])]["diesel_km"])}'
+        for name, c in zip(names, countries)
+    ]
     return (
         'Distance per electric bus over distance per diesel bus, by country and year',
         ['Year', 'Netherlands', 'Sweden', 'Norway', 'France, city buses', 'United States, transit fleets'],
@@ -310,6 +315,7 @@ def by_country():
         f'and {two(age["5-9 years"]["2025"]["ratio"])} '
         'for those of five to nine years; the US figures for those ages are '
         f'{two(basis["0_to_4_years"]["ratio"])} and {two(basis["5_to_9_years"]["ratio"])}. '
+        f'Kilometres a year per electric and per diesel bus, latest year: {"; ".join(latest)}. '
         f'South Korea gives no ratio: its electric buses and vans averaged {r["south_korea"]["electric_km_a_day_2025"]:.0f} km a '
         'day in 2025 (Korea Transportation Safety Authority), but the official table by fuel joins electric with gas buses.',
     )
@@ -805,7 +811,7 @@ def support_after_exits():
         rows,
         'United States: distance in the first two available report years after against the last three before, each agency '
         'weighted alike. Netherlands: days on which a bus is in service by noon, after against before. The table sets '
-        'published statements beside estimates from Supplementary Tables 19, 20, 22 and 34. It was drawn up when the '
+        'published statements beside estimates from Supplementary Tables 19, 20, 22 and 32. It was drawn up when the '
         'estimates were known, and nine cases are too few for a test. '
         'Sources: (a) Bus maker Neoplan to shut down Colorado plant, *Metro Magazine*, 16 November 2005. '
         '(b) Neopart purchased by Pinon LLC, *Metro Magazine*, 16 October 2007. '
@@ -1550,7 +1556,7 @@ def massachusetts():
         'the others, so public cars are not compared like with like, and only the ratio of private cars is used in the text. '
         'New York shows what such a crude comparison does. There, against cars with an engine only and with effects for region '
         f'and for age class by year, it gives {with_interval(crude["private"])} for private cars, close to the full model in '
-        f'Supplementary Table 25, but {with_interval(crude["government"])} for government cars; without police models that is '
+        f'Supplementary Table 24, but {with_interval(crude["government"])} for government cars; without police models that is '
         f'{with_interval(crude["government_without_police_models"])}, and within body types as well '
         f'{with_interval(crude["government_without_police_models_by_body_type"])}. Commercial vehicles of '
         'the census type "anonymous" are left out, 1,905 electric ones against 1,391 of the type "passenger". Leaving out one '
@@ -1708,20 +1714,18 @@ TABLES = [
     parts_of_the_gap,
     netherlands,
     duties_given,
-    agency_notes,
-    evaluation_logs,
     share_and_need,
     spare_buses,
     replacement,
+    agency_notes,
+    evaluation_logs,
     proterra,
     other_makers,
     support_after_exits,
     dutch_makers,
-    fisker,
     state_vehicles,
     owners,
     massachusetts,
-    minimum_mileage,
     editions,
     since_purchase,
     age_and_experience,
@@ -1729,6 +1733,8 @@ TABLES = [
     toronto,
     miami_dade,
     ise,
+    fisker,
+    minimum_mileage,
 ]
 
 

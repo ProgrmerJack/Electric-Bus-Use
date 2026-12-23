@@ -15,7 +15,7 @@ values since April 2026 were already there a quarter before, against 47-81% earl
 
 Reads   data/extracts/massachusetts_cars.csv.gz (stage 00, massachusetts_cars.py)
 Writes  results/owners_in_massachusetts.json
-Paper   Section 2.7; Fig. 4b; Supplementary Table 26
+Paper   Section 2.6; Fig. 4c; Supplementary Table 25
 """
 
 import pathlib

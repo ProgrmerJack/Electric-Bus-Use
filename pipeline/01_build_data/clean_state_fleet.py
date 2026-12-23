@@ -4,7 +4,7 @@ Reads   data/extracts/california_state_fleet.csv.gz, the register 2015-2025
         data/raw/california/, the state's two tables of minimum mileages and two earlier forms
 Writes  data/derived/state_vehicles_2016_2025.csv.gz, one row per vehicle and usable year
         results/state_fleet_log.json, what was dropped and why, and the check against odometers
-Paper   Methods, "State vehicles in California"; Supplementary Table 24
+Paper   Methods, "State vehicles in California"; Supplementary Table 23
 """
 
 import pathlib

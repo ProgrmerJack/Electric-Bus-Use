@@ -2,7 +2,7 @@
 
 Code and data for the paper by **Abduxoliq Ashuraliyev** (Independent Researcher, Open Data Initiative, Tashkent, Uzbekistan; ORCID [0009-0003-5482-5526](https://orcid.org/0009-0003-5482-5526)).
 
-**Archive:** Zenodo, doi:[10.5281/zenodo.25566255](https://doi.org/10.5281/zenodo.25566255) · **Code:** [github.com/ProgrmerJack/Electric-Bus-Use](https://github.com/ProgrmerJack/Electric-Bus-Use) · **Version:** 1.0.0
+**Archive:** Zenodo, doi:[10.5281/zenodo.25568469](https://doi.org/10.5281/zenodo.25568469) · **Code:** [github.com/ProgrmerJack/Electric-Bus-Use](https://github.com/ProgrmerJack/Electric-Bus-Use) · **Version:** 1.1.0
 
 Governments count the clean vehicles they buy. This paper measures how far they run. It follows the full-size buses that US transit agencies reported in 21 yearly inventories from 2002 to 2025 and compares electric with combustion buses of the same agency and age. The main findings, with 95% intervals in brackets:
 
@@ -17,7 +17,9 @@ Governments count the clean vehicles they buy. This paper measures how far they 
 | Electric cars, SUVs and pickups of California's state agencies, relative to comparable vehicles | 0.54 [0.48, 0.60] |
 | Electric cars of governments in New York, relative to comparable cars | 0.86 [0.73, 1.01] |
 
-The paper also asks what became of buses, and of one make of car, after the maker failed, was sold or left the market.
+The paper also asks what became of buses after their maker failed, was sold or left the market. Its supplement adds the cars of one failed maker, Fisker, and a test of California's minimum mileage for state vehicles.
+
+Version 1.1.0 holds the same data and gives the same results as 1.0.0, with one figure added (the share of buses whose miles are on file). The two topics moved from the paper to its supplement, so Fig. 4 is drawn anew, there is a Supplementary Fig. 4, and Supplementary Tables 14 to 18 and 23 to 34 are renumbered.
 
 ---
 
@@ -59,7 +61,7 @@ Every script also runs on its own, for example `OMP_NUM_THREADS=4 python pipelin
 3. `pipeline/02_distance_in_the_united_states/since_purchase.py`: the main result, with `since_purchase()` in `lib/fleets.py`, which counts the buses bought.
 4. `pipeline/04_why_buses_stand_still/duties.py`: how much of the shorter days of electric buses lies in the duties they are given.
 5. `pipeline/01_build_data/clean_state_fleet.py` with `lib/state_fleet.py`: California's register, and the faults in it that had to be handled.
-6. `pipeline/06_other_owners_and_a_rule/minimum_mileage_rule.py`: the test of a rule that sets a minimum mileage.
+6. `pipeline/06_other_owners_and_a_rule/owners_in_new_york.py`: the cars of governments, private owners and ride-hail drivers.
 
 Each script starts with the question it answers, the files it reads and writes, and the place in the paper where the result appears.
 
@@ -104,9 +106,9 @@ Folders are given by their number. Each script writes the result file of the sam
 
 | Paper | Script |
 |---|---|
-| Abstract, Fig. 1a, Supplementary Table 29 (buses since purchase) | `02/since_purchase.py` |
+| Abstract, Fig. 1a, Supplementary Table 27 (buses since purchase) | `02/since_purchase.py` |
 | Fig. 1b, Supplementary Table 1 (subgroups in 2025) | `02/in_2025.py` |
-| Supplementary Table 30 (age, experience) | `02/age_and_experience.py` |
+| Supplementary Table 28 (age, experience) | `02/age_and_experience.py` |
 | Fig. 2a, Supplementary Table 2 (gas, hybrid, hydrogen) | `02/earlier_technologies.py` |
 | Fig. 2b, Supplementary Table 3 (national statistics) | `03/national_statistics.py` |
 | Fig. 2b, Supplementary Fig. 1, Supplementary Tables 4–6 (odometers of single buses) | `03/finland_and_us_odometers.py`, `03/denmark_odometers.py`, `03/israel_odometers.py` |
@@ -114,21 +116,21 @@ Folders are given by their number. Each script writes the result file of the sam
 | Fig. 3b, Supplementary Tables 9 and 10 (absences) | `04/long_absences.py` |
 | Abstract, Fig. 3c, Table 1, Supplementary Table 11 (where the distance is lost; range) | `04/what_holds_the_gap.py` |
 | Abstract, Fig. 3d, Table 1, Supplementary Table 13 (duties given and finished, short and long, time of day, trading) | `04/duties.py` |
-| Supplementary Fig. 3i, Supplementary Tables 14 and 33 (recorded reasons) | `04/recorded_reasons.py` |
-| Supplementary Table 15 (evaluated fleets; Oakland) | `04/evaluation_logs.py`, `04/oakland_by_technology.py` |
-| Supplementary Tables 16–18 (need, share of the fleet, replacement) | `02/need_for_electric_buses.py`, `02/share_of_fleet.py`, `02/fleet_replacement.py` |
+| Supplementary Fig. 3i, Supplementary Tables 17 and 31 (recorded reasons) | `04/recorded_reasons.py` |
+| Supplementary Table 18 (evaluated fleets; Oakland) | `04/evaluation_logs.py`, `04/oakland_by_technology.py` |
+| Supplementary Tables 14–16 (need, share of the fleet, replacement) | `02/need_for_electric_buses.py`, `02/share_of_fleet.py`, `02/fleet_replacement.py` |
 | Supplementary Figs. 2 and 3, Supplementary Table 19 (Proterra) | `05/proterra.py` |
 | Supplementary Fig. 3 (Chicago) | `05/chicago_proterra_buses.py` |
-| Supplementary Figs. 2 and 3, Supplementary Tables 20, 21 and 34 (other makers, who supplied parts, ISE) | `05/other_makers.py`, `05/ise_drives.py` |
+| Supplementary Figs. 2 and 3, Supplementary Tables 20, 21 and 32 (other makers, who supplied parts, ISE) | `05/other_makers.py`, `05/ise_drives.py` |
 | Supplementary Figs. 2 and 3, Supplementary Table 22 (Ebusco, Van Hool) | `05/dutch_makers.py` |
-| Supplementary Fig. 2, Supplementary Table 23 (Fisker) | `05/fisker.py` |
-| Abstract, Fig. 4a, Supplementary Table 24 (state vehicles in California) | `02/state_vehicles.py` |
-| Abstract, Fig. 4b, Supplementary Tables 25 and 26 (electric cars in New York by owner) | `06/owners_in_new_york.py` |
-| Fig. 4b, Supplementary Table 26 (electric cars in Massachusetts) | `06/owners_in_massachusetts.py` |
-| Fig. 4c, Supplementary Table 27 (the minimum mileage) | `06/minimum_mileage_rule.py` |
-| Supplementary Table 32 (Toronto) | `05/toronto.py` |
-| Discussion (miles, diesel, carbon, buses needed), Supplementary Table 31 | `02/shortfall.py`, `03/finland_and_us_odometers.py` |
-| Supplementary Table 28 (editions of the inventory) | `01/build_fleet_panel.py` |
+| Supplementary Fig. 2, Supplementary Table 33 (Fisker) | `05/fisker.py` |
+| Abstract, Fig. 4a and b, Supplementary Table 23 (state vehicles in California) | `02/state_vehicles.py` |
+| Abstract, Fig. 4c, Supplementary Tables 24 and 25 (electric cars in New York by owner) | `06/owners_in_new_york.py` |
+| Fig. 4c, Supplementary Table 25 (electric cars in Massachusetts) | `06/owners_in_massachusetts.py` |
+| Supplementary Fig. 4, Supplementary Table 34 (the minimum mileage) | `06/minimum_mileage_rule.py` |
+| Supplementary Table 30 (Toronto) | `05/toronto.py` |
+| Discussion (miles, diesel, carbon, buses needed), Supplementary Table 29 | `02/shortfall.py`, `03/finland_and_us_odometers.py` |
+| Supplementary Table 26 (editions of the inventory) | `01/build_fleet_panel.py` |
 
 ## Choices and corrections that affect results
 
@@ -156,7 +158,7 @@ Folders are given by their number. Each script writes the result file of the sam
 
 ## Reproduction
 
-On 23 December 2026 the repository was cloned, all 54 output files were deleted (34 result files, the supplementary tables, the list of findings, the derived data and the figures) and the pipeline rebuilt them from `data/raw`, `data/extracts` and `data/coded`. With Python 3.14 `git status` found no difference to the stored files. With Python 3.13 the content was the same, and only ten compressed files (three data tables and the seven PDF figures) were packed differently. With another number of threads, four of 7,903 numbers changed in the tenth digit.
+On 23 December 2026 the repository was cloned, all 56 output files were deleted (34 result files, the supplementary tables, the list of findings, the derived data and the figures) and the pipeline rebuilt them from `data/raw`, `data/extracts` and `data/coded`. With Python 3.14 `git status` found no difference to the stored files. With Python 3.13 the content was the same, and only eleven compressed files (three data tables and the eight PDF figures) were packed differently. With another number of threads, four of 7,904 numbers changed in the tenth digit.
 
 The download scripts were tried on 22 and 23 December. The federal returns, the national statistics, the Finnish extract and Toronto's incidents came back with the same values in full; the Danish register, the Dutch messages and Chicago's positions were repeated for samples, also with the same values. For the archive of 2026, three days in three cities were counted again by a separate program: of 653 buses one differed in being in service, hours differed by up to 0.6% and miles by 0.1%. The duties of Madison and Oakland were counted again from the raw files by a separate program, with the same results to four digits.
 
@@ -168,7 +170,7 @@ Random draws (resampling, shuffling) use fixed seeds.
 
 > Ashuraliyev, A. Publicly bought electric buses are underused in the United States (2026).
 >
-> Data, results and code: Ashuraliyev, A. Publicly bought electric buses are underused in the United States: data, results and code, version 1.0.0. Zenodo (2026). https://doi.org/10.5281/zenodo.25566255
+> Data, results and code: Ashuraliyev, A. Publicly bought electric buses are underused in the United States: data, results and code, version 1.1.0. Zenodo (2026). https://doi.org/10.5281/zenodo.25568469
 
 ## Licence
 
