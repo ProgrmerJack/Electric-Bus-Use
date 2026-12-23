@@ -1,10 +1,11 @@
-"""What does the short distance of electric buses do to their cost per mile, and per tonne of carbon dioxide avoided?
+"""What does the short distance of electric buses do to their cost per mile?
 
-Two national studies give all costs of an electric and of a diesel bus, and assume that both run the same distance. Here each bus
+Two national studies give the costs of an electric and of a diesel bus for vehicle, upkeep and energy, and assume that both run the same distance. Here each bus
 gets the distance that buses bought in 2017-2022 have run since purchase; then the electric bus gets that of the combustion bus.
-Prices are those of the studies, held constant; grants, the harm done by emissions and differences in drivers' pay are left out.
+Prices are those of the studies, held constant. The driver, who costs the same on either bus, grants and the harm done by
+emissions are left out.
 
-Reads   results/since_purchase.json, results/shortfall.json
+Reads   results/since_purchase.json
 Writes  results/cost_per_mile.json
 Paper   Abstract; section 3; Methods, "Cost per mile"
 """
@@ -47,7 +48,7 @@ def cost_per_mile(study, kind, miles):
     return a_year(bus, study['discount_rate']) / miles + bus['a_mile']
 
 
-def with_the_costs_of(study, miles, ratio, tonnes):
+def with_the_costs_of(study, miles, ratio):
     """The electric bus at its own distance and at that of combustion buses, against a diesel bus at the latter."""
     diesel = cost_per_mile(study, 'diesel', miles['combustion'])
     extra = a_year(study['electric'], study['discount_rate']) - a_year(study['diesel'], study['discount_rate'])
@@ -57,26 +58,23 @@ def with_the_costs_of(study, miles, ratio, tonnes):
         'running_cost_saved_a_mile': saved,
         'extra_cost_a_year_before_running_cost': extra,
     }
-    for name, distance, avoided in (
-        ('at_own_distance', miles['electric'], tonnes['at_own_distance']),
-        ('at_the_distance_of_combustion_buses', miles['combustion'], tonnes['at_combustion_distance']),
+    for name, distance in (
+        ('at_own_distance', miles['electric']),
+        ('at_the_distance_of_combustion_buses', miles['combustion']),
     ):
         electric = cost_per_mile(study, 'electric', distance)
-        result[name] = {
-            'dollars_a_mile': electric,
-            'over_diesel': electric / diesel,
-            'dollars_per_tonne_avoided': (extra - saved * distance) / avoided,
-        }
+        result[name] = {'dollars_a_mile': electric, 'over_diesel': electric / diesel}
     low, high = (cost_per_mile(study, 'electric', ratio[x] * miles['combustion']) / diesel for x in ('high', 'low'))
     result['at_own_distance'].update({'low': low, 'high': high})  # with the interval of the ratio of distance
+    own, equal = (result[name]['dollars_a_mile'] for name in ('at_own_distance', 'at_the_distance_of_combustion_buses'))
+    result['own_distance_over_equal_distance'] = own / equal
     return result
 
 
 def main():
-    purchase, shortfall = load('since_purchase')['all_makers'], load('shortfall')
+    purchase = load('since_purchase')['all_makers']
     miles = purchase['miles_per_bus_bought_and_year']
-    tonnes = shortfall['carbon']['average_grid']['tonnes_a_year']
-    save('cost_per_mile', {name: with_the_costs_of(study, miles, purchase, tonnes) for name, study in STUDIES.items()})
+    save('cost_per_mile', {name: with_the_costs_of(study, miles, purchase) for name, study in STUDIES.items()})
 
 
 if __name__ == '__main__':

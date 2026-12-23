@@ -8,8 +8,8 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 |---|---|
 | have covered 38% (95% interval 32–44%) of the distance of combustion buses bought beside them | since_purchase: all_makers |
 | overstates the carbon avoided 2.7-fold | since_purchase: all_makers; shortfall: carbon |
-| Such low use makes an electric bus 1.8 to 2.5 times as dear per mile as a diesel one | cost_per_mile: at_own_distance |
-| In eight US cities 47% of electric and 78% of other buses go out on weekdays | same_clock: mean_of_fleets |
+| In eight US cities 55% of electric buses go out on a weekday (63% of those built since 2022), against 80% of others | same_clock: all_electric_buses, built_since_2022 |
+| have run 83% as far | israel_odometers: built_since_2022_against_diesel |
 | California's electric state vehicles lag too (54%) | state_vehicles: all; owners_in_new_york: electric_over_other |
 
 ## Electric buses have covered two-fifths of the distance
@@ -25,7 +25,6 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 | buses built in 2016–2022 ran 0.39 [0.32, 0.48] of the distance of their combustion counterparts | in_2025: all_makers |
 | and 3% reached parity | in_2025: agency_by_agency |
 | The ratio was 0.51 for Gillig, 0.47 for BYD, 0.46 for New Flyer and 0.21 for Proterra | in_2025: by_maker |
-| from the tenth to the ninetieth percentile of agencies New Flyer's electric buses ran 0.23–0.70 of the distance of combustion buses in 2022–2025, and Gillig's 0.29–0.74 | spread_across_agencies |
 | The ratio is 0.38 [0.33, 0.44] both for buses owned by a public agency and without agencies whose fleets report more miles than their service returns allow | since_purchase: owned_by_a_public_agency, service_returns |
 
 ## Earlier technologies came close to diesel
@@ -63,18 +62,24 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 | would produce 20 [11, 30]% of the gap, or 39 [24, 54]% if duties cannot be split, and up to 55% in the five better-used fleets | what_holds_the_gap: pooled |
 | though even 82 miles mean about 116 on a day in service | what_holds_the_gap: by_length_of_duties, comparison_buses_days_in_service |
 
-## In Israel electric buses keep the clock of diesel buses
+## In Israel new electric buses go out as often as diesel ones
 
 | Statement | Source in `results/` |
 |---|---|
-| electric buses by VDL were in service on 76% of days, and its combustion and hybrid buses, which are older, on 66% | netherlands_bus_days: all_operators |
-| compared the 1,430 electric city buses built since 2022 with diesel buses of the same operator and build year | israel_bus_days: built_since_2022 |
-| On working days they were in service 0.99 [0.93, 1.05] times as often, for 0.89 [0.83, 0.95] of the hours and at 0.97 [0.93, 1.01] of the speed. The product, 0.85 [0.82, 0.89] of the distance, agrees with their odometers (0.83 [0.80, 0.87]) | israel_bus_days: built_since_2022; israel_odometers |
-| Ten US fleets, measured in the same way, stand at 0.54 [0.39, 0.75] for days and 0.61 [0.48, 0.78] for hours | same_clock: electric_over_other |
-| at noon on a working day 47% of those in the US fleets are on the road, and 46% of Israel's diesel buses. Of the electric buses it is 49% in Israel and 22% in the US fleets | same_clock, israel_bus_days: on_the_road |
-| On none of six days in a row did 6% of Israel's electric buses go out, against 41% of the American ones | israel_bus_days: levels_built_since_2022; same_clock: mean_of_fleets |
+| electric buses by VDL were in service on 76% of days, and its older combustion and hybrid buses on 66% | netherlands_bus_days: all_operators |
+| which exist for 1,430 of 2,434 | israel_bus_days: built_since_2022, electric_buses_built_2022_to_2025 |
+| On working days they were in service 0.99 [0.93, 1.05] times as often, for 0.89 [0.83, 0.95] of the hours and at 0.97 [0.93, 1.01] of the speed | israel_bus_days: built_since_2022 |
+| until seven they were on the road for 0.94 [0.87, 1.01] of the time of diesel buses, after that for 0.64 [0.51, 0.80] | israel_bus_days: built_since_2022 |
+| Over all six days they ran 0.89 [0.83, 0.95] of the distance; odometers give 0.83 [0.80, 0.87] | israel_bus_days: built_since_2022; israel_odometers |
+| The 117 electric buses built in 2017–2021 do worse: they were in service on 48% of working days, diesel buses of those years on 73% | israel_bus_days: built_2017_to_2021 |
+| 55% of the 346 electric buses in ten fleets went out on a weekday, against 80% of the other buses | same_clock: all_electric_buses |
+| Of the 231 electric buses built since 2022 it was 63%, or 0.79 [0.75, 0.83] times the share of the others, for 0.77 [0.76, 0.78] of the hours | same_clock: built_since_2022 |
+| At noon 29% of them and 50% of the others are on the road, in Israel 48% and 49% | same_clock: on_the_road_built_since_2022; israel_bus_days: levels_built_since_2022 |
+| over six days 22% of them never go out, in Israel 6% | same_clock: built_since_2022; israel_bus_days: levels_built_since_2022 |
+| the others 11.0 hours, against 9.8 for Israel's diesel buses | same_clock: built_since_2022; israel_bus_days: levels_built_since_2022 |
 | Within clusters of lines the ratio of days is 0.99 [0.94, 1.05], and for buses built since 2018 0.91 [0.78, 1.07] | israel_bus_days |
-| Israel, 1,430 electric and 1,220 diesel city buses built in 2022–2025 | israel_bus_days: levels_built_since_2022 |
+| without any one city the ratio of days for buses built since 2022 is 0.73–0.85 | same_clock: built_since_2022 |
+| Israel, 824 electric and 839 diesel city buses built in 2022–2025 | israel_bus_days: levels_built_since_2022 |
 
 ## Electric buses are given less work
 
@@ -168,7 +173,7 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 
 | Statement | Source in `results/` |
 |---|---|
-| an electric bus costs 1.8 to 2.5 times as much per mile as a diesel bus at the distances they run; if it ran as far, it would cost 0.9 to 1.2 times as much. Each tonne avoided costs 630 to 1,900 dollars, not the 410 at most that equal use would bring | cost_per_mile |
+| about doubles the cost per mile of an electric bus (1.9 and 2.1 times). It then costs 1.8 and 2.5 times as much per mile as a diesel bus, instead of 0.9 and 1.2 times at equal distance | cost_per_mile |
 | An electric bus then costs 1.75 and 2.54 times as much per mile as a diesel bus, and 0.94 and 1.20 times at equal distance | cost_per_mile |
 
 ## Table 1
@@ -285,7 +290,6 @@ The script checks that the results bear them out.
 | electric buses come no closer to others where daily distances are short | what_holds_the_gap: by_length_of_duties |
 | Electric buses are given less work | duties: fleets |
 | Over all fleets the gap runs through the day | duties: on_the_road |
-| In Oakland the gap opens only in the evening; in Seattle's 40 ft fleet, the largest, it closes then | duties: on_the_road, fleets |
 | In Chicago and Oakland electric buses were given fewer duties a day, elsewhere mostly shorter ones | duties: fleets |
 | on routes that electric buses already serve it would be about half | duties: if_duties_were_traded |
 | Three of six versions of this test set Proterra apart; the other three, among them the two limited to ages seen before and after the failure, do not | proterra: at_given_age, proterra_against_other_makers |
@@ -297,8 +301,11 @@ The script checks that the results bear them out.
 | overstates the carbon avoided | shortfall: carbon, electric_buses_per_combustion_bus |
 | gap has not narrowed since 2020 | earlier_technologies: battery_against_diesel; since_purchase: by_build_year; national_statistics: united_states |
 | hybrid buses nearly matched diesel ones when new | earlier_technologies: pooled |
-| electric buses go out as often as diesel buses of the same operator and age | israel_bus_days: built_since_2022 |
-| used alike, they cost about the same | cost_per_mile: at_the_distance_of_combustion_buses |
+| electric buses built since 2022 go out as often as comparable diesel buses | israel_bus_days: built_since_2022 |
+| low use about doubles the cost per mile of buying, maintaining and powering one | cost_per_mile: own_distance_over_equal_distance |
+| range explains only part of it | what_holds_the_gap: pooled |
+| Most of the gap is not inherent in the technology | national_statistics, finland_and_us_odometers, denmark_odometers, israel_odometers |
+| in the United States at every hour | same_clock: on_the_road |
 | Two links account for most of the gap | what_holds_the_gap: pooled |
 | beyond the longest days of electric buses in half of the ten fleets | what_holds_the_gap: range, by_length_of_duties |
 | they were no more frequent than among other buses | long_absences: autumn_2026 |

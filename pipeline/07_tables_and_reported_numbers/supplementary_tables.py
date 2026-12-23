@@ -467,9 +467,10 @@ def netherlands():
 
 def one_week():
     us, r = load('same_clock'), load('israel_bus_days')
-    israel, alike = r['levels_built_since_2022'], r['built_since_2022']
+    israel, alike, earlier = r['levels_built_since_2022'], r['built_since_2022'], r['built_2017_to_2021']
     odometers = load('israel_odometers')['built_since_2022_against_diesel']
     measures = ('days_in_service', 'hours_on_such_days', 'out_on_none_of_six_days')
+    every, recent = us['all_electric_buses'], us['built_since_2022']
 
     def row(name, buses, electric, other):
         days, hours, none = ((electric[m], other[m]) for m in measures)
@@ -485,8 +486,12 @@ def one_week():
         x = r[key]
         return f'{with_interval(x["days_in_service"])}, {with_interval(x["hours_on_such_days"])} and {with_interval(x["km_per_bus"])}'
 
-    fleets = us['fleets']
-    ratio = us['electric_over_other']
+    def us_ratios(x):
+        days, hours = (x['electric_over_other'][m] for m in measures[:2])
+        left_out = '–'.join(two(y) for y in days['without_one_city'])
+        return f'days {with_interval(days)}, or {left_out} without any one city, and hours {with_interval(hours)}'
+
+    parts = ', '.join(f'{ALL_FLEETS[fleet]["name"]} {x["buses"]}' for fleet, x in us['fleets_built_since_2022'].items())
     return (
         'One week in Israel and the same days in US cities',
         [
@@ -504,9 +509,15 @@ def one_week():
                     x['electric'],
                     x['combustion'],
                 )
-                for fleet, x in fleets.items()
+                for fleet, x in us['fleets'].items()
             ),
-            row('Ten US fleets, mean', '–', us['mean_of_fleets']['electric'], us['mean_of_fleets']['combustion']),
+            row('Ten US fleets', f'{every["electric_buses"]} and others', every['electric'], every['combustion']),
+            row(
+                'Of these, electric buses built since 2022, in six fleets',
+                f'{recent["electric_buses"]} and others',
+                recent['electric'],
+                recent['combustion'],
+            ),
             row(
                 'Israel, city buses built since 2022',
                 f'{thousands(israel["electric"]["buses"])} and {thousands(israel["diesel"]["buses"])}',
@@ -517,19 +528,26 @@ def one_week():
             ),
         ],
         'Electric / other buses. In service means 30 minutes or more on trips. United States: weekdays of the windows of '
-        'Supplementary Tables 9 and 10; the last column takes all spells of six days that begin on a Thursday. Israel: every city '
-        'bus of the country built in 2022–2025 at an operator with electric and diesel buses of the same build year, read every ten '
-        f'minutes from {r["days_read"][0]} to {r["days_read"][-1]}: four working days (Sunday to Thursday), a Friday and a Saturday; '
-        'diesel buses are weighted to the operators and build years of the electric ones. Electric over other buses, each US fleet '
-        f'alike and with an interval from leaving out one city at a time: days {with_interval(ratio["days_in_service"])}, hours '
-        f'{with_interval(ratio["hours_on_such_days"])}. In Israel, compared within operator, build year and size with intervals '
+        'Supplementary Tables 9 and 10; the last column takes all spells of six days that begin on a Thursday. In the rows for all '
+        'fleets each electric bus counts alike and the other buses of a fleet get the weight of its electric ones. Electric over '
+        f'other buses, with intervals from resampling buses: {us_ratios(every)}; built since 2022 ({parts}): {us_ratios(recent)}. '
+        'Israel: city buses built in 2022–2025, read every ten minutes from '
+        f'{r["days_read"][0]} to {r["days_read"][-1]}: four working days (Sunday to Thursday), a Friday and a Saturday. The row '
+        'takes electric buses for which there are diesel buses of the same operator, build year and size, and gives these diesel '
+        f'buses the weight of the electric ones. The ratios rest on {thousands(alike["electric_buses"])} electric and '
+        f'{thousands(alike["other_buses"])} diesel buses of the same operator and build year, adjusted for size, with intervals '
         f'clustered by {alike["days_in_service"]["agencies"]} operators: days {with_interval(alike["days_in_service"])}, hours '
         f'{with_interval(alike["hours_on_such_days"])}, speed {with_interval(alike["km_an_hour"])}, distance '
-        f'{with_interval(alike["km_per_bus"])}; the odometers of the same build years give {with_interval(odometers)}. Days, hours '
-        f'and distance within clusters of lines: {variant("built_since_2022_same_cluster_of_lines")}; against diesel and gas buses: '
-        f'{variant("built_since_2022_against_diesel_and_gas")}; built since 2018: {variant("built_since_2018")}. Days in service '
-        f'with a break of two hours or more: electric {percent(israel["electric"]["days_with_a_break_of_two_hours"])}%, diesel '
-        f'{percent(israel["diesel"]["days_with_a_break_of_two_hours"])}%.',
+        f'{with_interval(alike["km_per_bus"])} on working days and {with_interval(alike["km_per_bus_on_all_days"])} on all six days; '
+        f'the odometers of buses of the same build years give {with_interval(odometers)}. Hours a bus, days in the depot included: '
+        f'{with_interval(alike["hours_per_bus_until_seven_in_the_evening"])} until seven in the evening and '
+        f'{with_interval(alike["hours_per_bus_after_that"])} after that. Days, hours and distance within clusters of lines: '
+        f'{variant("built_since_2022_same_cluster_of_lines")}; against diesel and gas buses: '
+        f'{variant("built_since_2022_against_diesel_and_gas")}; built since 2018: {variant("built_since_2018")}. Of the '
+        f'{earlier["electric"]["buses"]} electric city buses built in 2017–2021, {percent(earlier["electric"]["days_in_service"])}% '
+        f'were in service on a working day, or {percent(earlier["electric_without_that_group"])}% without the '
+        f'{earlier["largest_group_of_one_operator_with_none_out"]} buses of one operator none of which went out, against '
+        f'{percent(earlier["diesel"]["days_in_service"])}% of {thousands(earlier["diesel"]["buses"])} diesel buses.',
     )
 
 

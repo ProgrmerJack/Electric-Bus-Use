@@ -3,7 +3,7 @@
 Reads   data/extracts/denmark_buses.csv.gz: the buses licensed for scheduled service in the open extract of the motor
         register, 20 December 2026, including those since taken off the road
 Writes  results/denmark_odometers.json
-Paper   Abstract; section 2.2; Fig. 2b; Supplementary Fig. 1; Supplementary Table 5
+Paper   Section 2.2; Fig. 2b; Supplementary Fig. 1; Supplementary Table 5
 """
 
 import pathlib

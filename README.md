@@ -11,8 +11,9 @@ Governments count the clean vehicles they buy. This paper measures how far they 
 | Distance of electric buses bought in 2017–2022, relative to combustion buses bought beside them | 0.38 [0.32, 0.44] |
 | The same in the United States on measures that other countries' records allow | 0.43–0.51 |
 | The lowest figure on these measures in seven other countries, latest year | 0.71 |
-| Electric buses in service on a weekday in ten US fleets, against other buses | 47% and 78% |
-| Days in service of electric city buses in Israel, relative to diesel buses of the same operator and build year | 0.99 [0.93, 1.05] |
+| Electric buses in service on a weekday in ten US fleets, against other buses | 55% and 80% |
+| The same for electric buses built since 2022 | 63% and 80% |
+| Days in service of electric city buses built since 2022 in Israel, relative to diesel buses of the same operator and build year | 0.99 [0.93, 1.05] |
 | Cost per mile of an electric bus over a diesel bus, at the distances they run and at equal distance | 1.8–2.5 and 0.9–1.2 |
 | Share of the lost distance that lies in absences of two weeks or more, in eight US cities | 39 [26, 52]% |
 | Share that lies in shorter hours on days in service | 39 [25, 53]% |
@@ -22,7 +23,7 @@ Governments count the clean vehicles they buy. This paper measures how far they 
 
 The paper also asks what became of buses after their maker failed, was sold or left the market. Its supplement adds the cars of one failed maker, Fisker, and a test of California's minimum mileage for state vehicles.
 
-Version 1.2.0 adds a week of positions of every bus in Israel, the same measures for the US fleets, the cost per mile and the spread across agencies; all earlier results are unchanged. There is a new Fig. 4 and a new Supplementary Table 13, and later tables move up by one. In version 1.1.0 the two topics had moved from the paper to its supplement.
+Version 1.2.0 adds a week of positions of every bus in Israel, the same measures for the US fleets and the cost per mile; all earlier results are unchanged. There is a new Fig. 4 and a new Supplementary Table 13, and later tables move up by one. In version 1.1.0 the two topics had moved from the paper to its supplement.
 
 ---
 
@@ -135,7 +136,6 @@ Folders are given by their number. Each script writes the result file of the sam
 | Supplementary Fig. 4, Supplementary Table 35 (the minimum mileage) | `06/minimum_mileage_rule.py` |
 | Supplementary Table 31 (Toronto) | `05/toronto.py` |
 | Abstract, Discussion, Methods (cost per mile) | `02/cost_per_mile.py` |
-| Section 2.1 (the same maker at different agencies) | `02/spread_across_agencies.py` |
 | Discussion (miles, diesel, carbon, buses needed), Supplementary Table 30 | `02/shortfall.py`, `03/finland_and_us_odometers.py` |
 | Supplementary Table 27 (editions of the inventory) | `01/build_fleet_panel.py` |
 

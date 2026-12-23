@@ -8,7 +8,7 @@ fleets evaluated by the national laboratory (evaluation_logs.py).
 Reads   data/coded/oakland_by_technology_2025.csv (typed from AC Transit, Zero Emission Program Annual Progress Report,
         24 June 2026, Figs 13, 18 and 22)
 Writes  results/oakland_by_technology.json
-Paper   Section 2.5; Supplementary Table 19
+Paper   Section 2.6; Supplementary Table 19
 """
 
 import pathlib

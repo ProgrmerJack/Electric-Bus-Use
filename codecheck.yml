@@ -29,13 +29,11 @@ manifest:
   - file: results/israel_odometers.json
     comment: Odometers in Israel (Fig. 2b, Supplementary Table 6)
   - file: results/israel_bus_days.json
-    comment: One week of every city bus in Israel (abstract, Fig. 4b, Supplementary Table 13)
+    comment: One week of every city bus in Israel (abstract, Fig. 4c, Supplementary Table 13)
   - file: results/same_clock.json
-    comment: US fleets by the same measures (abstract, Fig. 4a, Supplementary Table 13)
+    comment: US fleets by the same measures (abstract, Fig. 4a and b, Supplementary Table 13)
   - file: results/cost_per_mile.json
-    comment: Cost per mile and per tonne at the measured distances (abstract, Discussion)
-  - file: results/spread_across_agencies.json
-    comment: The same maker at different agencies (section 2.1)
+    comment: Cost per mile at the measured distances (abstract, Discussion)
   - file: results/owners_in_new_york.json
     comment: Electric cars by owner in New York (abstract, Fig. 5c, Supplementary Tables 25 and 26)
   - file: results/owners_in_massachusetts.json

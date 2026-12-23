@@ -11,7 +11,7 @@ longer day is replaced by an average day within that range. The distance lost in
 
 Reads   results/bus_positions.json and long_absences.json, data/extracts/us_bus_positions/ and the panel
 Writes  results/what_holds_the_gap.json
-Paper   Abstract; sections 2.3 and 2.4; Fig. 3c; Table 1; Supplementary Table 11
+Paper   Abstract; sections 2.3 and 2.5; Fig. 3c; Table 1; Supplementary Table 11
 """
 
 import pathlib

@@ -5,7 +5,7 @@ after the exit over before, relative to other makers' buses at agencies that hel
 model, and Proterra beside them.
 
 Writes  results/other_makers.json
-Paper   Section 2.5; Supplementary Figs. 2 and 3a-e; Supplementary Tables 21 and 22
+Paper   Section 2.6; Supplementary Figs. 2 and 3a-e; Supplementary Tables 21 and 22
 """
 
 import pathlib

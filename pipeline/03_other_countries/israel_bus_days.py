@@ -3,7 +3,8 @@
 Buses built since 2022, when electric buses came in number, are compared with diesel buses of the same operator and build year,
 by the rules used for US cities: a bus is in service on a day with 30 minutes or more on trips. The work of a bus is taken apart
 into days, hours on such a day and speed, each with the Poisson model of the odometers; intervals are clustered by operator. The
-odometers of the same buses check the result (israel_odometers.py).
+odometers of buses of the same build years check the result (israel_odometers.py). The few electric buses built before 2022 are
+measured apart.
 
 Reads   data/extracts/israel_week.csv.gz, israel_week_buses.csv.gz (stage 00, israel_bus_week.py)
 Writes  results/israel_bus_days.json
@@ -25,6 +26,7 @@ STEP, IN_SERVICE = 10, 30  # minutes between two readings; minutes that make a d
 SLOTS = 24 * 60 // STEP
 WEEKEND = ('Friday', 'Saturday')
 CLOCK = range(4, 25)  # hours of the clock shown
+EVENING = 19  # hours before and after are also compared apart
 A_BREAK = 120  # minutes off the road between two spells of a day
 OUTCOMES = {  # link: what is counted, over what
     'days_in_service': ('days', 'working_days'),
@@ -32,6 +34,9 @@ OUTCOMES = {  # link: what is counted, over what
     'km_an_hour': ('km', 'hours'),
     'hours_per_bus': ('hours', 'working_days'),
     'km_per_bus': ('km', 'working_days'),
+    'hours_per_bus_until_seven_in_the_evening': ('early_hours', 'working_days'),
+    'hours_per_bus_after_that': ('late_hours', 'working_days'),
+    'km_per_bus_on_all_days': ('km_on_all_days', 'all_days'),
 }
 
 
@@ -41,6 +46,7 @@ def load_week():
     days = pd.read_csv(EXTRACTS / 'israel_week.csv.gz', dtype={'slots': str})
     slots = np.array([[int(bit) for bit in f'{int(x, 16):0{SLOTS}b}'] for x in days.slots], dtype=np.int8)
     days['minutes'] = slots.sum(axis=1) * STEP
+    days['late_minutes'] = slots[:, (EVENING - 3) * 60 // STEP :].sum(axis=1) * STEP
     days['in_service'] = days.minutes >= IN_SERVICE
     days['working_day'] = ~pd.to_datetime(days.date).dt.day_name().isin(WEEKEND)
     return buses, days, slots
@@ -61,12 +67,14 @@ def per_bus(buses, days):
     working = out[out.working_day].groupby('bus')
     d = buses.set_index('bus')
     d['days'], d['hours'], d['km'] = working.size(), working.minutes.sum() / 60, working.km.sum()
-    d['out_at_all'] = out.groupby('bus').size()
-    d = d.fillna({name: 0.0 for name in ('days', 'hours', 'km', 'out_at_all')})
-    d['working_days'] = float(days[days.working_day].date.nunique())
+    d['late_hours'] = working.late_minutes.sum() / 60
+    d['out_at_all'], d['km_on_all_days'] = out.groupby('bus').size(), out.groupby('bus').km.sum()
+    d = d.fillna({name: 0.0 for name in ('days', 'hours', 'km', 'late_hours', 'out_at_all', 'km_on_all_days')})
+    d['early_hours'] = d.hours - d.late_hours
+    d['working_days'], d['all_days'] = float(days[days.working_day].date.nunique()), float(days.date.nunique())
     d['is_electric'] = d.drive.eq('electric')
     d['operator_built'], d['cluster_built'] = group_id(d.operator, d.built), group_id(d.cluster, d.built)
-    d['size_built'] = group_id(d['size'], d.built)
+    d['size_built'], d['alike'] = group_id(d['size'], d.built), group_id(d.operator, d.built, d['size'])
     return d.reset_index()
 
 
@@ -86,14 +94,14 @@ def like_for_like(d, same='operator_built'):
 
 
 def weights(d):
-    """Diesel buses get the mix of operators and build years of the electric ones."""
-    number = d.groupby(['operator_built', 'is_electric']).size().unstack()
-    return np.where(d.is_electric, 1.0, d.operator_built.map(number[True] / number[False]))
+    """Diesel buses get the mix of operators, build years and sizes of the electric ones."""
+    number = d.groupby(['alike', 'is_electric']).size().unstack()
+    return np.where(d.is_electric, 1.0, d.alike.map(number[True] / number[False]))
 
 
 def levels(d, days, slots):
     """Shares and means behind the ratios, diesel buses weighted; the share on the road by the clock; breaks in the day."""
-    d = with_both_kinds(d)
+    d = with_both_kinds(d, 'alike')
     d = d.assign(weight=weights(d))
     spells = days.assign(longest_break=longest_break(slots))
     # a few minutes are missing from the archive: a slot counts on the days on which any bus has a message in it
@@ -116,10 +124,25 @@ def levels(d, days, slots):
     return {'from_hour': list(CLOCK), **result}
 
 
+def built_earlier(d):
+    """The few electric city buses built in 2017-2021 beside all diesel ones of those years, without a model."""
+    d = d[d.built.between(2017, 2021) & (d.drive != 'gas')]
+    result = {}
+    for name, group in (('electric', d[d.is_electric]), ('diesel', d[~d.is_electric])):
+        result[name] = {'buses': len(group), 'days_in_service': (group.days / group.working_days).mean()}
+    electric = d[d.is_electric]
+    idle = electric.groupby('operator').agg(buses=('bus', 'size'), out=('out_at_all', 'sum'))
+    largest = idle[idle.out == 0].buses.max()
+    result['largest_group_of_one_operator_with_none_out'] = largest
+    rest = electric[~electric.operator.isin(idle[(idle.out == 0) & (idle.buses == largest)].index)]
+    result['electric_without_that_group'] = (rest.days / rest.working_days).mean()
+    return result
+
+
 def main():
     buses, days, slots = load_week()
-    d = per_bus(buses, days)
-    d = d[d.built.between(2018, 2025)]
+    every = per_bus(buses, days)
+    d = every[every.built.between(2018, 2025)]
     diesel, recent = d[d.drive != 'gas'], d.built >= 2022
     save(
         'israel_bus_days',
@@ -130,6 +153,8 @@ def main():
             'built_since_2022_same_cluster_of_lines': like_for_like(diesel[diesel.built >= 2022], 'cluster_built'),
             'built_since_2022_against_diesel_and_gas': like_for_like(d[recent]),
             'built_since_2018': like_for_like(diesel),
+            'electric_buses_built_2022_to_2025': int((recent & d.is_electric).sum()),
+            'built_2017_to_2021': built_earlier(every),
             'levels_built_since_2022': levels(diesel[diesel.built >= 2022], days, slots),
         },
     )

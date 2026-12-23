@@ -1,10 +1,11 @@
 """US cities measured as Israel is: how many of all buses owned are out on a working day, and on the road at each hour?
 
 The ten US fleets with a comparison, by the rules of israel_bus_days.py: weekdays of the windows read day by day; buses in service
-on none of six days in a row that begin on a Thursday (in Israel the days read are 17 to 22 December); and, for the eight fleets
-whose hours are known, the share of all buses owned that are on the road.
+on none of six days in a row that begin on a Thursday (in Israel the days read are 17 to 22 December); and, where the hours are
+known, the share of all buses owned that are on the road. Israel's buses were built since 2022, so the US electric buses built
+since then are also measured alone. Each electric bus counts alike; the other buses of a fleet get the weight of its electric ones.
 
-Reads   data/extracts/us_bus_positions/every_day_*.csv.gz, autumn_2026_*.csv.gz; data/extracts/us_bus_duties/
+Reads   data/extracts/us_bus_positions/, data/extracts/us_bus_duties/
 Writes  results/same_clock.json
 Paper   Abstract; section 2.4; Fig. 4; Supplementary Table 13
 """
@@ -14,28 +15,38 @@ import sys
 
 import numpy as np
 import pandas as pd
-from scipy.stats import t as student
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 from paths import DUTIES, POSITIONS
-from positions import ALL_FLEETS, FLEETS, FLEETS_2026, IN_SERVICE, city_of, expand, numbers, sampled_days
+from positions import (
+    ALL_FLEETS,
+    BUILT_SINCE_2022,
+    FLEETS,
+    FLEETS_2026,
+    IN_SERVICE,
+    city_of,
+    expand,
+    numbers,
+    sampled_days,
+)
 from storage import save
 
 GROUPS = ('electric', 'combustion')
 HOURS_KNOWN = ('chicago', 'newyork40', 'newyork60', 'boston', 'oakland', 'seattle40', 'seattle60', 'madison')
-COMPARED = [*FLEETS, *(fleet for fleet in FLEETS_2026 if numbers(fleet, 'combustion'))]
+COMPARED = {fleet: ALL_FLEETS[fleet]['electric'] for fleet in (*FLEETS, *FLEETS_2026) if numbers(fleet, 'combustion')}
 CLOCK = range(4, 25)
 SIX_DAYS, THURSDAY = 6, 3
+DRAWS, SEED = 2000, 1
 
 
-def minutes_by_day(fleet, group):
+def minutes_by_day(fleet, ids):
     """One row per bus, one column per day of the window; days before a new bus first appears are left empty."""
     if fleet in FLEETS_2026:
         days = sampled_days(fleet)
     else:
         days = pd.read_csv(POSITIONS / f'every_day_{city_of(fleet)}_2025.csv.gz')
     dates = pd.date_range(days.date.min(), days.date.max()).strftime('%Y-%m-%d')
-    ids, new = numbers(fleet, group), set(expand(ALL_FLEETS[fleet].get('delivered', [])))
+    new = set(expand(ALL_FLEETS[fleet].get('delivered', [])))
     table = days[days.bus.isin(ids)].pivot_table(index='bus', columns='date', values='minutes', aggfunc='sum')
     table = table.reindex(index=ids, columns=dates).fillna(0.0)
     for bus in new & set(ids):
@@ -44,70 +55,131 @@ def minutes_by_day(fleet, group):
     return table.dropna(how='all')
 
 
-def by_the_day(fleet):
-    result = {}
-    for group in GROUPS:
-        table = minutes_by_day(fleet, group)
-        weekday = pd.to_datetime(table.columns).day_of_week
-        on_weekdays = table.loc[:, weekday < 5].to_numpy()
-        on_weekdays = on_weekdays[~np.isnan(on_weekdays)]
-        out = on_weekdays >= IN_SERVICE
-        starts = [i for i in np.flatnonzero(weekday == THURSDAY) if i + SIX_DAYS <= table.shape[1]]
-        six_days = np.concatenate([table.iloc[:, i : i + SIX_DAYS].dropna().to_numpy() for i in starts])
-        result[group] = {
-            'buses': len(table),
-            'days_in_service': out.mean(),
-            'hours_on_such_days': on_weekdays[out].mean() / 60,
-            'out_on_none_of_six_days': (six_days < IN_SERVICE).all(axis=1).mean(),
-        }
-    return result
+def per_bus(fleet, ids):
+    """For each bus: weekdays owned, weekdays in service, hours on them, spells of six days and those without service."""
+    table = minutes_by_day(fleet, ids)
+    weekday = pd.to_datetime(table.columns).day_of_week
+    on_weekdays = table.loc[:, weekday < 5].to_numpy()
+    out = np.nan_to_num(on_weekdays) >= IN_SERVICE
+    starts = [i for i in np.flatnonzero(weekday == THURSDAY) if i + SIX_DAYS <= table.shape[1]]
+    spells = np.stack([table.iloc[:, i : i + SIX_DAYS].to_numpy() for i in starts])
+    counted = ~np.isnan(spells).any(axis=2)
+    without = counted & (np.nan_to_num(spells) < IN_SERVICE).all(axis=2)
+    return np.column_stack(
+        [
+            (~np.isnan(on_weekdays)).sum(axis=1),
+            out.sum(axis=1),
+            np.where(out, on_weekdays, 0).sum(axis=1) / 60,
+            counted.sum(axis=0),
+            without.sum(axis=0),
+        ]
+    ).astype(float)
 
 
-def geometric_mean(fleets, measure):
-    """Electric over other buses, each fleet alike, with an interval from leaving out one city at a time."""
-    logs = pd.Series({fleet: np.log(x['electric'][measure] / x['combustion'][measure]) for fleet, x in fleets.items()})
-    cities = pd.Series({fleet: city_of(fleet) for fleet in fleets})
-    without = np.array([logs[cities != city].mean() for city in cities.unique()])
-    n = len(without)
-    half = student.ppf(0.975, n - 1) * np.sqrt((n - 1) / n * ((without - without.mean()) ** 2).sum())
-    return {'ratio': np.exp(logs.mean()), 'low': np.exp(logs.mean() - half), 'high': np.exp(logs.mean() + half)}
+def measures(rows):
+    owned, out, hours, spells, without = rows.sum(axis=0)
+    return np.array([out / owned, hours / out if out else np.nan, without / spells])
 
 
-def by_the_clock():
-    """Share of all buses owned on the road, weekdays; each electric bus alike, other buses with the weight of their fleet's."""
+NAMES = ('days_in_service', 'hours_on_such_days', 'out_on_none_of_six_days')
+
+
+def together(buses):
+    """All fleets, each electric bus alike, with the ratio of days and hours and two intervals: buses, and cities left out."""
+    weight = np.array([len(x['electric']) for x in buses.values()], float)
+
+    def level(some, w):
+        return {g: np.average([measures(x[g]) for x in some], axis=0, weights=w) for g in GROUPS}
+
+    everything = level(list(buses.values()), weight)
+    rng = np.random.default_rng(SEED)
+    drawn = []
+    for _ in range(DRAWS):
+        some = [{g: x[g][rng.integers(0, len(x[g]), len(x[g]))] for g in GROUPS} for x in buses.values()]
+        one = level(some, weight)
+        drawn.append(one['electric'] / one['combustion'])
+    low, high = np.nanpercentile(drawn, [2.5, 97.5], axis=0)
+    cities = np.array([city_of(fleet) for fleet in buses])
+    left_out = []
+    for city in dict.fromkeys(cities):
+        rest = cities != city
+        one = level([x for x, keep in zip(buses.values(), rest) if keep], weight[rest])
+        left_out.append(one['electric'] / one['combustion'])
+    ratio = everything['electric'] / everything['combustion']
+    return {
+        'electric_buses': int(weight.sum()),
+        'cities': len(set(cities)),
+        **{g: dict(zip(NAMES, everything[g])) for g in GROUPS},
+        'electric_over_other': {
+            name: {
+                'ratio': ratio[i],
+                'low': low[i],
+                'high': high[i],
+                'without_one_city': [min(x[i] for x in left_out), max(x[i] for x in left_out)],
+            }
+            for i, name in enumerate(NAMES[:2])
+        },
+    }
+
+
+def owned_weekdays(fleet, ids, weekdays):
+    """Weekdays read on which each bus was owned: a bus delivered in the period counts from its first appearance."""
+    new = set(expand(ALL_FLEETS[fleet].get('delivered', []))) & set(ids)
+    first = sampled_days(fleet).groupby('bus').date.min() if new else {}
+    return sum(
+        sum(day >= first[bus] for day in weekdays) if bus in new else len(weekdays)
+        for bus in ids
+        if bus not in new or bus in first
+    )
+
+
+def by_the_clock(electric):
+    """Share of all buses owned that are on the road on weekdays, from each hour to the next."""
     curves, weight = {group: [] for group in GROUPS}, []
-    for fleet in HOURS_KNOWN:
+    for fleet, ranges in electric.items():
         hours = pd.read_csv(DUTIES / f'hours_{city_of(fleet)}.csv.gz')
         dates = pd.read_csv(DUTIES / f'duties_{city_of(fleet)}.csv.gz', usecols=['date']).date.unique()
         weekdays = [d for d in dates if pd.Timestamp(d).weekday() < 5 and d >= ALL_FLEETS[fleet]['start']]
-        new = set(expand(ALL_FLEETS[fleet].get('delivered', [])))
-        for group in GROUPS:
-            ids = numbers(fleet, group)
-            own = hours[hours.bus.isin(ids)]
-            owned = len([bus for bus in ids if bus not in new or bus in set(own.bus)])
-            curves[group].append([own[str(hour)].sum() / 60 / (owned * len(weekdays)) for hour in CLOCK])
+        for group, ids in (('electric', expand(ranges)), ('combustion', numbers(fleet, 'combustion'))):
+            own, owned = hours[hours.bus.isin(ids)], owned_weekdays(fleet, ids, weekdays)
+            curves[group].append([own[str(hour)].sum() / 60 / owned for hour in CLOCK])
             if group == 'electric':
-                weight.append(owned)
+                weight.append(owned / len(weekdays))
     return {
         'from_hour': list(CLOCK),
-        'fleets': len(HOURS_KNOWN),
+        'fleets': len(electric),
+        'cities': len({city_of(fleet) for fleet in electric}),
+        'electric_buses': round(sum(weight)),
         **{group: np.average(curves[group], axis=0, weights=weight) for group in GROUPS},
     }
 
 
 def main():
-    fleets = {fleet: by_the_day(fleet) for fleet in COMPARED}
-    measures = ('days_in_service', 'hours_on_such_days', 'out_on_none_of_six_days')
+    others = {fleet: per_bus(fleet, numbers(fleet, 'combustion')) for fleet in COMPARED}
+    samples = {'all_electric_buses': COMPARED, 'built_since_2022': BUILT_SINCE_2022}
+    buses = {
+        name: {
+            fleet: {'electric': per_bus(fleet, expand(ranges)), 'combustion': others[fleet]}
+            for fleet, ranges in sample.items()
+        }
+        for name, sample in samples.items()
+    }
     save(
         'same_clock',
         {
-            'fleets': fleets,
-            'mean_of_fleets': {
-                group: {measure: np.mean([x[group][measure] for x in fleets.values()]) for measure in measures}
-                for group in GROUPS
+            'fleets': {
+                fleet: {g: {'buses': len(x[g]), **dict(zip(NAMES, measures(x[g])))} for g in GROUPS}
+                for fleet, x in buses['all_electric_buses'].items()
             },
-            'electric_over_other': {measure: geometric_mean(fleets, measure) for measure in measures[:2]},
-            'on_the_road': by_the_clock(),
+            'fleets_built_since_2022': {
+                fleet: {'buses': len(x['electric']), **dict(zip(NAMES, measures(x['electric'])))}
+                for fleet, x in buses['built_since_2022'].items()
+            },
+            **{name: together(sample) for name, sample in buses.items()},
+            'on_the_road': by_the_clock({f: COMPARED[f] for f in HOURS_KNOWN}),
+            'on_the_road_built_since_2022': by_the_clock(
+                {f: r for f, r in BUILT_SINCE_2022.items() if f in HOURS_KNOWN}
+            ),
         },
     )
 

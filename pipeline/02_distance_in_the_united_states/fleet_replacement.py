@@ -7,7 +7,7 @@ allow for unequal variance.
 Range: if range caps the distance of electric buses, they do not run further where combustion buses do.
 
 Writes  results/fleet_replacement.json
-Paper   Section 2.4; Supplementary Note 1; Supplementary Table 17
+Paper   Sections 2.1 and 2.5; Supplementary Note 1; Supplementary Table 17
 """
 
 import pathlib

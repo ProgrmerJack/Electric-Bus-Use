@@ -113,6 +113,15 @@ MADISON_WITH_PARKED_BUSES = {
         'electric': [(2301, 2362), (2001, 2003)],
     }
 }
+# electric buses built since 2022, by the build years in the federal inventory of 2025; Seattle's from 1018 on came later
+BUILT_SINCE_2022 = {
+    'newyork40': [(4965, 5024)],
+    'sanfrancisco': [(5005, 5006), (5010, 5012)],
+    'oakland': [(8008, 8028)],
+    'santamonica': [(2501, 2515)],
+    'seattle40': [(1000, 1099)],
+    'madison': [(2301, 2362)],
+}
 AUTUMN_2026 = {**FLEETS_2026, **SEATTLE_BY_MAKER, **MADISON_WITH_PARKED_BUSES}
 ALL_FLEETS = {**FLEETS, **AUTUMN_2026}
 

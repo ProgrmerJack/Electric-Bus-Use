@@ -2,7 +2,7 @@
 
 Reads   data/extracts/israel_buses_2026-12-22.csv.gz: every bus in public transport, with its odometer
 Writes  results/israel_odometers.json
-Paper   Abstract; section 2.2; Fig. 2b; Supplementary Table 6
+Paper   Abstract; sections 2.2 and 2.4; Fig. 2b; Supplementary Table 6
 """
 
 import pathlib

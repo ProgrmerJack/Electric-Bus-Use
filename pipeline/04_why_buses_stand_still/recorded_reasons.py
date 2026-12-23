@@ -6,7 +6,7 @@ Miami-Dade County's list of electric buses out of service for 30 days or more on
 Reads   data/derived/inventory_notes_2021_2025.csv.gz, inventory_totals_2021_2025.csv
         data/coded/agency_notes_on_electric_buses.csv, miami_dade_electric_buses_out_2026-03-01.csv
 Writes  results/recorded_reasons.json
-Paper   Section 2.5; Supplementary Note 3; Supplementary Fig. 3i; Supplementary Tables 18 and 32
+Paper   Section 2.6; Supplementary Note 3; Supplementary Fig. 3i; Supplementary Tables 18 and 32
 """
 
 import pathlib

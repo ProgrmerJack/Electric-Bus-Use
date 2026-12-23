@@ -8,6 +8,7 @@ present, every statement must appear in it word for word; numbers in the text th
 printed, so that none slips in unchecked. The exit code is 1 if anything does not match.
 """
 
+import math
 import pathlib
 import re
 import sys
@@ -86,7 +87,7 @@ def share_with_interval(x):
 
 def abstract():
     p, state = load('since_purchase')['all_makers'], load('state_vehicles')['all']
-    dear, clock = load('cost_per_mile').values(), load('same_clock')['mean_of_fleets']
+    every, recent = (load('same_clock')[group] for group in ('all_electric_buses', 'built_since_2022'))
     return [
         (
             f'have covered {percent(p["ratio"])}% (95% interval {percent(p["low"])}–{percent(p["high"])}%) of the '
@@ -98,14 +99,14 @@ def abstract():
             'since_purchase: all_makers; shortfall: carbon',
         ),
         (
-            f'Such low use makes an electric bus {one(min(x["at_own_distance"]["over_diesel"] for x in dear))} to '
-            f'{one(max(x["at_own_distance"]["over_diesel"] for x in dear))} times as dear per mile as a diesel one',
-            'cost_per_mile: at_own_distance',
+            f'In eight US cities {percent(every["electric"]["days_in_service"])}% of electric buses go out on a weekday '
+            f'({percent(recent["electric"]["days_in_service"])}% of those built since 2022), against '
+            f'{percent(every["combustion"]["days_in_service"])}% of others',
+            'same_clock: all_electric_buses, built_since_2022',
         ),
         (
-            f'In eight US cities {percent(clock["electric"]["days_in_service"])}% of electric and '
-            f'{percent(clock["combustion"]["days_in_service"])}% of other buses go out on weekdays',
-            'same_clock: mean_of_fleets',
+            f'have run {percent(load("israel_odometers")["built_since_2022_against_diesel"]["ratio"])}% as far',
+            'israel_odometers: built_since_2022_against_diesel',
         ),
         (
             f"California's electric state vehicles lag too ({percent(state['ratio'])}%)",
@@ -133,7 +134,7 @@ def ratios_abroad():
 
 
 def since_purchase():
-    r, now, spread = load('since_purchase'), load('in_2025'), load('spread_across_agencies')
+    r, now = load('since_purchase'), load('in_2025')
     p = r['all_makers']
     bought, miles = p['buses_bought'], p['miles_per_bus_bought_and_year']
     trend = r['change_in_ratio_per_later_build_year']
@@ -180,12 +181,6 @@ def since_purchase():
             f'The ratio was {two(makers["Gillig"]["ratio"])} for Gillig, {two(makers["BYD"]["ratio"])} for BYD, '
             f'{two(makers["New Flyer"]["ratio"])} for New Flyer and {two(makers["Proterra"]["ratio"])} for Proterra',
             'in_2025: by_maker',
-        ),
-        (
-            "from the tenth to the ninetieth percentile of agencies New Flyer's electric buses ran "
-            f'{two(spread["New Flyer"]["tenth"])}–{two(spread["New Flyer"]["ninetieth"])} of the distance of combustion buses in '
-            f"2022–2025, and Gillig's {two(spread['Gillig']['tenth'])}–{two(spread['Gillig']['ninetieth'])}",
-            'spread_across_agencies',
         ),
         (
             f'The ratio is {with_interval(r["owned_by_a_public_agency"])} both for buses owned by a public agency and '
@@ -391,49 +386,79 @@ def where_the_distance_is_lost():
 
 def the_same_clock():
     r, us, dutch = load('israel_bus_days'), load('same_clock'), load('netherlands_bus_days')['all_operators']
-    alike, israel, ratio = r['built_since_2022'], r['levels_built_since_2022'], us['electric_over_other']
-    fleets, noon = us['mean_of_fleets'], us['on_the_road']['from_hour'].index(12)
+    alike, israel, earlier = r['built_since_2022'], r['levels_built_since_2022'], r['built_2017_to_2021']
+    every, recent, clock = us['all_electric_buses'], us['built_since_2022'], us['on_the_road_built_since_2022']
+    noon, ratio = clock['from_hour'].index(12), recent['electric_over_other']
     clusters, longer = r['built_since_2022_same_cluster_of_lines'], r['built_since_2018']
     odometers = load('israel_odometers')['built_since_2022_against_diesel']
+    left_out = ratio['days_in_service']['without_one_city']
     return [
         (
             f'electric buses by VDL were in service on {percent(dutch["battery_vdl"]["days_in_service"]["value"])}% of days, and its '
-            'combustion and hybrid buses, which are older, on '
+            'older combustion and hybrid buses on '
             f'{percent(dutch["combustion_and_hybrid_vdl"]["days_in_service"]["value"])}%',
             'netherlands_bus_days: all_operators',
         ),
         (
-            f'compared the {thousands(alike["electric_buses"])} electric city buses built since 2022 with diesel buses of the same '
-            'operator and build year',
-            'israel_bus_days: built_since_2022',
+            f'which exist for {thousands(alike["electric_buses"])} of {thousands(r["electric_buses_built_2022_to_2025"])}',
+            'israel_bus_days: built_since_2022, electric_buses_built_2022_to_2025',
         ),
         (
             f'On working days they were in service {with_interval(alike["days_in_service"])} times as often, for '
-            f'{with_interval(alike["hours_on_such_days"])} of the hours and at {with_interval(alike["km_an_hour"])} of the speed. The '
-            f'product, {with_interval(alike["km_per_bus"])} of the distance, agrees with their odometers ({with_interval(odometers)})',
+            f'{with_interval(alike["hours_on_such_days"])} of the hours and at {with_interval(alike["km_an_hour"])} of the speed',
+            'israel_bus_days: built_since_2022',
+        ),
+        (
+            f'until seven they were on the road for {with_interval(alike["hours_per_bus_until_seven_in_the_evening"])} of the time of '
+            f'diesel buses, after that for {with_interval(alike["hours_per_bus_after_that"])}',
+            'israel_bus_days: built_since_2022',
+        ),
+        (
+            f'Over all six days they ran {with_interval(alike["km_per_bus_on_all_days"])} of the distance; odometers give '
+            f'{with_interval(odometers)}',
             'israel_bus_days: built_since_2022; israel_odometers',
         ),
         (
-            f'Ten US fleets, measured in the same way, stand at {with_interval(ratio["days_in_service"])} for days and '
-            f'{with_interval(ratio["hours_on_such_days"])} for hours',
-            'same_clock: electric_over_other',
+            f'The {earlier["electric"]["buses"]} electric buses built in 2017–2021 do worse: they were in service on '
+            f'{percent(earlier["electric"]["days_in_service"])}% of working days, diesel buses of those years on '
+            f'{percent(earlier["diesel"]["days_in_service"])}%',
+            'israel_bus_days: built_2017_to_2021',
         ),
         (
-            f'at noon on a working day {percent(us["on_the_road"]["combustion"][noon])}% of those in the US fleets are on the road, and '
-            f"{percent(israel['diesel']['on_the_road'][noon])}% of Israel's diesel buses. Of the electric buses it is "
-            f'{percent(israel["electric"]["on_the_road"][noon])}% in Israel and {percent(us["on_the_road"]["electric"][noon])}% in the US '
-            'fleets',
-            'same_clock, israel_bus_days: on_the_road',
+            f'{percent(every["electric"]["days_in_service"])}% of the {every["electric_buses"]} electric buses in ten fleets went out on '
+            f'a weekday, against {percent(every["combustion"]["days_in_service"])}% of the other buses',
+            'same_clock: all_electric_buses',
         ),
         (
-            f"On none of six days in a row did {percent(israel['electric']['out_on_none_of_the_days'])}% of Israel's electric buses go "
-            f'out, against {percent(fleets["electric"]["out_on_none_of_six_days"])}% of the American ones',
-            'israel_bus_days: levels_built_since_2022; same_clock: mean_of_fleets',
+            f'Of the {recent["electric_buses"]} electric buses built since 2022 it was '
+            f'{percent(recent["electric"]["days_in_service"])}%, or {with_interval(ratio["days_in_service"])} times the share of the '
+            f'others, for {with_interval(ratio["hours_on_such_days"])} of the hours',
+            'same_clock: built_since_2022',
+        ),
+        (
+            f'At noon {percent(clock["electric"][noon])}% of them and {percent(clock["combustion"][noon])}% of the others are on the '
+            f'road, in Israel {percent(israel["electric"]["on_the_road"][noon])}% and '
+            f'{percent(israel["diesel"]["on_the_road"][noon])}%',
+            'same_clock: on_the_road_built_since_2022; israel_bus_days: levels_built_since_2022',
+        ),
+        (
+            f'over six days {percent(recent["electric"]["out_on_none_of_six_days"])}% of them never go out, in Israel '
+            f'{percent(israel["electric"]["out_on_none_of_the_days"])}%',
+            'same_clock: built_since_2022; israel_bus_days: levels_built_since_2022',
+        ),
+        (
+            f'the others {one(recent["combustion"]["hours_on_such_days"])} hours, against '
+            f"{one(israel['diesel']['hours_on_such_days'])} for Israel's diesel buses",
+            'same_clock: built_since_2022; israel_bus_days: levels_built_since_2022',
         ),
         (
             f'Within clusters of lines the ratio of days is {with_interval(clusters["days_in_service"])}, and for buses built since 2018 '
             f'{with_interval(longer["days_in_service"])}',
             'israel_bus_days',
+        ),
+        (
+            f'without any one city the ratio of days for buses built since 2022 is {two(left_out[0])}–{two(left_out[1])}',
+            'same_clock: built_since_2022',
         ),
         (
             f'Israel, {thousands(israel["electric"]["buses"])} electric and {thousands(israel["diesel"]["buses"])} diesel city buses built '
@@ -445,20 +470,21 @@ def the_same_clock():
 
 def cost():
     r = load('cost_per_mile')
-    now, alike = ([x[key] for x in r.values()] for key in ('at_own_distance', 'at_the_distance_of_combustion_buses'))
-    over_now, over_alike = ([x['over_diesel'] for x in group] for group in (now, alike))
-    tonne = [x['dollars_per_tonne_avoided'] for x in now]
+    now, alike = (
+        [x[key]['over_diesel'] for x in r.values()]
+        for key in ('at_own_distance', 'at_the_distance_of_combustion_buses')
+    )
+    low_use = [x['own_distance_over_equal_distance'] for x in r.values()]
     return [
         (
-            f'an electric bus costs {one(min(over_now))} to {one(max(over_now))} times as much per mile as a diesel bus at the distances '
-            f'they run; if it ran as far, it would cost {one(min(over_alike))} to {one(max(over_alike))} times as much. Each tonne avoided '
-            f'costs {nearest(min(tonne), -1)} to {nearest(max(tonne), -2)} dollars, not the '
-            f'{nearest(max(x["dollars_per_tonne_avoided"] for x in alike), -1)} at most that equal use would bring',
+            f'about doubles the cost per mile of an electric bus ({one(low_use[0])} and {one(low_use[1])} times). It then costs '
+            f'{one(now[0])} and {one(now[1])} times as much per mile as a diesel bus, instead of {one(alike[0])} and {one(alike[1])} '
+            'times at equal distance',
             'cost_per_mile',
         ),
         (
-            f'An electric bus then costs {two(over_now[0])} and {two(over_now[1])} times as much per mile as a diesel bus, and '
-            f'{two(over_alike[0])} and {two(over_alike[1])} times at equal distance',
+            f'An electric bus then costs {two(now[0])} and {two(now[1])} times as much per mile as a diesel bus, and '
+            f'{two(alike[0])} and {two(alike[1])} times at equal distance',
             'cost_per_mile',
         ),
     ]
@@ -1259,7 +1285,7 @@ SECTIONS = {
     'Earlier technologies came close to diesel': technologies,
     'Electric buses run further elsewhere': other_countries,
     'Long absences and shorter days make up most of the loss': where_the_distance_is_lost,
-    'In Israel electric buses keep the clock of diesel buses': the_same_clock,
+    'In Israel new electric buses go out as often as diesel ones': the_same_clock,
     'Electric buses are given less work': duties_given,
     'Missing parts and repair explain only part of the gap': why_buses_are_away,
     'Spare buses, and fleets that depend on electric ones': spare_buses,
@@ -1321,17 +1347,20 @@ def claims():
     ]
     statistics, israel = load('national_statistics'), load('israel_odometers')
     danish = load('denmark_odometers')
-    against_us = [  # the ratio of each country over that of the United States on the same measure
+    abroad = [  # the ratio of each country and that of the United States on the same measure
         *(
-            statistics[c][max(statistics[c])]['ratio'] / registered
+            (statistics[c][max(statistics[c])]['ratio'], registered)
             for c in ('netherlands', 'sweden', 'norway', 'france')
         ),
-        finnish['same_municipality']['ratio'] / odometers,
-        danish['scheduled_service_only']['ratio']['ratio'] / odometers,
-        israel['against_diesel']['ratio'] / odometers,
+        (finnish['same_municipality']['ratio'], odometers),
+        (danish['scheduled_service_only']['ratio']['ratio'], odometers),
+        (israel['against_diesel']['ratio'], odometers),
     ]
+    against_us = [there / here for there, here in abroad]
+    gap_abroad = [math.log(there) / math.log(here) for there, here in abroad]
     days = load('israel_bus_days')['built_since_2022']['days_in_service']
-    equal_use = [x['at_the_distance_of_combustion_buses']['over_diesel'] for x in load('cost_per_mile').values()]
+    low_use = [x['own_distance_over_equal_distance'] for x in load('cost_per_mile').values()]
+    us = load('same_clock')
     peak = {name: x['at_the_same_agency'] for name, x in load('need_for_electric_buses')['by_cover_of_peak'].items()}
     tonnes = s['carbon']['average_grid']['tonnes_a_year']
     battery, built = load('earlier_technologies')['battery_against_diesel'], load('since_purchase')['by_build_year']
@@ -1420,13 +1449,6 @@ def claims():
             'duties: on_the_road',
         ),
         (
-            "In Oakland the gap opens only in the evening; in Seattle's 40 ft fleet, the largest, it closes then",
-            behind('oakland', 7, 17) == behind('seattle40', 20, 23) == {False}
-            and behind('oakland', 19, 23) == behind('seattle40', 7, 19) == {True}
-            and max(known['fleets'].items(), key=lambda x: x[1]['electric_buses'])[0] == 'seattle40',
-            'duties: on_the_road, fleets',
-        ),
-        (
             'In Chicago and Oakland electric buses were given fewer duties a day, elsewhere mostly shorter ones',
             all(
                 (x['duties_begun_a_day']['ratio'] < x['hours_a_duty_holds']['ratio'])
@@ -1500,14 +1522,34 @@ def claims():
             'earlier_technologies: pooled',
         ),
         (
-            'electric buses go out as often as diesel buses of the same operator and age',
+            'electric buses built since 2022 go out as often as comparable diesel buses',
             days['low'] < 1 < days['high'] and abs(days['ratio'] - 1) < 0.05,
             'israel_bus_days: built_since_2022',
         ),
         (
-            'used alike, they cost about the same',
-            min(equal_use) > 0.9 and max(equal_use) < 1.25,
-            'cost_per_mile: at_the_distance_of_combustion_buses',
+            'low use about doubles the cost per mile of buying, maintaining and powering one',
+            1.8 < min(low_use) and max(low_use) < 2.2,
+            'cost_per_mile: own_distance_over_equal_distance',
+        ),
+        (
+            'range explains only part of it',
+            0 < pooled['range_if_days_are_cut']['low'] and pooled['range_if_duties_cannot_be_split']['high'] < 1,
+            'what_holds_the_gap: pooled',
+        ),
+        (
+            'Most of the gap is not inherent in the technology',
+            # in every other country, measured alike, the gap (in logs) is less than half of the American one
+            max(gap_abroad) < 0.5,
+            'national_statistics, finland_and_us_odometers, denmark_odometers, israel_odometers',
+        ),
+        (
+            'in the United States at every hour',
+            all(
+                electric < 0.8 * other
+                for clock in ('on_the_road', 'on_the_road_built_since_2022')
+                for electric, other in zip(us[clock]['electric'], us[clock]['combustion'])
+            ),
+            'same_clock: on_the_road',
         ),
         (
             'Two links account for most of the gap',

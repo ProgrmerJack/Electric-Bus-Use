@@ -1,29 +1,27 @@
-"""Fig. 4: share of all buses owned that are on the road on a working day, by the hour, in US cities (a) and in Israel (b)."""
+"""Fig. 4: share of all buses owned that are on the road on a working day, by the hour: US fleets, all electric buses (a) and
+those built since 2022 (b), and Israel (c)."""
 
 from style import BLUE, GREY, SMALL, load, plt, save, tag
 
-us, israel = load('same_clock')['on_the_road'], load('israel_bus_days')['levels_built_since_2022']
-fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.7), sharey=True, gridspec_kw={'wspace': 0.12})
+us, israel = load('same_clock'), load('israel_bus_days')['levels_built_since_2022']
+every, recent = us['on_the_road'], us['on_the_road_built_since_2022']
 panels = (
-    (us['from_hour'], us['electric'], us['combustion'], 'United States, eight fleets in six cities', 'other buses'),
-    (
-        israel['from_hour'],
-        israel['electric']['on_the_road'],
-        israel['diesel']['on_the_road'],
-        'Israel, all city buses built since 2022',
-        'diesel buses, same operator and age',
-    ),
+    (every['electric'], every['combustion'], 'United States', 'all electric buses, eight fleets', 'other buses'),
+    (recent['electric'], recent['combustion'], 'United States', 'built since 2022, four fleets', 'other buses'),
+    (israel['electric']['on_the_road'], israel['diesel']['on_the_road'], 'Israel', 'built since 2022', 'diesel buses'),
 )
-for ax, letter, (hours, electric, others, place, name) in zip(axes, 'ab', panels):
-    middle = [hour + 0.5 for hour in hours]
-    ax.fill_between(middle, [100 * x for x in electric], [100 * x for x in others], color=GREY, alpha=0.15, lw=0)
-    ax.plot(middle, [100 * x for x in others], 's-', color=GREY, ms=3, lw=1.4, label=name)
-    ax.plot(middle, [100 * x for x in electric], 'o-', color=BLUE, ms=3, lw=1.4, label='electric buses')
-    ax.set_title(place, fontsize=7, pad=14)
+fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.6), sharey=True, gridspec_kw={'wspace': 0.1})
+middle = [hour + 0.5 for hour in israel['from_hour']]
+for ax, letter, (electric, others, country, which, name) in zip(axes, 'abc', panels):
+    electric, others = ([100 * x for x in group] for group in (electric, others))
+    ax.fill_between(middle, electric, others, color=GREY, alpha=0.15, lw=0)
+    ax.plot(middle, others, 's-', color=GREY, ms=2.6, lw=1.3, label=name)
+    ax.plot(middle, electric, 'o-', color=BLUE, ms=2.6, lw=1.3, label='electric buses')
+    ax.set_title(f'{country}\n{which}', fontsize=7, pad=14)
     ax.set_xticks(range(6, 25, 3))
     ax.set_xlabel('hour of a working day')
     ax.legend(
-        loc='lower center', bbox_to_anchor=(0.5, 0.98), ncols=2, fontsize=SMALL, handlelength=1.6, columnspacing=1.2
+        loc='lower center', bbox_to_anchor=(0.5, 0.98), ncols=2, fontsize=SMALL, handlelength=1.5, columnspacing=1.0
     )
     tag(ax, letter)
 axes[0].set_ylim(0, 70)

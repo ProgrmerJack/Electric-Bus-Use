@@ -29,7 +29,7 @@ US=pipeline/02_distance_in_the_united_states
 run $US since_purchase in_2025 earlier_technologies age_and_experience fleet_replacement share_of_fleet need_for_electric_buses \
         state_vehicles
 run $US shortfall                                                                        # needs since_purchase
-run $US cost_per_mile spread_across_agencies                                             # the first needs both
+run $US cost_per_mile                                                                    # needs both
 
 run pipeline/03_other_countries national_statistics finland_and_us_odometers denmark_odometers netherlands_bus_days \
                                 israel_odometers israel_bus_days

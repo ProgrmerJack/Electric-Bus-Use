@@ -2,7 +2,7 @@
 
 Reads   data/extracts/dutch_bus_days/ (from the messages Dutch buses send) and data/coded/dutch_fleets.csv
 Writes  results/netherlands_bus_days.json
-Paper   Section 2.3; Fig. 3a; Supplementary Note 2; Supplementary Table 12
+Paper   Section 2.4; Fig. 3a; Supplementary Note 2; Supplementary Table 12
 
 Uses the six days read from morning to night. In Rotterdam electric buses are set against hybrids of the same maker.
 """

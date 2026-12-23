@@ -16,7 +16,7 @@ and chargers are not in the data.
 
 Reads   data/extracts/us_bus_duties/
 Writes  results/duties.json
-Paper   Abstract; section 2.4; Fig. 3d; Table 1; Supplementary Table 14
+Paper   Section 2.5; Fig. 3d; Table 1; Supplementary Table 14
 """
 
 import pathlib
