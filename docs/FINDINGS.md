@@ -73,7 +73,7 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 
 | Statement | Source in `results/` |
 |---|---|
-| In Rotterdam they were in service on 76% of days and hybrids by the same maker on 81%, though they covered 0.68 [0.62, 0.75] of the distance | netherlands_bus_days: rotterdam |
+| In Rotterdam they were in service on 76% of days and hybrids by the same maker on 81%, though the electric ones covered 0.68 [0.62, 0.75] of the distance | netherlands_bus_days: rotterdam |
 | electric buses built since 2022 went out as often as diesel buses of the same operator and age, for 0.89 of the hours | israel_bus_days: built_since_2022 |
 | the 63 buses that came later count as new | same_clock: newer_than_the_inventory_of_2025 |
 | which exist for 1,430 of 2,434 | israel_bus_days: built_since_2022, electric_buses_built_2022_to_2025 |

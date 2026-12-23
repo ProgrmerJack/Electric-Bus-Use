@@ -393,7 +393,7 @@ def the_same_clock():
     return [
         (
             f'In Rotterdam they were in service on {percent(dutch["battery"]["days_in_service"]["value"])}% of days and hybrids by the '
-            f'same maker on {percent(dutch["hybrid"]["days_in_service"]["value"])}%, though they covered '
+            f'same maker on {percent(dutch["hybrid"]["days_in_service"]["value"])}%, though the electric ones covered '
             f'{with_interval(load("netherlands_bus_days")["rotterdam_battery_against_hybrid"]["km_a_day_per_bus"])} of the distance',
             'netherlands_bus_days: rotterdam',
         ),
