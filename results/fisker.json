@@ -1,0 +1,200 @@
+{
+ "ride_hail": {
+  "since": "2025Q3",
+  "against_other_electric": {
+   "ratio": 1.011928532,
+   "low": 0.9987708734,
+   "high": 1.025259527,
+   "log": 0.01185794742,
+   "se": 0.006676935221,
+   "agencies": 12401,
+   "fisker_cars": 2621,
+   "other_cars": 9780
+  },
+  "against_other_electric_without_teslas": {
+   "ratio": 1.042786483,
+   "low": 1.025458964,
+   "high": 1.060406792,
+   "log": 0.04189644119,
+   "se": 0.00854743058,
+   "agencies": 5790,
+   "fisker_cars": 2621,
+   "other_cars": 3169
+  },
+  "against_cars_with_an_engine": {
+   "ratio": 0.8958950476,
+   "low": 0.8842012412,
+   "high": 0.9077435079,
+   "log": -0.1099320072,
+   "se": 0.006702807397,
+   "agencies": 11998,
+   "fisker_cars": 2621,
+   "other_cars": 9377
+  },
+  "by_quarter": {
+   "2025Q1": {
+    "miles_a_year": {
+     "Fisker": 5320.88169,
+     "other electric": 30485.49883,
+     "with an engine": 35487.54748
+    },
+    "against_other_electric": {
+     "ratio": 0.1745381212,
+     "low": 0.1552646326,
+     "high": 0.1962040887,
+     "log": -1.745612102,
+     "se": 0.05969080804,
+     "agencies": 6952,
+     "fisker_cars": 639,
+     "other_cars": 6313
+    }
+   },
+   "2025Q2": {
+    "miles_a_year": {
+     "Fisker": 22125.75679,
+     "other electric": 31450.39614,
+     "with an engine": 36250.69079
+    },
+    "against_other_electric": {
+     "ratio": 0.7035128174,
+     "low": 0.6754988917,
+     "high": 0.7326885214,
+     "log": -0.3516691832,
+     "se": 0.02072880633,
+     "agencies": 7165,
+     "fisker_cars": 729,
+     "other_cars": 6436
+    }
+   },
+   "2025Q3": {
+    "miles_a_year": {
+     "Fisker": 31800.79845,
+     "other electric": 31911.70891,
+     "with an engine": 36999.14002
+    },
+    "against_other_electric": {
+     "ratio": 0.9965244588,
+     "low": 0.9690557445,
+     "high": 1.024771797,
+     "log": -0.00348159494,
+     "se": 0.01425857083,
+     "agencies": 6432,
+     "fisker_cars": 991,
+     "other_cars": 5441
+    }
+   },
+   "2025Q4": {
+    "miles_a_year": {
+     "Fisker": 30706.54325,
+     "other electric": 31080.03706,
+     "with an engine": 35792.60858
+    },
+    "against_other_electric": {
+     "ratio": 0.987982839,
+     "low": 0.9649341032,
+     "high": 1.011582125,
+     "log": -0.01208995081,
+     "se": 0.01204150337,
+     "agencies": 6208,
+     "fisker_cars": 1424,
+     "other_cars": 4784
+    }
+   },
+   "2026Q1": {
+    "miles_a_year": {
+     "Fisker": 30337.49994,
+     "other electric": 30744.05136,
+     "with an engine": 34793.75897
+    },
+    "against_other_electric": {
+     "ratio": 0.9867762575,
+     "low": 0.9648579852,
+     "high": 1.009192438,
+     "log": -0.01331195474,
+     "se": 0.01145862966,
+     "agencies": 6976,
+     "fisker_cars": 1429,
+     "other_cars": 5547
+    }
+   },
+   "2026Q2": {
+    "miles_a_year": {
+     "Fisker": 32936.81492,
+     "other electric": 32116.66618,
+     "with an engine": 35578.29994
+    },
+    "against_other_electric": {
+     "ratio": 1.025536546,
+     "low": 1.005101668,
+     "high": 1.04638689,
+     "log": 0.02521593562,
+     "se": 0.0102674874,
+     "agencies": 7313,
+     "fisker_cars": 1649,
+     "other_cars": 5664
+    }
+   },
+   "2026Q3": {
+    "miles_a_year": {
+     "Fisker": 34175.50638,
+     "other electric": 32447.84818,
+     "with an engine": 35742.95865
+    },
+    "against_other_electric": {
+     "ratio": 1.053244153,
+     "low": 1.031666028,
+     "high": 1.075273602,
+     "log": 0.05187507073,
+     "se": 0.01055966059,
+     "agencies": 7124,
+     "fisker_cars": 1661,
+     "other_cars": 5463
+    }
+   }
+  },
+  "seen_again_since_april_2026": {
+   "Fisker": {
+    "cars_seen_before": 1208,
+    "share": 0.9296357616
+   },
+   "other electric": {
+    "cars_seen_before": 10022,
+    "share": 0.7392735981
+   },
+   "with an engine": {
+    "cars_seen_before": 8197,
+    "share": 0.415029889
+   }
+  }
+ },
+ "private": {
+  "ratio": 0.7688528989,
+  "low": 0.6458538973,
+  "high": 0.9116632487,
+  "fisker_cars": 99,
+  "other_cars": 1857,
+  "miles_a_year": {
+   "Fisker": 8739.744197,
+   "other electric": 11367.25141
+  },
+  "median_miles_a_year": {
+   "Fisker": 6613.774194,
+   "other electric": 10164.64024
+  }
+ },
+ "private_without_teslas": {
+  "ratio": 0.8564841826,
+  "low": 0.7132881272,
+  "high": 1.020820381,
+  "fisker_cars": 99,
+  "other_cars": 625,
+  "miles_a_year": {
+   "Fisker": 8739.744197,
+   "other electric": 10204.20969
+  },
+  "median_miles_a_year": {
+   "Fisker": 6613.774194,
+   "other electric": 9299.303856
+  }
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "all_route_licences": {
+  "electric": {
+   "buses": 1223,
+   "km_a_year": 81139.70836
+  },
+  "others": {
+   "buses": 1263,
+   "km_a_year": 85436.8517
+  },
+  "ratio": {
+   "ratio": 0.7430929011,
+   "low": 0.6657556162,
+   "high": 0.8294140466,
+   "log": -0.296934207,
+   "se": 0.05607061809
+  }
+ },
+ "scheduled_service_only": {
+  "electric": {
+   "buses": 1093,
+   "km_a_year": 81572.98086
+  },
+  "others": {
+   "buses": 812,
+   "km_a_year": 82800.3449
+  },
+  "ratio": {
+   "ratio": 0.8422930948,
+   "low": 0.7509303245,
+   "high": 0.9447716179,
+   "log": -0.1716272317,
+   "se": 0.05857917184
+  }
+ },
+ "against_diesel_only": {
+  "ratio": 0.7433075883,
+  "low": 0.6639414203,
+  "high": 0.832161022,
+  "log": -0.2966453384,
+  "se": 0.05761021304
+ },
+ "still_registered_only": {
+  "ratio": 0.7482172189,
+  "low": 0.6651984374,
+  "high": 0.841596996,
+  "log": -0.2900619435,
+  "se": 0.06000404957
+ },
+ "electric_by_make": {
+  "YUTONG": {
+   "buses": 441,
+   "km_a_year": 84555.5784
+  },
+  "GOLDEN DRAGON": {
+   "buses": 138,
+   "km_a_year": 87322.44914
+  },
+  "EBUSCO": {
+   "buses": 135,
+   "km_a_year": 80343.67011
+  },
+  "BYD": {
+   "buses": 124,
+   "km_a_year": 79851.40275
+  },
+  "MAN": {
+   "buses": 83,
+   "km_a_year": 78473.72079
+  },
+  "SOLARIS": {
+   "buses": 74,
+   "km_a_year": 70079.31277
+  },
+  "VAN HOOL": {
+   "buses": 67,
+   "km_a_year": 79679.53347
+  },
+  "VOLVO": {
+   "buses": 66,
+   "km_a_year": 67160.9211
+  },
+  "VDL": {
+   "buses": 38,
+   "km_a_year": 78486.05653
+  },
+  "MERCEDES-BENZ": {
+   "buses": 37,
+   "km_a_year": 96702.59604
+  },
+  "ISUZU": {
+   "buses": 15,
+   "km_a_year": 58925.30371
+  }
+ },
+ "scheduled_service_by_make": {
+  "BYD": {
+   "buses": 124,
+   "km_a_year": 79851.40275,
+   "ratio_to_all_other_buses": {
+    "ratio": 0.8847510557,
+    "low": 0.7394166883,
+    "high": 1.05865129,
+    "log": -0.1224489665,
+    "se": 0.09155341639
+   }
+  },
+  "YUTONG": {
+   "buses": 440,
+   "km_a_year": 84503.23641,
+   "ratio_to_all_other_buses": {
+    "ratio": 0.8484272181,
+    "low": 0.7755368947,
+    "high": 0.9281682784,
+    "log": -0.1643709751,
+    "se": 0.04583099337
+   }
+  },
+  "EBUSCO": {
+   "buses": 135,
+   "km_a_year": 80343.67011,
+   "ratio_to_all_other_buses": {
+    "ratio": 0.835049236,
+    "low": 0.7409786783,
+    "high": 0.9410624717,
+    "log": -0.1802645906,
+    "se": 0.0609789988
+   }
+  },
+  "VAN HOOL": {
+   "buses": 67,
+   "km_a_year": 79679.53347,
+   "ratio_to_all_other_buses": {
+    "ratio": 0.8501966589,
+    "low": 0.7877897803,
+    "high": 0.9175472655,
+    "log": -0.1622875929,
+    "se": 0.03889612656
+   }
+  },
+  "VDL": {
+   "buses": 29,
+   "km_a_year": 79363.22248,
+   "ratio_to_all_other_buses": {
+    "ratio": 1.061346325,
+    "low": 0.8371596072,
+    "high": 1.345569008,
+    "log": 0.05953822025,
+    "se": 0.1210605905
+   }
+  },
+  "VOLVO": {
+   "buses": 66,
+   "km_a_year": 67160.9211,
+   "ratio_to_all_other_buses": {
+    "ratio": 0.6579832208,
+    "low": 0.6021025807,
+    "high": 0.7190500966,
+    "log": -0.4185758483,
+    "se": 0.04528142856
+   }
+  },
+  "SOLARIS": {
+   "buses": 74,
+   "km_a_year": 70079.31277,
+   "ratio_to_all_other_buses": {
+    "ratio": 0.7204506787,
+    "low": 0.6303590709,
+    "high": 0.8234182777,
+    "log": -0.3278783201,
+    "se": 0.0681568102
+   }
+  }
+ },
+ "van_hool_electric": {
+  "buses": 71,
+  "still_registered": 67
+ }
+}

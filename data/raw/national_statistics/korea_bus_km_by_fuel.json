@@ -1,0 +1,65 @@
+{
+ "source": "Korea Transportation Safety Authority, tmacs.kotsa.or.kr, distance by type and fuel, vehicles for business use, class buses and vans (seungHap), km a day per vehicle, read 2026-12-22",
+ "km_per_day": {
+  "2018": {
+   "all": 178,
+   "petrol": 55,
+   "diesel": 161,
+   "LPG": 36,
+   "other fuels (gas, electric, hydrogen, hybrid)": 235
+  },
+  "2019": {
+   "all": 177,
+   "petrol": 53,
+   "diesel": 159,
+   "LPG": 42,
+   "other fuels (gas, electric, hydrogen, hybrid)": 234
+  },
+  "2020": {
+   "all": 163,
+   "petrol": 36,
+   "diesel": 144,
+   "LPG": 45,
+   "other fuels (gas, electric, hydrogen, hybrid)": 226
+  },
+  "2021": {
+   "all": 139,
+   "petrol": 47,
+   "diesel": 111,
+   "LPG": 101,
+   "other fuels (gas, electric, hydrogen, hybrid)": 214
+  },
+  "2022": {
+   "all": 145,
+   "petrol": 53,
+   "diesel": 117,
+   "LPG": 131,
+   "other fuels (gas, electric, hydrogen, hybrid)": 216
+  },
+  "2023": {
+   "all": 159,
+   "petrol": 50,
+   "diesel": 135,
+   "LPG": 149,
+   "other fuels (gas, electric, hydrogen, hybrid)": 219
+  },
+  "2024": {
+   "all": 161.8,
+   "petrol": 49.9,
+   "diesel": 137.8,
+   "LPG": 124.8,
+   "other fuels (gas, electric, hydrogen, hybrid)": 219
+  },
+  "2025": {
+   "all": 161.8,
+   "petrol": 50.5,
+   "diesel": 133.1,
+   "LPG": 103.3,
+   "other fuels (gas, electric, hydrogen, hybrid)": 216.5
+  }
+ },
+ "electric_2025": {
+  "km_per_day": 200.3,
+  "note": "electric buses and vans of all uses, authority press release of July 2026, as printed by Hankil News on 9 July 2026"
+ }
+}

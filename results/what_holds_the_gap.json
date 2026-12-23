@@ -1,0 +1,654 @@
+{
+ "parts_of_the_gap_in_logs": {
+  "chicago": {
+   "gap": -1.965915222,
+   "long_absences": -1.004965395,
+   "kept_in_on_other_days": -0.3601710142,
+   "shorter_hours": -0.4068768927,
+   "lower_speed": -0.1939019193,
+   "long_absences_by_differences": -1.419023888,
+   "range_if_days_are_cut": -0.1011561507,
+   "range_if_duties_cannot_be_split": -0.2760373799
+  },
+  "newyork40": {
+   "gap": -1.071601666,
+   "long_absences": -0.3197097359,
+   "kept_in_on_other_days": -0.2501972701,
+   "shorter_hours": -0.4017448998,
+   "lower_speed": -0.09994976034,
+   "long_absences_by_differences": -0.422995403,
+   "range_if_days_are_cut": -0.1598084803,
+   "range_if_duties_cannot_be_split": -0.3576134573
+  },
+  "newyork60": {
+   "gap": -1.840383327,
+   "long_absences": -0.4410196213,
+   "kept_in_on_other_days": -0.2843702067,
+   "shorter_hours": -0.6539328995,
+   "lower_speed": -0.4610605989,
+   "long_absences_by_differences": -0.6280070705,
+   "range_if_days_are_cut": -0.5819064231,
+   "range_if_duties_cannot_be_split": -0.922299425
+  },
+  "sanfrancisco": {
+   "gap": -1.457600569,
+   "long_absences": -0.5862596966,
+   "kept_in_on_other_days": -0.6185267303,
+   "shorter_hours": -0.2258936006,
+   "lower_speed": -0.02692054183,
+   "long_absences_by_differences": -0.9695792291,
+   "range_if_days_are_cut": -0.0424778635,
+   "range_if_duties_cannot_be_split": -0.1481340753
+  },
+  "boston": {
+   "gap": -2.331654418,
+   "long_absences": -0.9723448849,
+   "kept_in_on_other_days": -0.1320059084,
+   "shorter_hours": -1.076316244,
+   "lower_speed": -0.1509873809,
+   "long_absences_by_differences": -1.344114206,
+   "range_if_days_are_cut": -0.6219689404,
+   "range_if_duties_cannot_be_split": -0.9601103032
+  },
+  "oakland": {
+   "gap": -0.7650421768,
+   "long_absences": -0.3200695197,
+   "kept_in_on_other_days": -0.02191058757,
+   "shorter_hours": -0.1511545193,
+   "lower_speed": -0.2719075502,
+   "long_absences_by_differences": -0.3755411631,
+   "range_if_days_are_cut": -0.2621005421,
+   "range_if_duties_cannot_be_split": -0.5881689669
+  },
+  "santamonica": {
+   "gap": -0.5309791063,
+   "long_absences": -0.001847963567,
+   "kept_in_on_other_days": -0.112937853,
+   "shorter_hours": -0.385093845,
+   "lower_speed": -0.03109944476,
+   "long_absences_by_differences": -0.002569435544,
+   "range_if_days_are_cut": -0.1792455564,
+   "range_if_duties_cannot_be_split": -0.3646856045
+  },
+  "seattle40": {
+   "gap": -0.7352269816,
+   "long_absences": -0.2934484529,
+   "kept_in_on_other_days": -0.03986122548,
+   "shorter_hours": -0.211337109,
+   "lower_speed": -0.1905801943,
+   "long_absences_by_differences": -0.4115400602,
+   "range_if_days_are_cut": -0.14289484,
+   "range_if_duties_cannot_be_split": -0.3621648494
+  },
+  "seattle60": {
+   "gap": -2.226368801,
+   "long_absences": -1.201712534,
+   "kept_in_on_other_days": -0.1784511613,
+   "shorter_hours": -1.296707833,
+   "lower_speed": 0.4505027273,
+   "long_absences_by_differences": -1.795886056,
+   "range_if_days_are_cut": -0.6020800472,
+   "range_if_duties_cannot_be_split": -1.029721149
+  },
+  "madison": {
+   "gap": -0.2914183846,
+   "long_absences": -0.0136479618,
+   "kept_in_on_other_days": 0.0333764893,
+   "shorter_hours": -0.3624720211,
+   "lower_speed": 0.05132510943,
+   "long_absences_by_differences": -0.01799319794,
+   "range_if_days_are_cut": -0.01567620993,
+   "range_if_duties_cannot_be_split": -0.1925105091
+  },
+  "seattle40gillig": {
+   "gap": -0.6202228514,
+   "long_absences": -0.1711456462,
+   "kept_in_on_other_days": -0.07009771224,
+   "shorter_hours": -0.1635501889,
+   "lower_speed": -0.2154293042,
+   "long_absences_by_differences": -0.2452150835,
+   "range_if_days_are_cut": -0.1282634586,
+   "range_if_duties_cannot_be_split": -0.3403514403
+  }
+ },
+ "pooled": {
+  "all_fleets": {
+   "fleets": 10,
+   "cities": 8,
+   "long_absences": {
+    "share": 0.3900538288,
+    "low": 0.2643116309,
+    "high": 0.5157960266
+   },
+   "kept_in_on_other_days": {
+    "share": 0.1486854661,
+    "low": 0.04363945032,
+    "high": 0.253731482
+   },
+   "shorter_hours": {
+    "share": 0.3913026076,
+    "low": 0.2504574985,
+    "high": 0.5321477167
+   },
+   "lower_speed": {
+    "share": 0.06995809747,
+    "low": -0.06426904389,
+    "high": 0.2041852388
+   },
+   "range_if_days_are_cut": {
+    "share": 0.204999695,
+    "low": 0.1095757511,
+    "high": 0.300423639
+   },
+   "range_if_duties_cannot_be_split": {
+    "share": 0.3935661838,
+    "low": 0.2426368226,
+    "high": 0.5444955451
+   }
+  },
+  "without_buses_under_recall": {
+   "fleets": 9,
+   "cities": 8,
+   "long_absences": {
+    "share": 0.3522827254,
+    "low": 0.2281889748,
+    "high": 0.4763764759
+   },
+   "kept_in_on_other_days": {
+    "share": 0.1670686203,
+    "low": 0.05150503097,
+    "high": 0.2826322097
+   },
+   "shorter_hours": {
+    "share": 0.3519171732,
+    "low": 0.21205057,
+    "high": 0.4917837763
+   },
+   "lower_speed": {
+    "share": 0.128731481,
+    "low": 0.03648662145,
+    "high": 0.2209763406
+   },
+   "range_if_days_are_cut": {
+    "share": 0.1924265471,
+    "low": 0.07673127368,
+    "high": 0.3081218206
+   },
+   "range_if_duties_cannot_be_split": {
+    "share": 0.3816074226,
+    "low": 0.2034141289,
+    "high": 0.5598007163
+   }
+  },
+  "four_cities_2023_to_2026": {
+   "fleets": 5,
+   "cities": 4,
+   "long_absences": {
+    "share": 0.3835513794,
+    "low": 0.1813850121,
+    "high": 0.5857177468
+   },
+   "kept_in_on_other_days": {
+    "share": 0.189828276,
+    "low": 0.001804272305,
+    "high": 0.3778522796
+   },
+   "shorter_hours": {
+    "share": 0.3189933112,
+    "low": 0.1164288179,
+    "high": 0.5215578046
+   },
+   "lower_speed": {
+    "share": 0.1076270333,
+    "low": -0.02798068205,
+    "high": 0.2432347486
+   },
+   "range_if_days_are_cut": {
+    "share": 0.173911488,
+    "low": -0.02022614151,
+    "high": 0.3680491175
+   },
+   "range_if_duties_cannot_be_split": {
+    "share": 0.3073897465,
+    "low": 0.03147308874,
+    "high": 0.5833064043
+   }
+  },
+  "autumn_2026": {
+   "fleets": 5,
+   "cities": 4,
+   "long_absences": {
+    "share": 0.4024427711,
+    "low": -0.123742825,
+    "high": 0.9286283671
+   },
+   "kept_in_on_other_days": {
+    "share": 0.07029717433,
+    "low": 0.001588721901,
+    "high": 0.1390056268
+   },
+   "shorter_hours": {
+    "share": 0.5290715699,
+    "low": 0.2717380281,
+    "high": 0.7864051118
+   },
+   "lower_speed": {
+    "share": -0.001811515311,
+    "low": -0.4712908174,
+    "high": 0.4676677868
+   },
+   "range_if_days_are_cut": {
+    "share": 0.2642312219,
+    "low": 0.1739380998,
+    "high": 0.354524344
+   },
+   "range_if_duties_cannot_be_split": {
+    "share": 0.5577558379,
+    "low": 0.1080262967,
+    "high": 1.007485379
+   }
+  },
+  "better_used": {
+   "fleets": 5,
+   "cities": 5,
+   "long_absences": {
+    "share": 0.2795075538,
+    "low": 0.08903295734,
+    "high": 0.4699821503
+   },
+   "kept_in_on_other_days": {
+    "share": 0.1153504704,
+    "low": -0.05433775918,
+    "high": 0.2850387
+   },
+   "shorter_hours": {
+    "share": 0.4453986113,
+    "low": 0.1274759786,
+    "high": 0.763321244
+   },
+   "lower_speed": {
+    "share": 0.1597433644,
+    "low": -0.03710327835,
+    "high": 0.3565900071
+   },
+   "range_if_days_are_cut": {
+    "share": 0.2238260379,
+    "low": 0.08452364438,
+    "high": 0.3631284314
+   },
+   "range_if_duties_cannot_be_split": {
+    "share": 0.5494979224,
+    "low": 0.2459679727,
+    "high": 0.8530278721
+   }
+  },
+  "worse_used": {
+   "fleets": 5,
+   "cities": 5,
+   "long_absences": {
+    "share": 0.428256505,
+    "low": 0.2829716772,
+    "high": 0.5735413327
+   },
+   "kept_in_on_other_days": {
+    "share": 0.1602054024,
+    "low": 0.008364834667,
+    "high": 0.3120459702
+   },
+   "shorter_hours": {
+    "share": 0.3726080643,
+    "low": 0.1544746724,
+    "high": 0.5907414563
+   },
+   "lower_speed": {
+    "share": 0.03893002821,
+    "low": -0.1787167957,
+    "high": 0.2565768521
+   },
+   "range_if_days_are_cut": {
+    "share": 0.1984936714,
+    "low": 0.0442992083,
+    "high": 0.3526881345
+   },
+   "range_if_duties_cannot_be_split": {
+    "share": 0.3396791604,
+    "low": 0.1262029568,
+    "high": 0.5531553639
+   }
+  }
+ },
+ "pooled_each_bus_alike": {
+  "long_absences": {
+   "share": 0.3625067898,
+   "low": 0.2161268852,
+   "high": 0.5088866944
+  },
+  "kept_in_on_other_days": {
+   "share": 0.1353105374,
+   "low": 0.02254592574,
+   "high": 0.248075149
+  },
+  "shorter_hours": {
+   "share": 0.4069388404,
+   "low": 0.2630939001,
+   "high": 0.5507837808
+  },
+  "lower_speed": {
+   "share": 0.09524383233,
+   "low": 0.02436655955,
+   "high": 0.1661211051
+  },
+  "range_if_days_are_cut": {
+   "share": 0.1897873591,
+   "low": 0.1159318019,
+   "high": 0.2636429163
+  },
+  "range_if_duties_cannot_be_split": {
+   "share": 0.4244199748,
+   "low": 0.2799623082,
+   "high": 0.5688776414
+  }
+ },
+ "pooled_if_days_are_divided_by_differences": {
+  "long_absences_by_differences": {
+   "share": 0.5589545357,
+   "low": 0.3647889117,
+   "high": 0.7531201597
+  }
+ },
+ "long_absences_minus_shorter_hours": {
+  "all_fleets": {
+   "share": -0.001248778776,
+   "low": -0.1796667826,
+   "high": 0.177169225
+  },
+  "without_buses_under_recall": {
+   "share": 0.0003655522056,
+   "low": -0.2233238985,
+   "high": 0.2240550029
+  },
+  "four_cities_2023_to_2026": {
+   "share": 0.06455806821,
+   "low": -0.2717741764,
+   "high": 0.4008903129
+  },
+  "autumn_2026": {
+   "share": -0.1266287989,
+   "low": -0.8193114409,
+   "high": 0.5660538432
+  },
+  "better_used": {
+   "share": -0.1658910575,
+   "low": -0.662970736,
+   "high": 0.331188621
+  },
+  "worse_used": {
+   "share": 0.05564844061,
+   "low": -0.1712203196,
+   "high": 0.2825172008
+  }
+ },
+ "range": {
+  "chicago": {
+   "series": {
+    "600-622": {
+     "buses": 23,
+     "longest_day": 116.8612,
+     "mean_day": 53.73779463,
+     "left_if_cut": 0.9037918942,
+     "left_if_not_split": 0.7587845669
+    }
+   },
+   "mean_day_of_comparison_buses": 98.02796804,
+   "share_of_gap_if_days_are_cut": 0.05145499131,
+   "share_of_gap_if_duties_cannot_be_split": 0.1404116398,
+   "logs": {
+    "cut": -0.1011561507,
+    "not_split": -0.2760373799
+   }
+  },
+  "newyork40": {
+   "series": {
+    "4965-5024": {
+     "buses": 59,
+     "longest_day": 72.65875,
+     "mean_day": 41.32853725,
+     "left_if_cut": 0.8523070069,
+     "left_if_not_split": 0.6993433489
+    }
+   },
+   "mean_day_of_comparison_buses": 68.2679845,
+   "share_of_gap_if_days_are_cut": 0.1491304888,
+   "share_of_gap_if_duties_cannot_be_split": 0.3337186462,
+   "logs": {
+    "cut": -0.1598084803,
+    "not_split": -0.3576134573
+   }
+  },
+  "newyork60": {
+   "series": {
+    "4950-4964": {
+     "buses": 15,
+     "longest_day": 46.65,
+     "mean_day": 25.75872727,
+     "left_if_cut": 0.5588319802,
+     "left_if_not_split": 0.3976037292
+    }
+   },
+   "mean_day_of_comparison_buses": 78.55937011,
+   "share_of_gap_if_days_are_cut": 0.3161876195,
+   "share_of_gap_if_duties_cannot_be_split": 0.501145284,
+   "logs": {
+    "cut": -0.5819064231,
+    "not_split": -0.922299425
+   }
+  },
+  "sanfrancisco": {
+   "series": {
+    "5001-5012": {
+     "buses": 11,
+     "longest_day": 130.8194,
+     "mean_day": 76.76493333,
+     "left_if_cut": 0.9584116812,
+     "left_if_not_split": 0.8623154919
+    }
+   },
+   "mean_day_of_comparison_buses": 98.85225474,
+   "share_of_gap_if_days_are_cut": 0.02914232088,
+   "share_of_gap_if_duties_cannot_be_split": 0.1016287167,
+   "logs": {
+    "cut": -0.0424778635,
+    "not_split": -0.1481340753
+   }
+  },
+  "boston": {
+   "series": {
+    "1295-1299": {
+     "buses": 5,
+     "longest_day": 53.098,
+     "mean_day": 26.80880488,
+     "left_if_cut": 0.5368862991,
+     "left_if_not_split": 0.382850654
+    }
+   },
+   "mean_day_of_comparison_buses": 91.55813942,
+   "share_of_gap_if_days_are_cut": 0.2667500533,
+   "share_of_gap_if_duties_cannot_be_split": 0.4117721287,
+   "logs": {
+    "cut": -0.6219689404,
+    "not_split": -0.9601103032
+   }
+  },
+  "oakland": {
+   "series": {
+    "8001-8005": {
+     "buses": 2,
+     "longest_day": 83.4398,
+     "mean_day": 37.55839394,
+     "left_if_cut": 0.6585719733,
+     "left_if_not_split": 0.4473062584
+    },
+    "8006-8028": {
+     "buses": 23,
+     "longest_day": 103.865,
+     "mean_day": 74.85625126,
+     "left_if_cut": 0.779073806,
+     "left_if_not_split": 0.5647377233
+    }
+   },
+   "mean_day_of_comparison_buses": 113.2332328,
+   "share_of_gap_if_days_are_cut": 0.3425961993,
+   "share_of_gap_if_duties_cannot_be_split": 0.7688059361,
+   "logs": {
+    "cut": -0.2621005421,
+    "not_split": -0.5881689669
+   }
+  },
+  "santamonica": {
+   "series": {
+    "2101-2118": {
+     "buses": 18,
+     "longest_day": 90.762,
+     "mean_day": 61.03711882,
+     "left_if_cut": 0.7665765411,
+     "left_if_not_split": 0.5953145158
+    },
+    "2501-2515": {
+     "buses": 15,
+     "longest_day": 119.1116,
+     "mean_day": 85.47908571,
+     "left_if_cut": 0.9190895003,
+     "left_if_not_split": 0.8133354434
+    }
+   },
+   "mean_day_of_comparison_buses": 109.7329977,
+   "share_of_gap_if_days_are_cut": 0.3375755359,
+   "share_of_gap_if_duties_cannot_be_split": 0.6868172405,
+   "logs": {
+    "cut": -0.1792455564,
+    "not_split": -0.3646856045
+   }
+  },
+  "seattle40": {
+   "series": {
+    "4700-4719": {
+     "buses": 9,
+     "longest_day": 108.011,
+     "mean_day": 69.96119213,
+     "left_if_cut": 0.7717321465,
+     "left_if_not_split": 0.5818758214
+    },
+    "1000-1099": {
+     "buses": 67,
+     "longest_day": 132.98555,
+     "mean_day": 81.97644684,
+     "left_if_cut": 0.8796216047,
+     "left_if_not_split": 0.7115202219
+    }
+   },
+   "mean_day_of_comparison_buses": 119.7465245,
+   "share_of_gap_if_days_are_cut": 0.194354728,
+   "share_of_gap_if_duties_cannot_be_split": 0.4925891711,
+   "logs": {
+    "cut": -0.14289484,
+    "not_split": -0.3621648494
+   }
+  },
+  "seattle60": {
+   "series": {
+    "4800-4819": {
+     "buses": 9,
+     "longest_day": 64.5298,
+     "mean_day": 45.64274636,
+     "left_if_cut": 0.5476712684,
+     "left_if_not_split": 0.3571065261
+    }
+   },
+   "mean_day_of_comparison_buses": 106.2234688,
+   "share_of_gap_if_days_are_cut": 0.2704314069,
+   "share_of_gap_if_duties_cannot_be_split": 0.462511489,
+   "logs": {
+    "cut": -0.6020800472,
+    "not_split": -1.029721149
+   }
+  },
+  "madison": {
+   "series": {
+    "2301-2362": {
+     "buses": 61,
+     "longest_day": 212.0266,
+     "mean_day": 106.6689677,
+     "left_if_cut": 0.9844460223,
+     "left_if_not_split": 0.8248856493
+    }
+   },
+   "mean_day_of_comparison_buses": 145.5747939,
+   "share_of_gap_if_days_are_cut": 0.05379279673,
+   "share_of_gap_if_duties_cannot_be_split": 0.6605983675,
+   "logs": {
+    "cut": -0.01567620993,
+    "not_split": -0.1925105091
+   }
+  },
+  "seattle40gillig": {
+   "series": {
+    "1000-1099": {
+     "buses": 67,
+     "longest_day": 132.98555,
+     "mean_day": 81.97644684,
+     "left_if_cut": 0.8796216047,
+     "left_if_not_split": 0.7115202219
+    }
+   },
+   "mean_day_of_comparison_buses": 119.7465245,
+   "share_of_gap_if_days_are_cut": 0.2068022136,
+   "share_of_gap_if_duties_cannot_be_split": 0.5487566922,
+   "logs": {
+    "cut": -0.1282634586,
+    "not_split": -0.3403514403
+   }
+  }
+ },
+ "by_length_of_duties": {
+  "short": {
+   "ratio": 0.4097658007,
+   "low": 0.3247537896,
+   "high": 0.5170317231,
+   "log": -0.8921695003,
+   "se": 0.1163557707,
+   "agencies": 64,
+   "agencies_in_third": 65,
+   "miles_a_day_per_bus": {
+    "electric": 39.78095619,
+    "combustion": 82.0069478
+   }
+  },
+  "middling": {
+   "ratio": 0.4005639947,
+   "low": 0.3156262608,
+   "high": 0.5083592013,
+   "log": -0.9148817382,
+   "se": 0.1192186802,
+   "agencies": 63,
+   "agencies_in_third": 64,
+   "miles_a_day_per_bus": {
+    "electric": 42.30129155,
+    "combustion": 104.1411135
+   }
+  },
+  "long": {
+   "ratio": 0.3758080155,
+   "low": 0.307437,
+   "high": 0.4593840836,
+   "log": -0.9786768631,
+   "se": 0.1004874912,
+   "agencies": 64,
+   "agencies_in_third": 64,
+   "miles_a_day_per_bus": {
+    "electric": 55.87626437,
+    "combustion": 129.3564643
+   }
+  }
+ },
+ "comparison_buses_days_in_service": 0.7090712405
+}

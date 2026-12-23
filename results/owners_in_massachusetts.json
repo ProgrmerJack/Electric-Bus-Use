@@ -1,0 +1,542 @@
+{
+ "against": {
+  "all_others": {
+   "private": {
+    "ratio": 1.048140165,
+    "low": 1.019264224,
+    "high": 1.077834167,
+    "log": 0.04701732263,
+    "se": 0.01420433071,
+    "agencies": 352,
+    "municipalities_with_both": 332,
+    "electric_car_years": 235154,
+    "other_car_years": 13877658
+   },
+   "commercial": {
+    "ratio": 0.7633854242,
+    "low": 0.7053980158,
+    "high": 0.8261397009,
+    "log": -0.2699922322,
+    "se": 0.04016670619,
+    "agencies": 348,
+    "municipalities_with_both": 59,
+    "electric_car_years": 1391,
+    "other_car_years": 628647
+   },
+   "municipal": {
+    "ratio": 0.4736303281,
+    "low": 0.4407587453,
+    "high": 0.5089534582,
+    "log": -0.7473281602,
+    "se": 0.0365728324,
+    "agencies": 352,
+    "municipalities_with_both": 164,
+    "electric_car_years": 2174,
+    "other_car_years": 77510
+   },
+   "state": {
+    "ratio": 0.4889777111,
+    "low": 0.4351751518,
+    "high": 0.5494321102,
+    "log": -0.7154383712,
+    "se": 0.0589642639,
+    "agencies": 142,
+    "municipalities_with_both": 23,
+    "electric_car_years": 892,
+    "other_car_years": 30628
+   }
+  },
+  "combustion": {
+   "private": {
+    "ratio": 1.064660268,
+    "low": 1.034701805,
+    "high": 1.09548614,
+    "log": 0.06265575107,
+    "se": 0.0145125418,
+    "agencies": 352,
+    "municipalities_with_both": 332,
+    "electric_car_years": 235154,
+    "other_car_years": 13077768
+   },
+   "commercial": {
+    "ratio": 0.7832795372,
+    "low": 0.7172456065,
+    "high": 0.8553929476,
+    "log": -0.2442656387,
+    "se": 0.04477844015,
+    "agencies": 348,
+    "municipalities_with_both": 59,
+    "electric_car_years": 1391,
+    "other_car_years": 615648
+   },
+   "municipal": {
+    "ratio": 0.5006919255,
+    "low": 0.468551378,
+    "high": 0.5350371722,
+    "log": -0.6917642862,
+    "se": 0.03373351066,
+    "agencies": 352,
+    "municipalities_with_both": 164,
+    "electric_car_years": 2174,
+    "other_car_years": 72283
+   },
+   "state": {
+    "ratio": 0.4884906372,
+    "low": 0.4274702442,
+    "high": 0.5582215508,
+    "log": -0.7164349741,
+    "se": 0.06749633152,
+    "agencies": 142,
+    "municipalities_with_both": 23,
+    "electric_car_years": 892,
+    "other_car_years": 26522
+   }
+  },
+  "plug_in_hybrids": {
+   "private": {
+    "ratio": 1.008549354,
+    "low": 0.9828998421,
+    "high": 1.034868209,
+    "log": 0.008513015241,
+    "se": 0.01309572986,
+    "agencies": 333,
+    "municipalities_with_both": 322,
+    "electric_car_years": 235154,
+    "other_car_years": 132110
+   },
+   "commercial": {
+    "municipalities_with_both": 9,
+    "electric_car_years": 1391,
+    "other_car_years": 459
+   },
+   "municipal": {
+    "ratio": 0.7962546252,
+    "low": 0.5792984892,
+    "high": 1.094464149,
+    "log": -0.2278362634,
+    "se": 0.1611575326,
+    "agencies": 173,
+    "municipalities_with_both": 50,
+    "electric_car_years": 2174,
+    "other_car_years": 490
+   },
+   "state": {
+    "ratio": 0.4294681827,
+    "low": 0.3567879395,
+    "high": 0.5169539088,
+    "log": -0.8452076202,
+    "se": 0.09065293048,
+    "agencies": 30,
+    "municipalities_with_both": 11,
+    "electric_car_years": 892,
+    "other_car_years": 247
+   }
+  },
+  "hybrids": {
+   "private": {
+    "ratio": 0.9541298454,
+    "low": 0.9309948475,
+    "high": 0.9778397424,
+    "log": -0.04695551051,
+    "se": 0.01248028181,
+    "agencies": 350,
+    "municipalities_with_both": 332,
+    "electric_car_years": 235154,
+    "other_car_years": 667780
+   },
+   "commercial": {
+    "ratio": 0.6147234379,
+    "low": 0.526184766,
+    "high": 0.7181601019,
+    "log": -0.4865828067,
+    "se": 0.0787802137,
+    "agencies": 170,
+    "municipalities_with_both": 55,
+    "electric_car_years": 1391,
+    "other_car_years": 12540
+   },
+   "municipal": {
+    "ratio": 0.3971515913,
+    "low": 0.3461490028,
+    "high": 0.4556690478,
+    "log": -0.9234372291,
+    "se": 0.06979794156,
+    "agencies": 258,
+    "municipalities_with_both": 135,
+    "electric_car_years": 2174,
+    "other_car_years": 4737
+   },
+   "state": {
+    "ratio": 0.4842668452,
+    "low": 0.4329952903,
+    "high": 0.5416095339,
+    "log": -0.7251191911,
+    "se": 0.05537113432,
+    "agencies": 41,
+    "municipalities_with_both": 18,
+    "electric_car_years": 892,
+    "other_car_years": 3859
+   }
+  }
+ },
+ "two_to_five_years_old": {
+  "private": {
+   "ratio": 1.03837299,
+   "low": 1.021436367,
+   "high": 1.055590441,
+   "log": 0.03765505507,
+   "se": 0.008361638474,
+   "agencies": 352,
+   "municipalities_with_both": 331,
+   "electric_car_years": 97251,
+   "other_car_years": 3205763
+  },
+  "commercial": {
+   "ratio": 0.7183951795,
+   "low": 0.6406663007,
+   "high": 0.8055545193,
+   "log": -0.3307354721,
+   "se": 0.05821210743,
+   "agencies": 333,
+   "municipalities_with_both": 52,
+   "electric_car_years": 735,
+   "other_car_years": 184430
+  },
+  "municipal": {
+   "ratio": 0.4510819949,
+   "low": 0.4047848129,
+   "high": 0.5026744079,
+   "log": -0.7961061491,
+   "se": 0.05505555447,
+   "agencies": 340,
+   "municipalities_with_both": 119,
+   "electric_car_years": 847,
+   "other_car_years": 17297
+  },
+  "state": {
+   "ratio": 0.5208930151,
+   "low": 0.4528289317,
+   "high": 0.5991877155,
+   "log": -0.6522106037,
+   "se": 0.07029270813,
+   "agencies": 76,
+   "municipalities_with_both": 14,
+   "electric_car_years": 367,
+   "other_car_years": 7192
+  }
+ },
+ "by_year": {
+  "2020": {
+   "private": {
+    "ratio": 0.8985863724,
+    "low": 0.8859088377,
+    "high": 0.9114453252,
+    "log": -0.1069324478,
+    "se": 0.007224512466,
+    "agencies": 352,
+    "municipalities_with_both": 239,
+    "electric_car_years": 16042,
+    "other_car_years": 4548016
+   },
+   "commercial": {
+    "municipalities_with_both": 0,
+    "electric_car_years": 0,
+    "other_car_years": 205908
+   },
+   "municipal": {
+    "ratio": 0.4085657388,
+    "low": 0.3323871541,
+    "high": 0.502203412,
+    "log": -0.8951024504,
+    "se": 0.1049197092,
+    "agencies": 351,
+    "municipalities_with_both": 107,
+    "electric_car_years": 339,
+    "other_car_years": 24278
+   },
+   "state": {
+    "municipalities_with_both": 9,
+    "electric_car_years": 68,
+    "other_car_years": 10152
+   }
+  },
+  "2021": {
+   "private": {
+    "ratio": 0.9537770371,
+    "low": 0.9360734104,
+    "high": 0.9718154862,
+    "log": -0.04732534861,
+    "se": 0.009526411263,
+    "agencies": 352,
+    "municipalities_with_both": 263,
+    "electric_car_years": 21641,
+    "other_car_years": 4480660
+   },
+   "commercial": {
+    "municipalities_with_both": 3,
+    "electric_car_years": 20,
+    "other_car_years": 204046
+   },
+   "municipal": {
+    "ratio": 0.357262833,
+    "low": 0.3139307176,
+    "high": 0.4065761159,
+    "log": -1.029283541,
+    "se": 0.065742181,
+    "agencies": 351,
+    "municipalities_with_both": 110,
+    "electric_car_years": 364,
+    "other_car_years": 24296
+   },
+   "state": {
+    "ratio": 0.4360501507,
+    "low": 0.1989616743,
+    "high": 0.9556601016,
+    "log": -0.8299980177,
+    "se": 0.3968257931,
+    "agencies": 139,
+    "municipalities_with_both": 11,
+    "electric_car_years": 84,
+    "other_car_years": 10304
+   }
+  },
+  "2022": {
+   "private": {
+    "ratio": 1.029626624,
+    "low": 0.9883056239,
+    "high": 1.072675252,
+    "log": 0.0291962354,
+    "se": 0.02082604345,
+    "agencies": 352,
+    "municipalities_with_both": 282,
+    "electric_car_years": 31363,
+    "other_car_years": 4450303
+   },
+   "commercial": {
+    "municipalities_with_both": 2,
+    "electric_car_years": 88,
+    "other_car_years": 205566
+   },
+   "municipal": {
+    "ratio": 0.4026332601,
+    "low": 0.3608519163,
+    "high": 0.4492522689,
+    "log": -0.9097291559,
+    "se": 0.05570545333,
+    "agencies": 352,
+    "municipalities_with_both": 115,
+    "electric_car_years": 399,
+    "other_car_years": 24468
+   },
+   "state": {
+    "ratio": 0.401944378,
+    "low": 0.2406232188,
+    "high": 0.6714201722,
+    "log": -0.9114415632,
+    "se": 0.2594516535,
+    "agencies": 137,
+    "municipalities_with_both": 13,
+    "electric_car_years": 87,
+    "other_car_years": 10034
+   }
+  },
+  "2023": {
+   "private": {
+    "ratio": 1.059930294,
+    "low": 1.002945409,
+    "high": 1.120152919,
+    "log": 0.05820314548,
+    "se": 0.02809822826,
+    "agencies": 352,
+    "municipalities_with_both": 301,
+    "electric_car_years": 55723,
+    "other_car_years": 4597724
+   },
+   "commercial": {
+    "ratio": 0.7036289767,
+    "low": 0.630812915,
+    "high": 0.7848503495,
+    "log": -0.3515040835,
+    "se": 0.05554170651,
+    "agencies": 347,
+    "municipalities_with_both": 18,
+    "electric_car_years": 241,
+    "other_car_years": 208928
+   },
+   "municipal": {
+    "ratio": 0.4522097669,
+    "low": 0.4084571385,
+    "high": 0.5006490375,
+    "log": -0.7936091208,
+    "se": 0.05173987702,
+    "agencies": 352,
+    "municipalities_with_both": 134,
+    "electric_car_years": 556,
+    "other_car_years": 25411
+   },
+   "state": {
+    "ratio": 0.4318877871,
+    "low": 0.3621986361,
+    "high": 0.5149855412,
+    "log": -0.8395894766,
+    "se": 0.08897897039,
+    "agencies": 136,
+    "municipalities_with_both": 14,
+    "electric_car_years": 180,
+    "other_car_years": 10410
+   }
+  },
+  "2024": {
+   "private": {
+    "ratio": 1.04790541,
+    "low": 1.021379367,
+    "high": 1.075120356,
+    "log": 0.0467933242,
+    "se": 0.01303640428,
+    "agencies": 352,
+    "municipalities_with_both": 317,
+    "electric_car_years": 77535,
+    "other_car_years": 4627963
+   },
+   "commercial": {
+    "ratio": 0.790171795,
+    "low": 0.7102502501,
+    "high": 0.8790865831,
+    "log": -0.2355048952,
+    "se": 0.05421528927,
+    "agencies": 347,
+    "municipalities_with_both": 35,
+    "electric_car_years": 450,
+    "other_car_years": 210855
+   },
+   "municipal": {
+    "ratio": 0.4580130562,
+    "low": 0.4187475163,
+    "high": 0.5009604868,
+    "log": -0.7808575884,
+    "se": 0.04557251358,
+    "agencies": 352,
+    "municipalities_with_both": 151,
+    "electric_car_years": 749,
+    "other_car_years": 25913
+   },
+   "state": {
+    "ratio": 0.4714960037,
+    "low": 0.4058213527,
+    "high": 0.5477988776,
+    "log": -0.7518446526,
+    "se": 0.07584475267,
+    "agencies": 136,
+    "municipalities_with_both": 16,
+    "electric_car_years": 307,
+    "other_car_years": 10215
+   }
+  },
+  "2025": {
+   "private": {
+    "ratio": 1.041465009,
+    "low": 1.025250059,
+    "high": 1.057936408,
+    "log": 0.04062838426,
+    "se": 0.007978582589,
+    "agencies": 352,
+    "municipalities_with_both": 332,
+    "electric_car_years": 101896,
+    "other_car_years": 4651971
+   },
+   "commercial": {
+    "ratio": 0.7715568814,
+    "low": 0.706791625,
+    "high": 0.8422567558,
+    "log": -0.2593448816,
+    "se": 0.04457487175,
+    "agencies": 344,
+    "municipalities_with_both": 56,
+    "electric_car_years": 700,
+    "other_car_years": 208864
+   },
+   "municipal": {
+    "ratio": 0.4981993477,
+    "low": 0.4637331348,
+    "high": 0.535227206,
+    "log": -0.6967549854,
+    "se": 0.0364516126,
+    "agencies": 352,
+    "municipalities_with_both": 161,
+    "electric_car_years": 869,
+    "other_car_years": 26186
+   },
+   "state": {
+    "ratio": 0.5217821682,
+    "low": 0.4668085254,
+    "high": 0.5832297746,
+    "log": -0.6505050805,
+    "se": 0.0562818361,
+    "agencies": 133,
+    "municipalities_with_both": 23,
+    "electric_car_years": 405,
+    "other_car_years": 10003
+   }
+  }
+ },
+ "leaving_out_one_municipality_at_a_time": {
+  "all_others": {
+   "municipal": {
+    "places": 164,
+    "ratio": 0.4736303281,
+    "low": 0.4397105165,
+    "high": 0.5101667557
+   },
+   "state": {
+    "places": 23,
+    "ratio": 0.4889777111,
+    "low": 0.3835695947,
+    "high": 0.6233528549
+   }
+  },
+  "plug_in_hybrids": {
+   "municipal": {
+    "places": 50,
+    "ratio": 0.7962546252,
+    "low": 0.5335745151,
+    "high": 1.188252831
+   },
+   "state": {
+    "places": 11,
+    "ratio": 0.4294681827,
+    "low": 0.1236707896,
+    "high": 1.49140246
+   }
+  }
+ },
+ "miles_a_year": {
+  "private": {
+   "combustion": 10395.31493,
+   "electric": 12044.77422,
+   "hybrid": 12764.67386,
+   "plug-in hybrid": 11903.13189
+  },
+  "commercial": {
+   "combustion": 15275.66433,
+   "electric": 13726.35635,
+   "hybrid": 26013.6103,
+   "plug-in hybrid": 22105.08573
+  },
+  "municipal": {
+   "combustion": 6908.755068,
+   "electric": 4205.123939,
+   "hybrid": 11635.79224,
+   "plug-in hybrid": 5045.498649
+  },
+  "state": {
+   "combustion": 10160.79241,
+   "electric": 5149.907358,
+   "hybrid": 14074.12912,
+   "plug-in hybrid": 10214.01248
+  }
+ },
+ "share_of_electric_cars_in_boston": {
+  "municipal": 0.1895124195,
+  "state": 0.6266816143
+ }
+}

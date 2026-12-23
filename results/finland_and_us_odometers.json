@@ -1,0 +1,243 @@
+{
+ "finland": {
+  "odometer_known": {
+   "electric": 1.0,
+   "others": 1.0
+  },
+  "electric": {
+   "buses": 655,
+   "km_a_year": 86764.07676
+  },
+  "others": {
+   "buses": 733,
+   "km_a_year": 88410.14442
+  },
+  "same_municipality": {
+   "ratio": 0.9263911913,
+   "low": 0.8042535504,
+   "high": 1.067077216,
+   "log": -0.07645868075,
+   "se": 0.06249876,
+   "agencies": 10,
+   "municipalities": 10,
+   "electric_buses": 655,
+   "other_buses": 610
+  },
+  "against_diesel_only": {
+   "ratio": 0.8782204745,
+   "low": 0.7486617149,
+   "high": 1.030199871,
+   "log": -0.129857607,
+   "se": 0.07055674209,
+   "agencies": 10,
+   "municipalities": 10,
+   "electric_buses": 655,
+   "other_buses": 559
+  },
+  "same_municipality_and_year": {
+   "ratio": 0.8724221724,
+   "low": 0.759791256,
+   "high": 1.001749416,
+   "log": -0.1364818295,
+   "se": 0.06110526685,
+   "agencies": 10,
+   "municipalities": 10,
+   "electric_buses": 655,
+   "other_buses": 610
+  },
+  "by_age": {
+   "2-3 years": {
+    "ratio": 1.074089593,
+    "low": 0.7062254684,
+    "high": 1.633569597,
+    "log": 0.07147341267,
+    "se": 0.151018345,
+    "agencies": 5,
+    "municipalities": 5,
+    "electric_buses": 219,
+    "other_buses": 33
+   },
+   "4-5 years": {
+    "ratio": 0.9680802447,
+    "low": 0.8645358646,
+    "high": 1.084026006,
+    "log": -0.03244029771,
+    "se": 0.040743536,
+    "agencies": 5,
+    "municipalities": 5,
+    "electric_buses": 271,
+    "other_buses": 43
+   },
+   "6-9 years": {
+    "ratio": 0.9567658584,
+    "low": 0.8647782163,
+    "high": 1.058538352,
+    "log": -0.04419657953,
+    "se": 0.03640829151,
+    "agencies": 5,
+    "municipalities": 5,
+    "electric_buses": 58,
+    "other_buses": 493
+   }
+  },
+  "against_all_city_buses_in_the_country": {
+   "ratio": 1.00064593,
+   "low": 0.8761853345,
+   "high": 1.142785934,
+   "log": 0.0006457209917,
+   "se": 0.06571915278,
+   "agencies": 41,
+   "municipalities": 41,
+   "electric_buses": 655,
+   "other_buses": 733
+  },
+  "with_other_single_deck_buses": {
+   "ratio": 0.9282858523,
+   "low": 0.7897374364,
+   "high": 1.091140655,
+   "log": -0.07441556309,
+   "se": 0.06835723879,
+   "agencies": 8,
+   "municipalities": 8,
+   "electric_buses": 917,
+   "other_buses": 823,
+   "electric_km_a_year": 89203.21914
+  },
+  "by_maker": {
+   "BYD": {
+    "buses": 289,
+    "km_a_year": 79644.15364,
+    "municipalities": 1,
+    "ratio": 1.013050401
+   },
+   "VOLVO": {
+    "buses": 138,
+    "km_a_year": 94968.58838,
+    "municipalities": 6,
+    "ratio": 1.199386518
+   },
+   "YUTONG": {
+    "buses": 136,
+    "km_a_year": 96632.50808,
+    "municipalities": 4,
+    "ratio": 1.11741299
+   },
+   "VDL": {
+    "buses": 86,
+    "km_a_year": 88789.52397,
+    "municipalities": 2,
+    "ratio": 1.009522019
+   }
+  }
+ },
+ "finlands_first_electric_buses": {
+  "electric_buses_in_traffic_end_of_2018": 21,
+  "of_electric_buses_first_used_before_2019_still_in_traffic": 1,
+  "all_buses_first_registered_2016_2018": {
+   "registered": 1575,
+   "full_size_still_in_traffic": 1442
+  }
+ },
+ "united_states": {
+  "all makers": {
+   "electric_buses": 2013,
+   "km_a_year": 30651.69829,
+   "same_agency": {
+    "ratio": 0.4334594725,
+    "low": 0.3729848981,
+    "high": 0.5037392004,
+    "log": -0.8359569761,
+    "se": 0.07607012706,
+    "agencies": 157
+   },
+   "against_all_transit_buses": {
+    "ratio": 0.4818345721,
+    "low": 0.4051259246,
+    "high": 0.5730676336,
+    "log": -0.7301544352,
+    "se": 0.08828397203,
+    "agencies": 569
+   }
+  },
+  "BYD": {
+   "electric_buses": 431,
+   "km_a_year": 37695.24722,
+   "same_agency": {
+    "ratio": 0.448259414,
+    "low": 0.3066768613,
+    "high": 0.6552059435,
+    "log": -0.802383165,
+    "se": 0.1839128612,
+    "agencies": 25
+   },
+   "against_all_transit_buses": {
+    "ratio": 0.5910126552,
+    "low": 0.4109830105,
+    "high": 0.8499036448,
+    "log": -0.5259178487,
+    "se": 0.1849504198,
+    "agencies": 558
+   }
+  },
+  "Proterra": {
+   "electric_buses": 498,
+   "km_a_year": 26118.37726,
+   "same_agency": {
+    "ratio": 0.3361005089,
+    "low": 0.2640870513,
+    "high": 0.427751196,
+    "log": -1.09034503,
+    "se": 0.1203223911,
+    "agencies": 56
+   },
+   "against_all_transit_buses": {
+    "ratio": 0.3964810373,
+    "low": 0.3009482219,
+    "high": 0.5223397299,
+    "log": -0.9251270643,
+    "se": 0.1403550953,
+    "agencies": 558
+   }
+  },
+  "New Flyer": {
+   "electric_buses": 644,
+   "km_a_year": 28451.43539,
+   "same_agency": {
+    "ratio": 0.5043978924,
+    "low": 0.4039689351,
+    "high": 0.6297940553,
+    "log": -0.6843898533,
+    "se": 0.1107435471,
+    "agencies": 55
+   },
+   "against_all_transit_buses": {
+    "ratio": 0.4628120103,
+    "low": 0.375793708,
+    "high": 0.5699801574,
+    "log": -0.7704343327,
+    "se": 0.1060366548,
+    "agencies": 558
+   }
+  },
+  "Gillig": {
+   "electric_buses": 357,
+   "km_a_year": 31302.05544,
+   "same_agency": {
+    "ratio": 0.4575754104,
+    "low": 0.3970684561,
+    "high": 0.5273026678,
+    "log": -0.7818135764,
+    "se": 0.07054140629,
+    "agencies": 49
+   },
+   "against_all_transit_buses": {
+    "ratio": 0.4951753703,
+    "low": 0.4019181258,
+    "high": 0.6100711355,
+    "log": -0.7028432957,
+    "se": 0.1062316319,
+    "agencies": 558
+   }
+  }
+ }
+}

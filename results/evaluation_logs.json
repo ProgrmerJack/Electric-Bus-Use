@@ -1,0 +1,101 @@
+{
+ "sources": [
+  "NREL/TP-5400-80022, Table 5",
+  "NREL/TP-5400-80022, Table 18",
+  "NREL/TP-5400-83038, Table 5",
+  "NREL/TP-5400-75582",
+  "NREL/TP-5400-72864, Table 2-5",
+  "FTA Report 0118, Table 3-4"
+ ],
+ "added_up": {
+  "combustion": {
+   "planned": 26094.5,
+   "lost": 2377.5,
+   "share_lost": 0.09111115369,
+   "causes": {
+    "engine": {
+     "days": 688.0,
+     "share_of_planned": 0.02636570925
+    },
+    "general bus maintenance": {
+     "days": 1047.0,
+     "share_of_planned": 0.04012339765
+    },
+    "hybrid drive": {
+     "days": 25.0,
+     "share_of_planned": 0.0009580562954
+    },
+    "planned maintenance": {
+     "days": 468.5,
+     "share_of_planned": 0.01795397498
+    },
+    "transmission": {
+     "days": 149.0,
+     "share_of_planned": 0.005710015521
+    }
+   }
+  },
+  "electric": {
+   "planned": 32199.0,
+   "lost": 7260.5,
+   "share_lost": 0.2254883692,
+   "causes": {
+    "battery": {
+     "days": 886.5,
+     "share_of_planned": 0.02753191093
+    },
+    "charging": {
+     "days": 547.5,
+     "share_of_planned": 0.01700363365
+    },
+    "electric drive": {
+     "days": 1082.0,
+     "share_of_planned": 0.03360352806
+    },
+    "general bus maintenance": {
+     "days": 3897.0,
+     "share_of_planned": 0.1210286034
+    },
+    "planned maintenance": {
+     "days": 314.5,
+     "share_of_planned": 0.00976738408
+    },
+    "transmission": {
+     "days": 533.0,
+     "share_of_planned": 0.01655330911
+    }
+   }
+  }
+ },
+ "share_of_gap_in_miles": {
+  "Pomona, 35 ft fast-charge (Proterra)": {
+   "lost_days": 0.1713980219,
+   "speed": 0.5675249062
+  },
+  "Pomona, 40 ft fast-charge (Proterra)": {
+   "lost_days": 0.198462341,
+   "speed": 0.477842412
+  },
+  "Arcadia, 40 ft depot-charge (Proterra)": {
+   "lost_days": 0.3020453352,
+   "speed": -0.4814802505
+  },
+  "Duluth (Proterra)": {
+   "lost_days": 0.4109032865,
+   "speed": null
+  },
+  "Long Beach (BYD)": {
+   "lost_days": 0.1931011747,
+   "speed": null
+  },
+  "County Connection (Gillig)": {
+   "lost_days": 0.1905491195,
+   "speed": 1.22011695
+  },
+  "King County (Proterra), against hybrids": {
+   "lost_days": 0.2563443052,
+   "speed": 0.05894601924
+  }
+ },
+ "proterra_share_of_electric_days": 0.859778254
+}

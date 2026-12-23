@@ -1,0 +1,136 @@
+{
+ "hours_after_against_before": {
+  "ratio": 0.4601679525,
+  "low": 0.3104272412,
+  "high": 0.6165183741,
+  "with_days_resampled": {
+   "low": 0.2906198436,
+   "high": 0.6930026031
+  }
+ },
+ "by_quarter": {
+  "2022Q2": {
+   "electric": 1.302898551,
+   "older": 7.314881481,
+   "ratio": 0.1781161532,
+   "days_sampled": 5
+  },
+  "2022Q3": {
+   "electric": 1.214331723,
+   "older": 7.851242798,
+   "ratio": 0.1546674526,
+   "days_sampled": 9
+  },
+  "2022Q4": {
+   "electric": 3.07979066,
+   "older": 7.719975309,
+   "ratio": 0.39893789,
+   "days_sampled": 9
+  },
+  "2023Q1": {
+   "electric": 3.212801932,
+   "older": 7.917238683,
+   "ratio": 0.4057982917,
+   "days_sampled": 9
+  },
+  "2023Q2": {
+   "electric": 2.946779388,
+   "older": 7.76218107,
+   "ratio": 0.3796329101,
+   "days_sampled": 9
+  },
+  "2023Q3": {
+   "electric": 3.023027375,
+   "older": 7.873296296,
+   "ratio": 0.3839595592,
+   "days_sampled": 9
+  },
+  "2023Q4": {
+   "electric": 0.6970289855,
+   "older": 7.794903704,
+   "ratio": 0.08942111564,
+   "days_sampled": 10
+  },
+  "2024Q1": {
+   "electric": 0.6252012882,
+   "older": 7.991263374,
+   "ratio": 0.07823560042,
+   "days_sampled": 9
+  },
+  "2024Q2": {
+   "electric": 0.9073268921,
+   "older": 8.326218107,
+   "ratio": 0.1089722705,
+   "days_sampled": 9
+  },
+  "2024Q3": {
+   "electric": 2.010225443,
+   "older": 8.754967078,
+   "ratio": 0.229609709,
+   "days_sampled": 9
+  },
+  "2024Q4": {
+   "electric": 1.071175523,
+   "older": 7.676148148,
+   "ratio": 0.1395459679,
+   "days_sampled": 9
+  },
+  "2025Q1": {
+   "electric": 1.055233494,
+   "older": 8.529979424,
+   "ratio": 0.1237087972,
+   "days_sampled": 9
+  },
+  "2025Q2": {
+   "electric": 2.067713366,
+   "older": 8.824950617,
+   "ratio": 0.2343031089,
+   "days_sampled": 9
+  },
+  "2025Q3": {
+   "electric": 1.684943639,
+   "older": 7.822522634,
+   "ratio": 0.2153964543,
+   "days_sampled": 9
+  },
+  "2025Q4": {
+   "electric": 1.679855072,
+   "older": 8.632877778,
+   "ratio": 0.1945880755,
+   "days_sampled": 10
+  },
+  "2026Q1": {
+   "electric": 1.050885668,
+   "older": 8.995757202,
+   "ratio": 0.1168201458,
+   "days_sampled": 9
+  },
+  "2026Q2": {
+   "electric": 0.7577294686,
+   "older": 8.642263374,
+   "ratio": 0.08767720165,
+   "days_sampled": 9
+  },
+  "2026Q3": {
+   "electric": 0.5701863354,
+   "older": 8.372878307,
+   "ratio": 0.06809920251,
+   "days_sampled": 7
+  },
+  "2026Q4": {
+   "electric": 1.033333333,
+   "older": 9.641962963,
+   "ratio": 0.1071704317,
+   "days_sampled": 1
+  }
+ },
+ "buses_seen": {
+  "buses": 23,
+  "by_end_of_september_2022": 12
+ },
+ "rise_in_long_absences_2023_to_2025": {
+  "points": 0.2744098229,
+  "low": 0.118533756,
+  "high": 0.4447269122
+ }
+}

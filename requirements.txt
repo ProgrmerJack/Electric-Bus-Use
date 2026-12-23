@@ -1,0 +1,10 @@
+# Python 3.12 or later; the stored results were made with Python 3.14 and exactly these versions
+numpy==2.5.5
+pandas==3.1.2
+scipy==1.18.1
+pyfixest==0.70.1        # Poisson models of single buses (Denmark, the Netherlands)
+matplotlib==3.11.2
+openpyxl==3.1.5         # yearly inventories and some national statistics
+# only for downloading US bus positions again (stage 00):
+duckdb==2.0.1
+pyarrow==27.0.0

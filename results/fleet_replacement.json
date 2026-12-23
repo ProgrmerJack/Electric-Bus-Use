@@ -1,0 +1,33 @@
+{
+ "replacement": {
+  "agencies_before_trimming": 454,
+  "agencies": 435,
+  "agencies_with_battery_buses": 176,
+  "holding_service_constant": {
+   "estimate": 0.4701576282,
+   "low": 0.2951811676,
+   "high": 0.6451340889
+  },
+  "not_holding_service_constant": {
+   "estimate": 0.3195581879,
+   "low": 0.140676652,
+   "high": 0.4984397238
+  },
+  "weighted_by_root_of_fleet": {
+   "estimate": 0.5561180091,
+   "low": 0.398910541,
+   "high": 0.7133254771
+  },
+  "only_agencies_with_battery_buses": {
+   "estimate": 0.5863606897,
+   "low": 0.348267451,
+   "high": 0.8244539285
+  }
+ },
+ "elasticity_to_combustion_miles": {
+  "agencies": 199,
+  "estimate": 0.5926144667,
+  "low": 0.02640263418,
+  "high": 1.158826299
+ }
+}

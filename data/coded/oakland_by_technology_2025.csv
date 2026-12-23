@@ -1,0 +1,10 @@
+series,technology,buses,miles,ready,road_calls
+1600,diesel,35,1845167,0.8921,125
+1550,hybrid,25,1113717,0.8559,142
+7000,hydrogen,10,201183,,35
+7030,hydrogen,20,624066,,118
+8000,battery-electric,5,19459,,3
+8006,battery-electric,2,20123,,2
+8008,battery-electric,21,406339,,72
+all,hydrogen,30,825249,0.5737,153
+all,battery-electric,28,445921,0.6519,77

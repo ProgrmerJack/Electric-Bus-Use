@@ -1,0 +1,86 @@
+{
+ "miles_run_since_purchase": 106826067.0,
+ "bus_years": 7113.0,
+ "miles_not_run": {
+  "central": 176940356.2,
+  "low": 136719033.1,
+  "high": 223804206.1
+ },
+ "miles_per_gallon": 4.653829481,
+ "kwh_per_mile": 2.415187235,
+ "gallons_not_saved": 38020378.04,
+ "electric_buses_per_combustion_bus": 2.65634064,
+ "fleet_to_replace_in_2025": {
+  "combustion_buses": 64583,
+  "electric_share_of_buses": 0.04513868354,
+  "electric_share_where_miles_are_filed": {
+   "buses": 0.04459262022,
+   "miles": 0.02265121812
+  },
+  "miles_per_bus": {
+   "electric": 16757.65772,
+   "combustion": 33747.82045
+  },
+  "electric_buses_per_combustion_bus": {
+   "central": 2.013874553,
+   "low": 1.722718736,
+   "high": 2.397754756
+  },
+  "electric_buses_needed": {
+   "central": 130062.0602,
+   "low": 111258.3441,
+   "high": 154854.1954
+  }
+ },
+ "years_to_500000_miles": {
+  "electric": 33.29243602,
+  "combustion": 13.18986904
+ },
+ "carbon": {
+  "battery_tonnes": {
+   "central": 29.6,
+   "low": 23.6,
+   "high": 46.0
+  },
+  "average_grid": {
+   "kg_per_mile": {
+    "diesel": 2.193892157,
+    "electric": 0.8822404512
+   },
+   "tonnes_a_year": {
+    "at_own_distance": 19.69894461,
+    "at_combustion_distance": 52.32710715
+   },
+   "years_to_repay_battery": {
+    "central": 1.502618571,
+    "low": 1.198033725,
+    "high": 2.335150482
+   }
+  },
+  "non_baseload_plants": {
+   "kg_per_mile": {
+    "diesel": 2.193892157,
+    "electric": 1.593750508
+   },
+   "tonnes_a_year": {
+    "at_own_distance": 9.013183191,
+    "at_combustion_distance": 23.94208481
+   },
+   "years_to_repay_battery": {
+    "central": 3.284078374,
+    "low": 2.618386812,
+    "high": 5.103635311
+   }
+  }
+ },
+ "share_of_gap_explained_by_availability": {
+  "all_makers": {
+   "evaluations": 0.1795882814,
+   "survey_of_californian_agencies": 0.1987370065
+  },
+  "without_proterra": {
+   "evaluations": 0.2257200682,
+   "survey_of_californian_agencies": 0.249787627
+  }
+ }
+}

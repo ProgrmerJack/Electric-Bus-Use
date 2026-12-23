@@ -1,0 +1,81 @@
+fleet,source,kind,cause,bus_days
+"Foothill Transit, Pomona, 35 ft","NREL/TP-5400-80022, Table 5",electric,planned,19619
+"Foothill Transit, Pomona, 35 ft","NREL/TP-5400-80022, Table 5",electric,general bus maintenance,1951
+"Foothill Transit, Pomona, 35 ft","NREL/TP-5400-80022, Table 5",electric,planned maintenance,50
+"Foothill Transit, Pomona, 35 ft","NREL/TP-5400-80022, Table 5",electric,electric drive,677
+"Foothill Transit, Pomona, 35 ft","NREL/TP-5400-80022, Table 5",electric,battery,568
+"Foothill Transit, Pomona, 35 ft","NREL/TP-5400-80022, Table 5",electric,charging,241
+"Foothill Transit, Pomona, 35 ft","NREL/TP-5400-80022, Table 5",electric,transmission,313
+"Foothill Transit, Pomona, 40 ft","NREL/TP-5400-80022, Table 5",electric,planned,1772
+"Foothill Transit, Pomona, 40 ft","NREL/TP-5400-80022, Table 5",electric,general bus maintenance,218
+"Foothill Transit, Pomona, 40 ft","NREL/TP-5400-80022, Table 5",electric,planned maintenance,3
+"Foothill Transit, Pomona, 40 ft","NREL/TP-5400-80022, Table 5",electric,electric drive,39
+"Foothill Transit, Pomona, 40 ft","NREL/TP-5400-80022, Table 5",electric,battery,34
+"Foothill Transit, Pomona, 40 ft","NREL/TP-5400-80022, Table 5",electric,charging,104
+"Foothill Transit, Pomona, 40 ft","NREL/TP-5400-80022, Table 5",electric,transmission,25
+"Foothill Transit, Pomona","NREL/TP-5400-80022, Table 5",combustion,planned,10836
+"Foothill Transit, Pomona","NREL/TP-5400-80022, Table 5",combustion,general bus maintenance,254
+"Foothill Transit, Pomona","NREL/TP-5400-80022, Table 5",combustion,planned maintenance,80
+"Foothill Transit, Pomona","NREL/TP-5400-80022, Table 5",combustion,engine,199
+"Foothill Transit, Pomona","NREL/TP-5400-80022, Table 5",combustion,transmission,120
+"Foothill Transit, Arcadia, 40 ft","NREL/TP-5400-80022, Table 18",electric,planned,3423
+"Foothill Transit, Arcadia, 40 ft","NREL/TP-5400-80022, Table 18",electric,general bus maintenance,423
+"Foothill Transit, Arcadia, 40 ft","NREL/TP-5400-80022, Table 18",electric,planned maintenance,35
+"Foothill Transit, Arcadia, 40 ft","NREL/TP-5400-80022, Table 18",electric,electric drive,48
+"Foothill Transit, Arcadia, 40 ft","NREL/TP-5400-80022, Table 18",electric,battery,3
+"Foothill Transit, Arcadia, 40 ft","NREL/TP-5400-80022, Table 18",electric,charging,1
+"Foothill Transit, Arcadia, 40 ft","NREL/TP-5400-80022, Table 18",electric,transmission,109
+"Foothill Transit, Arcadia","NREL/TP-5400-80022, Table 18",combustion,planned,3461
+"Foothill Transit, Arcadia","NREL/TP-5400-80022, Table 18",combustion,general bus maintenance,128
+"Foothill Transit, Arcadia","NREL/TP-5400-80022, Table 18",combustion,planned maintenance,29
+"Foothill Transit, Arcadia","NREL/TP-5400-80022, Table 18",combustion,engine,67
+"Foothill Transit, Arcadia","NREL/TP-5400-80022, Table 18",combustion,transmission,0
+Duluth Transit,"NREL/TP-5400-83038, Table 5",electric,planned,2117
+Duluth Transit,"NREL/TP-5400-83038, Table 5",electric,general bus maintenance,629
+Duluth Transit,"NREL/TP-5400-83038, Table 5",electric,planned maintenance,12
+Duluth Transit,"NREL/TP-5400-83038, Table 5",electric,electric drive,193
+Duluth Transit,"NREL/TP-5400-83038, Table 5",electric,battery,113
+Duluth Transit,"NREL/TP-5400-83038, Table 5",electric,charging,55
+Duluth Transit,"NREL/TP-5400-83038, Table 5",electric,transmission,18
+Duluth Transit,"NREL/TP-5400-83038, Table 5",combustion,planned,2906
+Duluth Transit,"NREL/TP-5400-83038, Table 5",combustion,general bus maintenance,144
+Duluth Transit,"NREL/TP-5400-83038, Table 5",combustion,planned maintenance,58
+Duluth Transit,"NREL/TP-5400-83038, Table 5",combustion,engine,130
+Duluth Transit,"NREL/TP-5400-83038, Table 5",combustion,transmission,4
+Long Beach Transit,NREL/TP-5400-75582,electric,planned,3171
+Long Beach Transit,NREL/TP-5400-75582,electric,general bus maintenance,553
+Long Beach Transit,NREL/TP-5400-75582,electric,planned maintenance,177.5
+Long Beach Transit,NREL/TP-5400-75582,electric,electric drive,66
+Long Beach Transit,NREL/TP-5400-75582,electric,battery,6.5
+Long Beach Transit,NREL/TP-5400-75582,electric,charging,39.5
+Long Beach Transit,NREL/TP-5400-75582,electric,transmission,66
+Long Beach Transit,NREL/TP-5400-75582,combustion,planned,2909.5
+Long Beach Transit,NREL/TP-5400-75582,combustion,general bus maintenance,163
+Long Beach Transit,NREL/TP-5400-75582,combustion,planned maintenance,167.5
+Long Beach Transit,NREL/TP-5400-75582,combustion,engine,132
+Long Beach Transit,NREL/TP-5400-75582,combustion,transmission,21
+County Connection,"NREL/TP-5400-72864, Table 2-5",electric,planned,1344
+County Connection,"NREL/TP-5400-72864, Table 2-5",electric,general bus maintenance,40
+County Connection,"NREL/TP-5400-72864, Table 2-5",electric,planned maintenance,22
+County Connection,"NREL/TP-5400-72864, Table 2-5",electric,electric drive,14
+County Connection,"NREL/TP-5400-72864, Table 2-5",electric,battery,161
+County Connection,"NREL/TP-5400-72864, Table 2-5",electric,charging,74
+County Connection,"NREL/TP-5400-72864, Table 2-5",electric,charging,33
+County Connection,"NREL/TP-5400-72864, Table 2-5",combustion,planned,2352
+County Connection,"NREL/TP-5400-72864, Table 2-5",combustion,general bus maintenance,109
+County Connection,"NREL/TP-5400-72864, Table 2-5",combustion,planned maintenance,95
+County Connection,"NREL/TP-5400-72864, Table 2-5",combustion,engine,129
+County Connection,"NREL/TP-5400-72864, Table 2-5",combustion,transmission,4
+King County Metro,"FTA Report 0118, Table 3-4",electric,planned,753
+King County Metro,"FTA Report 0118, Table 3-4",electric,general bus maintenance,83
+King County Metro,"FTA Report 0118, Table 3-4",electric,planned maintenance,15
+King County Metro,"FTA Report 0118, Table 3-4",electric,electric drive,45
+King County Metro,"FTA Report 0118, Table 3-4",electric,battery,1
+King County Metro,"FTA Report 0118, Table 3-4",electric,charging,0
+King County Metro,"FTA Report 0118, Table 3-4",electric,transmission,2
+King County Metro,"FTA Report 0118, Table 3-4",combustion,planned,3630
+King County Metro,"FTA Report 0118, Table 3-4",combustion,general bus maintenance,249
+King County Metro,"FTA Report 0118, Table 3-4",combustion,planned maintenance,39
+King County Metro,"FTA Report 0118, Table 3-4",combustion,hybrid drive,25
+King County Metro,"FTA Report 0118, Table 3-4",combustion,engine,31
+King County Metro,"FTA Report 0118, Table 3-4",combustion,transmission,0

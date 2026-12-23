@@ -1,0 +1,107 @@
+maker,drive,operator,company,model,first_number,last_number,listed,region
+VDL,combustion,ARR,Arriva,LLE 120.255,901,915,15,Wst-Brabant
+VDL,combustion,ARR,Arriva,LLE 120.225,916,941,26,"Oost-Brabant, Fryslân, treinvervangend vervoer Noordelijke N"
+VDL,combustion,ARR,Arriva,LLE-120.255,1901,1911,11,West-Brabant
+VDL,battery,ARR,Arriva,SLF 120 Electric,3011,3020,10,"Waddeneilanden en stadsdienst Leeuwarden, Limburg"
+VDL,battery,ARR,Arriva,SLFA 180 Electric,3031,3034,4,Limburg
+VDL,battery,ARR,Arriva,LF 181 Electric,3043,3046,4,Stadsdienst Tilburg
+VDL,battery,ARR,Arriva,LE 135 Electric,3051,3070,20,Oost-Brabant (Bravodirect)
+VDL,battery,ARR,Arriva,LF 122 Electric,4701,4740,40,Stadsdienst Tilburg
+VDL,battery,ARR,Arriva,LE 122 Electric,5301,5354,54,Achterhoek-Rivierenland
+VDL,battery,ARR,Arriva,LE 122 Electric,5501,5510,10,Achterhoek-Rivierenland (SnelRRReis)
+VDL,battery,ARR,Arriva,LE 135 Electric,5511,5532,22,Achterhoek-Rivierenland (SnelRRReis)
+VDL,combustion,ARR,Arriva,SLF 120.310,8101,8142,42,"Stadsdiensten Breda, Den Bosch en Tilburg"
+VDL,combustion,ARR,Arriva,SLF 120.310,8151,8183,33,"Stadsdiensten Breda, Den Bosch en Tilburg"
+VDL,combustion,ARR,Arriva,LLE 120.225,8461,8468,8,Achterhoek-Rivierenland
+VDL,combustion,ARR,Arriva,LLE 120.225,8501,8609,109,Fryslân Achterhoek-Rivierenland West- en Oost Brabant
+VDL,battery,ARR,Arriva,SLFA 180 Electric,8621,8626,6,Fryslân
+VDL,combustion,ARR,Arriva,LLE 120.225,8701,8827,127,"Zuid-Holland Noord, Oost- en West-Brabant, Achterhoek-Rivier"
+VDL,combustion,ARR,Arriva,LLE 120.225,8901,8936,36,"8901–8924, 8930: Oost-Brabant 8931–8936: Stadsdienst Roosend"
+VDL,combustion,ARR,Arriva,LLE 120.225,8941,8993,53,"West-Brabant, Achterhoek-Rivierenland"
+VDL,combustion,ARR,Arriva,LLE 120.225,9001,9103,103,"Limburg, Achterhoek-Rivierenland"
+VDL,combustion,ARR,Arriva,LLE 99.255,9151,9178,28,"Limburg, Achterhoek-Rivierenland"
+VDL,combustion,ARR,Arriva,LLE 120.255,9201,9248,48,"Fryslân, Limburg, Oost-Brabant, West-Brabant, Twente"
+VDL,combustion,ARR,Arriva,SLF 120.310,9301,9319,19,"Limburg, stadsdienst Tilburg"
+VDL,battery,ARR,Arriva,LE 135 Electric,9401,9464,64,West-Brabant (Bravodirect)
+VDL,battery,ARR,Arriva,SLF 120 Electric,9501,9503,3,Stadsdienst Den Bosch (lijn 70)
+VDL,battery,ARR,Arriva,SLF 120 Electric,9504,9512,9,Stadsdienst Den Bosch (lijnen 8 en 9)
+VDL,battery,ARR,Arriva,LE 122 Electric,9521,9562,42,West-Brabant
+VDL,battery,ARR,Arriva,SLF 120 Electric,9601,9604,4,"Limburg, inzet: Maastricht"
+VDL,battery,ARR,Arriva,SLF 120 Electric,9605,9628,24,"Limburg, inzet: Maastricht"
+VDL,battery,ARR,Arriva,LLE 99 Electric,9651,9662,12,"Limburg, inzet: Venlo"
+VDL,battery,ARR,Arriva,LLE 115 Electric,9701,9755,55,Limburg
+VDL,hydrogen,CXX,Connexxion,SLF 120 Electric H2 (waterstof),2000,2003,4,Hoeksche Waard / Goeree-Overflakkee (R-net)
+VDL,battery,CXX,Connexxion,SLF 120 Electric,2254,2262,9,Noord-Holland
+VDL,combustion,CXX,Connexxion,LLE 120.255,3200,3220,21,"Haarlem-IJmond, Noord-Holland Noord"
+VDL,combustion,CXX,Connexxion,LLE 120.255,3222,3226,7,Haarlem-IJmond
+VDL,combustion,CXX,Connexxion,LLE 120.255,3233,3272,40,"Noord-Holland Noord, Hoeksche Waard / Goeree-Overflakkee"
+VDL,combustion,CXX,Connexxion,CLE 137.360,3490,3499,10,Zaanstreek (R-net)
+VDL,combustion,CXX,Connexxion,XLE 145.310,4312,4317,6,Zeeland
+VDL,combustion,CXX,Connexxion,XLE 137.360,5760,5774,15,"Gooi en Vechtstreek (R-net), Zeeland"
+VDL,combustion,CXX,Connexxion,LLE 120.225,5844,5891,48,Hoeksche Waard / Goeree-Overflakkee
+VDL,combustion,CXX,Connexxion,LLE 120.255,5900,5917,18,Hoeksche Waard / Goeree-Overflakkee (R-net)
+VDL,battery,CXX,Connexxion,LLE 99 Electric,7584,7645,62,Noord-Holland Noord
+VDL,battery,CXX,Connexxion,LLE 99 Electric,7654,7666,13,Haarlem-IJmond
+VDL,battery,CXX,Connexxion,SLFA 181 Electric,9490,9499,10,Amstelland-Meerlanden (R-net)
+VDL,battery,CXX,Connexxion,SLFA 181 Electric,9700,9750,51,Amstelland-Meerlanden (Schipholnet)
+VDL,battery,CXX,Connexxion,SLFA 180 Electric,9751,9799,49,Amstelland-Meerlanden (R-net)
+VDL,battery,EBS,EBS,SLFA 181 Electric,1030,1039,10,Zaanstreek-Waterland
+VDL,combustion,EBS,EBS,LLE 120.255,2801,2809,9,IJssel-Vecht
+VDL,combustion,EBS,EBS,LLE 120.255,4106,4129,24,Zaanstreek-Waterland
+VDL,combustion,EBS,EBS,LLE 120.225,4158,4197,40,IJssel-Vecht
+VDL,battery,EBS,EBS,LE 122 Electric,4201,4260,60,Zaanstreek-Waterland
+VDL,battery,EBS,EBS,LE 135 Electric,4301,4396,96,Zaanstreek-Waterland
+VDL,battery,EBS,EBS,LE 135 Electric,4401,4437,37,Zaanstreek-Waterland
+VDL,battery,EBS,EBS,LE 135 Electric,4501,4504,4,Zaanstreek-Waterland
+VDL,battery,EBS,EBS,LLE 99 Electric,6001,6023,23,Stadsdiensten Delft en Zoetermeer
+VDL,combustion,GVB,GVB Amsterdam,SLF 120.250,1101,1170,70,Amsterdam
+VDL,combustion,GVB,GVB Amsterdam,SLFA 180.310,1401,1423,23,Amsterdam
+VDL,combustion,GVB,GVB Amsterdam,SLF 120.310,1451,1472,22,Amsterdam
+VDL,combustion,GVB,GVB Amsterdam,SLFA 180.310,1601,1609,9,Amsterdam
+VDL,battery,GVB,GVB Amsterdam,SLFA 180 Electric,1901,1922,22,Amsterdam
+VDL,battery,GVB,GVB Amsterdam,SLF 120 Electric,1951,1959,9,Amsterdam
+VDL,battery,GVB,GVB Amsterdam,SLFA 180 Electric,2171,2183,13,Amsterdam (R-net lijn 369)
+VDL,battery,GVB,GVB Amsterdam,SLFA 180 Electric,2251,2281,31,Amsterdam
+VDL,battery,GVB,GVB Amsterdam,LF 181 Electric,2401,2430,30,Amsterdam
+VDL,battery,GVB,GVB Amsterdam,LF 122 Electric,2441,2494,54,Amsterdam
+VDL,battery,GVB,GVB Amsterdam,LF 181 Electric,2601,2621,21,Amsterdam
+VDL,battery,GVB,GVB Amsterdam,LF 122 Electric,2631,2637,7,Amsterdam
+VDL,battery,GVB,GVB Amsterdam,LF 181 Electric,2641,2652,12,Amsterdam (R-net lijn 360)
+VDL,combustion,CXX,Hermes,SLE-129.310,1201,1204,4,Zuidoost-Brabant
+VDL,combustion,CXX,Hermes,SLE 129.280,1220,1284,65,"Zuidoost-Brabant (Bravodirect), Veluwe-Zuid"
+VDL,battery,CXX,Hermes,LF 122 Electric,2151,2182,32,Eindhoven
+VDL,battery,CXX,Hermes,LE 122 Electric,2222,2253,32,Zuidoost-Brabant
+VDL,battery,CXX,Hermes,SLFA 181 Electric,9500,9542,43,Eindhoven (Bravodirect)
+VDL,battery,CXX,Hermes,SLFA 180 Electric,9543,9560,18,Zuidoost-Brabant
+VDL,battery,HTM,HTM Den Haag,SLF 120 Electric,2001,2008,8,Den Haag
+VDL,combustion,HTM,HTMSpecials,SLF 120.310,150,153,4,Luchthaven Schiphol
+VDL,combustion,HTM,HTMSpecials,SLF 120.250,3001,3003,3,Luchthaven Schiphol
+VDL,battery,QBUZZ,Qbuzz,SLFA 180 Electric,1301,1306,6,Fryslân (Terschelling & Ameland)
+VDL,combustion,QBUZZ,Qbuzz,LLE-120.255,2501,2520,20,"LesBuzz, Regio Utrecht & Groningen / Drenthe streek"
+VDL,battery,QBUZZ,Qbuzz,SLFA 181 Electric,3471,3480,10,Groningen (Q-link lijnen 1 en 2)
+VDL,battery,QBUZZ,Qbuzz,SLF 120 Electric,7001,7032,32,"Stadsdienst Groningen / Drenthe, Wadden"
+VDL,battery,QBUZZ,Qbuzz,SLFA 180 Electric,7050,7061,12,Stadsdienst Groningen / Drenthe
+VDL,combustion,QBUZZ,Qbuzz,LLE-120.255,8123,8150,28,Zuid-Holland Noord
+VDL,combustion,QBUZZ,Qbuzz,LLE-120.255,8151,8180,30,Zuid-Holland Noord
+VDL,combustion,RET,RET Rotterdam,LLE 120.255,1101,1140,40,Rotterdam
+VDL,hybrid,RET,RET Rotterdam,SLE 120 Hybrid,1201,1286,86,Rotterdam
+VDL,hybrid,RET,RET Rotterdam,SLE 120 Hybrid,1287,1299,13,Rotterdam (R-net lijnen 170 en 173)
+VDL,hybrid,RET,RET Rotterdam,SLE 120 Hybrid,1300,1303,4,Rotterdam (lesvoertuigen)
+VDL,battery,RET,RET Rotterdam,SLF 120 Electric,1401,1455,55,Rotterdam
+VDL,battery,RET,RET Rotterdam,SLF 120 Electric,1501,1542,42,Rotterdam
+VDL,battery,CXX,Transdev,LF 122 Electric,2263,2277,15,Utrecht Binnen (U-bus)
+VDL,battery,CXX,Transdev,LE 122 Electric,2303,2344,42,Hoeksche Waard / Goeree-Overflakkee (R-net)
+VDL,battery,CXX,Transdev,LLE 99 Electric,7634,7645,12,Gooi en Vechtstreek
+VDL,battery,CXX,Transdev,LLE 115 Electric,7675,7691,17,Gooi en Vechtstreek
+Ebusco,battery,CXX,Connexxion,2.2 LE,2004,2032,29,Haarlem-IJmond
+Ebusco,battery,CXX,Connexxion,2.2 LE,2033,2048,16,Haarlem-IJmond (R-net)
+Ebusco,battery,CXX,Connexxion,2.2 LE,2049,2097,49,Amstelland-Meerlanden (R-net)
+Ebusco,battery,CXX,Connexxion,2.2 LE 12.9m,2108,2130,23,Amstelland-Meerlanden (R-net)
+Ebusco,battery,CXX,Connexxion,2.2 18m,9800,9838,39,"Amstelland-Meerlanden (R-net), Haarlem-IJmond"
+Ebusco,battery,QBUZZ,Qbuzz,2.2 LE,4650,4669,20,U-link Utrecht
+Ebusco,battery,QBUZZ,Qbuzz,2.2 LF,6101,6137,37,"stadsBuzz Drechtsteden, Fryslân"
+Ebusco,battery,QBUZZ,Qbuzz,2.2 LE,7301,7360,60,"Streekbussen Groningen-Drenthe, Fryslân"
+Ebusco,battery,CXX,Transdev,2.2 LE,4650,4669,20,Utrecht Binnen
+Ebusco,battery,EBS,EBS,3.0 LE (12 meter),2501,2531,31,IJssel-Vecht
+Ebusco,battery,CXX,Transdev Nederland,3.0 LE (12 meter),2183,2221,39,Gooi en Vechtstreek
+Van Hool,hydrogen,QBUZZ,Qbuzz,newA330FC,7201,7230,30,Groningen en Drenthe

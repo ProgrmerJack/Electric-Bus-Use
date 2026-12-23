@@ -1,0 +1,161 @@
+{
+ "agency_notes": {
+  "by_edition": {
+   "2021": {
+    "electric": {
+     "buses": 1018,
+     "idle": 28,
+     "idle_with_a_note": 10,
+     "described_as_out_of_service": 2,
+     "by_reason": {
+      "parts or support missing": 2
+     },
+     "agencies_naming_parts_or_support": 1,
+     "used_less_for_want_of_parts": 0
+    },
+    "combustion": {
+     "buses": 66366,
+     "idle": 4305,
+     "idle_with_a_note": 1173,
+     "parts or support missing": 0
+    }
+   },
+   "2022": {
+    "electric": {
+     "buses": 1471,
+     "idle": 69,
+     "idle_with_a_note": 11,
+     "described_as_out_of_service": 3,
+     "by_reason": {
+      "fault or major repair": 3
+     },
+     "agencies_naming_parts_or_support": 0,
+     "used_less_for_want_of_parts": 0
+    },
+    "combustion": {
+     "buses": 64306,
+     "idle": 3932,
+     "idle_with_a_note": 1161,
+     "parts or support missing": 4
+    }
+   },
+   "2023": {
+    "electric": {
+     "buses": 2062,
+     "idle": 81,
+     "idle_with_a_note": 22,
+     "described_as_out_of_service": 15,
+     "by_reason": {
+      "fault or major repair": 9,
+      "parts or support missing": 4,
+      "recall": 2
+     },
+     "agencies_naming_parts_or_support": 1,
+     "used_less_for_want_of_parts": 0
+    },
+    "combustion": {
+     "buses": 66087,
+     "idle": 3742,
+     "idle_with_a_note": 1443,
+     "parts or support missing": 3
+    }
+   },
+   "2024": {
+    "electric": {
+     "buses": 2617,
+     "idle": 167,
+     "idle_with_a_note": 52,
+     "described_as_out_of_service": 38,
+     "by_reason": {
+      "fault or major repair": 14,
+      "parts or support missing": 21,
+      "waiting for waiver or disposal": 3
+     },
+     "agencies_naming_parts_or_support": 5,
+     "used_less_for_want_of_parts": 0
+    },
+    "combustion": {
+     "buses": 64525,
+     "idle": 3784,
+     "idle_with_a_note": 1341,
+     "parts or support missing": 3
+    }
+   },
+   "2025": {
+    "electric": {
+     "buses": 3053,
+     "idle": 205,
+     "idle_with_a_note": 96,
+     "described_as_out_of_service": 99,
+     "by_reason": {
+      "fault or major repair": 22,
+      "parts or support missing": 52,
+      "recall": 6,
+      "waiting for waiver or disposal": 19
+     },
+     "agencies_naming_parts_or_support": 10,
+     "used_less_for_want_of_parts": 3
+    },
+    "combustion": {
+     "buses": 64583,
+     "idle": 3930,
+     "idle_with_a_note": 1562,
+     "parts or support missing": 2
+    }
+   }
+  },
+  "makers_2025": {
+   "fault or major repair": {
+    "MCI": 2,
+    "North American Bus Industries (form. Ikarus USA/IKU)": 1,
+    "Proterra": 19
+   },
+   "parts or support missing": {
+    "New Flyer": 3,
+    "Proterra": 36,
+    "not given": 13
+   },
+   "recall": {
+    "New Flyer": 3,
+    "Proterra": 3
+   },
+   "waiting for waiver or disposal": {
+    "Proterra": 19
+   }
+  }
+ },
+ "miami_dade": {
+  "listed": {
+   "Proterra": 62,
+   "New Flyer": 6
+  },
+  "reasons": {
+   "New Flyer": {
+    "other part": 5,
+    "battery": 1
+   },
+   "Proterra": {
+    "warranty repair, part not named": 22,
+    "gearbox": 21,
+    "battery": 15,
+    "other part": 2,
+    "battery and gearbox": 2
+   }
+  },
+  "county_report": {
+   "proterra": {
+    "fleet": 69,
+    "out_of_service": 66
+   },
+   "new_flyer": {
+    "fleet": 92,
+    "in_service": 86
+   }
+  },
+  "miles_per_proterra_bus": {
+   "2023": 15692.10145,
+   "2024": 8123.434783,
+   "2025": 2550.536232
+  }
+ }
+}

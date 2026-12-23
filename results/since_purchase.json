@@ -1,0 +1,204 @@
+{
+ "all_makers": {
+  "ratio": 0.3764577422,
+  "low": 0.3230982632,
+  "high": 0.4386295062,
+  "log": -0.9769494765,
+  "se": 0.07738464133,
+  "agencies": 158,
+  "miles_per_bus_bought_and_year": {
+   "electric": 15018.4264,
+   "combustion": 37907.88207
+  },
+  "buses_bought": {
+   "electric": 1647,
+   "combustion": 15088
+  }
+ },
+ "without_proterra": {
+  "ratio": 0.4596525713,
+  "low": 0.3889290287,
+  "high": 0.543236608,
+  "log": -0.7772843546,
+  "se": 0.0842610227,
+  "agencies": 106,
+  "miles_per_bus_bought_and_year": {
+   "electric": 17308.1348,
+   "combustion": 36973.81328
+  },
+  "buses_bought": {
+   "electric": 1062,
+   "combustion": 11616
+  }
+ },
+ "by_build_year": {
+  "2017": {
+   "ratio": 0.2525864811,
+   "low": 0.1572523481,
+   "high": 0.4057168696,
+   "log": -1.37600159,
+   "se": 0.1936734506,
+   "agencies": 7,
+   "miles_per_bus_bought_and_year": {
+    "electric": 8722.825,
+    "combustion": 29517.28038
+   },
+   "buses_bought": {
+    "electric": 68,
+    "combustion": 545
+   }
+  },
+  "2018": {
+   "ratio": 0.2852975729,
+   "low": 0.1609859214,
+   "high": 0.5056013868,
+   "log": -1.254222528,
+   "se": 0.2723641447,
+   "agencies": 19,
+   "miles_per_bus_bought_and_year": {
+    "electric": 10205.01715,
+    "combustion": 35459.64287
+   },
+   "buses_bought": {
+    "electric": 138,
+    "combustion": 611
+   }
+  },
+  "2019": {
+   "ratio": 0.3561621632,
+   "low": 0.2443185743,
+   "high": 0.5192052501,
+   "log": -1.032369137,
+   "se": 0.1806901919,
+   "agencies": 21,
+   "miles_per_bus_bought_and_year": {
+    "electric": 14377.42905,
+    "combustion": 32774.21526
+   },
+   "buses_bought": {
+    "electric": 112,
+    "combustion": 1419
+   }
+  },
+  "2020": {
+   "ratio": 0.4908265949,
+   "low": 0.2728695035,
+   "high": 0.8828789702,
+   "log": -0.7116643808,
+   "se": 0.2838058959,
+   "agencies": 24,
+   "miles_per_bus_bought_and_year": {
+    "electric": 17247.58528,
+    "combustion": 39703.9733
+   },
+   "buses_bought": {
+    "electric": 152,
+    "combustion": 656
+   }
+  },
+  "2021": {
+   "ratio": 0.4138719078,
+   "low": 0.3345435828,
+   "high": 0.5120108854,
+   "log": -0.8821987546,
+   "se": 0.105285217,
+   "agencies": 41,
+   "miles_per_bus_bought_and_year": {
+    "electric": 18789.6507,
+    "combustion": 41148.66685
+   },
+   "buses_bought": {
+    "electric": 233,
+    "combustion": 853
+   }
+  },
+  "2022": {
+   "ratio": 0.4061957207,
+   "low": 0.3396081883,
+   "high": 0.4858391793,
+   "log": -0.9009201649,
+   "se": 0.0852209386,
+   "agencies": 19,
+   "miles_per_bus_bought_and_year": {
+    "electric": 16066.53846,
+    "combustion": 39869.12127
+   },
+   "buses_bought": {
+    "electric": 139,
+    "combustion": 584
+   }
+  }
+ },
+ "change_in_ratio_per_later_build_year": {
+  "ratio": 1.09109996,
+  "low": 1.013512446,
+  "high": 1.17462704,
+  "log": 0.0871863254,
+  "se": 0.03734546551
+ },
+ "share_gone_by_2025_built_2017_2019": {
+  "Proterra": {
+   "bought": 294,
+   "share_gone": 0.3027210884
+  },
+  "combustion": {
+   "bought": 8361,
+   "share_gone": 0.02517436196
+  },
+  "other electric": {
+   "bought": 286,
+   "share_gone": 0.1608391608
+  }
+ },
+ "owned_by_a_public_agency": {
+  "ratio": 0.3803896835,
+  "low": 0.3259420183,
+  "high": 0.4439326726,
+  "log": -0.9665590688,
+  "se": 0.07820072335,
+  "agencies": 156,
+  "miles_per_bus_bought_and_year": {
+   "electric": 15236.4393,
+   "combustion": 37937.14439
+  },
+  "buses_bought": {
+   "electric": 1617,
+   "combustion": 14851
+  }
+ },
+ "service_returns": {
+  "agency_years": 1651,
+  "median_ratio_of_fleet_miles_to_service_miles": 0.9799186069,
+  "agency_years_above_limit": 36,
+  "los_angeles": {
+   "2022": 0.9601668658,
+   "2023": 1.0,
+   "2024": 1.0,
+   "2025": 0.9864579549
+  },
+  "since_purchase_without_them": {
+   "ratio": 0.3793954511,
+   "low": 0.3255719207,
+   "high": 0.4421170844,
+   "log": -0.9691762112,
+   "se": 0.07745874617,
+   "agencies": 158,
+   "miles_per_bus_bought_and_year": {
+    "electric": 15125.97493,
+    "combustion": 37884.62481
+   },
+   "buses_bought": {
+    "electric": 1629,
+    "combustion": 15078
+   }
+  },
+  "in_2025_without_them": {
+   "ratio": 0.3922707038,
+   "low": 0.3182820592,
+   "high": 0.4834589341,
+   "log": -0.9358031066,
+   "se": 0.1058092365,
+   "agencies": 156
+  }
+ }
+}

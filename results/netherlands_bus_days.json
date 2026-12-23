@@ -1,0 +1,243 @@
+{
+ "sampled_days": 33,
+ "first_day": "2021-02-23",
+ "last_day": "2026-12-06",
+ "full_days": [
+  "2025-03-06",
+  "2025-07-12",
+  "2025-11-17",
+  "2026-03-25",
+  "2026-07-31",
+  "2026-12-06"
+ ],
+ "all_operators": {
+  "battery": {
+   "buses": 1594,
+   "days_in_service": {
+    "value": 0.7584071871,
+    "low": 0.7476237838,
+    "high": 0.7692864839
+   },
+   "hours_on_such_days": {
+    "value": 10.81736834,
+    "low": 10.69770305,
+    "high": 10.9325294
+   },
+   "km_an_hour": {
+    "value": 20.57266045,
+    "low": 20.09329455,
+    "high": 21.00719962
+   },
+   "km_a_day_per_bus": {
+    "value": 168.7774869,
+    "low": 164.6456958,
+    "high": 173.1083077
+   }
+  },
+  "battery_vdl": {
+   "buses": 1231,
+   "days_in_service": {
+    "value": 0.7562890562,
+    "low": 0.7442225604,
+    "high": 0.7694309703
+   },
+   "hours_on_such_days": {
+    "value": 10.91242232,
+    "low": 10.76023912,
+    "high": 11.07001173
+   },
+   "km_an_hour": {
+    "value": 19.01065895,
+    "low": 18.50615074,
+    "high": 19.49345018
+   },
+   "km_a_day_per_bus": {
+    "value": 156.8939337,
+    "low": 151.8960251,
+    "high": 161.9421416
+   }
+  },
+  "battery_ebusco": {
+   "buses": 363,
+   "days_in_service": {
+    "value": 0.7650300601,
+    "low": 0.7426103237,
+    "high": 0.7847023236
+   },
+   "hours_on_such_days": {
+    "value": 10.52355381,
+    "low": 10.33011359,
+    "high": 10.70544555
+   },
+   "km_an_hour": {
+    "value": 25.57926336,
+    "low": 24.89620094,
+    "high": 26.24324451
+   },
+   "km_a_day_per_bus": {
+    "value": 205.9344289,
+    "low": 198.0204298,
+    "high": 213.5190884
+   }
+  },
+  "hydrogen_van_hool": {
+   "buses": 30,
+   "days_in_service": {
+    "value": 0.4555555556,
+    "low": 0.3833333333,
+    "high": 0.5306944444
+   },
+   "hours_on_such_days": {
+    "value": 11.42804878,
+    "low": 10.57447561,
+    "high": 12.37049333
+   },
+   "km_an_hour": {
+    "value": 24.1510191,
+    "low": 23.06181144,
+    "high": 25.36961361
+   },
+   "km_a_day_per_bus": {
+    "value": 125.7328889,
+    "low": 105.1646986,
+    "high": 148.9516083
+   }
+  },
+  "combustion_and_hybrid_vdl": {
+   "buses": 1010,
+   "days_in_service": {
+    "value": 0.6649312786,
+    "low": 0.6489972114,
+    "high": 0.6798826925
+   },
+   "hours_on_such_days": {
+    "value": 11.30544942,
+    "low": 11.134267,
+    "high": 11.45969661
+   },
+   "km_an_hour": {
+    "value": 17.23955228,
+    "low": 16.65960807,
+    "high": 17.87817671
+   },
+   "km_a_day_per_bus": {
+    "value": 129.5956955,
+    "low": 123.9600613,
+    "high": 135.2771437
+   }
+  }
+ },
+ "battery_days_in_service_with_days_resampled": {
+  "low": 0.6881306714,
+  "high": 0.821985843
+ },
+ "battery_days_in_service_if_gone_blocks_were_idle": 0.7404290625,
+ "rotterdam": {
+  "battery": {
+   "buses": 97,
+   "days_in_service": {
+    "value": 0.7594501718,
+    "low": 0.7164948454,
+    "high": 0.7964347079
+   },
+   "hours_on_such_days": {
+    "value": 9.98785822,
+    "low": 9.61326192,
+    "high": 10.35656301
+   },
+   "km_an_hour": {
+    "value": 11.51604361,
+    "low": 11.24863572,
+    "high": 11.79982703
+   },
+   "km_a_day_per_bus": {
+    "value": 87.35242268,
+    "low": 81.95664605,
+    "high": 92.63233462
+   }
+  },
+  "combustion": {
+   "buses": 40,
+   "days_in_service": {
+    "value": 0.7125,
+    "low": 0.65,
+    "high": 0.76875
+   },
+   "hours_on_such_days": {
+    "value": 8.761695906,
+    "low": 8.035875,
+    "high": 9.47870958
+   },
+   "km_an_hour": {
+    "value": 12.00346404,
+    "low": 11.3579622,
+    "high": 12.64438211
+   },
+   "km_a_day_per_bus": {
+    "value": 74.934125,
+    "low": 66.75162656,
+    "high": 83.18846719
+   }
+  },
+  "hybrid": {
+   "buses": 99,
+   "days_in_service": {
+    "value": 0.8148148148,
+    "low": 0.7785774411,
+    "high": 0.8493686869
+   },
+   "hours_on_such_days": {
+    "value": 10.31060606,
+    "low": 9.972678726,
+    "high": 10.54323465
+   },
+   "km_an_hour": {
+    "value": 15.22136998,
+    "low": 14.66187569,
+    "high": 15.87163779
+   },
+   "km_a_day_per_bus": {
+    "value": 127.8782997,
+    "low": 119.7566881,
+    "high": 135.4834327
+   }
+  }
+ },
+ "rotterdam_battery_against_hybrid": {
+  "electric_buses": 97,
+  "other_buses": 99,
+  "share_of_gap": {
+   "days": 0.1846259149,
+   "hours": 0.08344409589,
+   "speed": 0.7319299892
+  },
+  "days_in_service": {
+   "electric": 0.7594501718,
+   "other": 0.8148148148,
+   "ratio": 0.9320524836,
+   "low": 0.8681152062,
+   "high": 0.9987637696
+  },
+  "hours_on_such_days": {
+   "electric": 9.98785822,
+   "other": 10.31060606,
+   "ratio": 0.9686974909,
+   "low": 0.9235505323,
+   "high": 1.01457203
+  },
+  "km_an_hour": {
+   "electric": 11.51604361,
+   "other": 15.22136998,
+   "ratio": 0.7565707703,
+   "low": 0.722220997,
+   "high": 0.7904226215
+  },
+  "km_a_day_per_bus": {
+   "electric": 87.35242268,
+   "other": 127.8782997,
+   "ratio": 0.6830902734,
+   "low": 0.6241200659,
+   "high": 0.7457926206
+  }
+ }
+}

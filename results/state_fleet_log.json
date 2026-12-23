@@ -1,0 +1,122 @@
+{
+ "road_vehicles_and_years_in_the_register": 361782,
+ "filed_for_2015": 0,
+ "edition_2021_against_2020": {
+  "vehicles_in_both": 29154,
+  "share_repeated": 1.0
+ },
+ "edition_2019_against_2018": {
+  "vehicles_in_both": 15822,
+  "share_repeated": 0.6009354064
+ },
+ "agency_years_with_lifetime_readings": {
+  "developmental services, department of, 2018": 0.5,
+  "exposition and state fair, california, 2022": 0.4848484848,
+  "forestry and fire protection, department of, 2018": 0.3759342302,
+  "general services, department of, 2017": 0.7058823529,
+  "general services, department of, 2019": 0.3642426167,
+  "public utilities commission, 2016": 0.3571428571,
+  "public utilities commission, 2017": 0.5333333333,
+  "state library, california, 2017": 0.5
+ },
+ "share_without_mileage": {
+  "combustion": {
+   "2016": 0.1147607053,
+   "2017": 0.1283809166,
+   "2018": 0.3042231491,
+   "2020": 0.02636289666,
+   "2022": 0.04135893648,
+   "2023": 0.07316339574,
+   "2024": 0.2041291073,
+   "2025": 0.01847018671
+  },
+  "electric": {
+   "2016": 0.03773584906,
+   "2017": 0.03875968992,
+   "2018": 0.289017341,
+   "2020": 0.0365448505,
+   "2022": 0.04958677686,
+   "2023": 0.0399543379,
+   "2024": 0.2044534413,
+   "2025": 0.007299270073
+  },
+  "hybrid": {
+   "2016": 0.1344743276,
+   "2017": 0.1463963964,
+   "2018": 0.227184466,
+   "2020": 0.00612745098,
+   "2022": 0.01711491443,
+   "2023": 0.02978293791,
+   "2024": 0.5137755102,
+   "2025": 0.02773722628
+  },
+  "plug-in hybrid": {
+   "2016": 0.175257732,
+   "2017": 0.03703703704,
+   "2018": 0.2807881773,
+   "2020": 0.02112676056,
+   "2022": 0.04529616725,
+   "2023": 0.08196721311,
+   "2024": 0.3107569721,
+   "2025": 0.02428256071
+  }
+ },
+ "filed_miles_against_odometers_at_disposal": {
+  "combustion": {
+   "vehicles": 1989,
+   "median_filed_over_odometer": 0.9428504524,
+   "odometer_miles_a_year_at_the_same_agencies": 12679.96629
+  },
+  "electric": {
+   "vehicles": 40,
+   "median_filed_over_odometer": 1.204262394,
+   "odometer_miles_a_year_at_the_same_agencies": 4018.51728
+  }
+ },
+ "same_combustion_vehicles_of_the_department_of_transportation": {
+  "vehicles": 4196,
+  "miles": {
+   "2022": 10091.84652,
+   "2023": 10556.72235,
+   "2024": 13301.1113,
+   "2025": 10212.38012
+  }
+ },
+ "minimums_in_earlier_forms": {
+  "2017-08-24": {
+   "the_same": 78,
+   "different": 0,
+   "missing": 1
+  },
+  "2019-10-02": {
+   "the_same": 79,
+   "different": 0,
+   "missing": 0
+  }
+ },
+ "cut_offs_of_the_minimum": [
+  1890.0,
+  2000.0,
+  2056.0,
+  2500.0,
+  3502.0,
+  4000.0,
+  4149.0,
+  4179.0,
+  4231.0,
+  4591.0,
+  5053.0,
+  5744.0,
+  6000.0,
+  6011.0,
+  6239.0,
+  6268.0,
+  6392.0,
+  6651.0,
+  6667.0,
+  6871.0,
+  7702.0,
+  8383.0,
+  9000.0
+ ]
+}

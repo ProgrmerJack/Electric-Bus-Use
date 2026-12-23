@@ -1,0 +1,8 @@
+fleet,planned_days_electric,planned_days_other,lost_days_electric,lost_days_other,monthly_miles_electric,monthly_miles_other,mph_electric,mph_other
+"Pomona, 35 ft fast-charge (Proterra)",19619,10836,3800,653,1885,4606,10.6,17.6
+"Pomona, 40 ft fast-charge (Proterra)",1772,10836,423,653,1594,4606,10.6,17.6
+"Arcadia, 40 ft depot-charge (Proterra)",3423,3461,619,224,3022,4687,21.0,17.0
+Duluth (Proterra),2117,2906,1020,336,1115,4095,,
+Long Beach (BYD),3171,2909.5,908.5,483.5,1600,3586,,
+County Connection (Gillig),1344,2352,344,337,1074,2251,6.0,14.8
+"King County (Proterra), against hybrids",753,3630,146,344,2309,3630,14.8,15.2

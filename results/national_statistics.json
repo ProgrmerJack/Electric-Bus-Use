@@ -1,0 +1,303 @@
+{
+ "netherlands": {
+  "2018": {
+   "electric_km": 53362,
+   "diesel_km": 81173,
+   "electric_vehicles": 380,
+   "diesel_vehicles": 4845,
+   "ratio": 0.6573860767
+  },
+  "2019": {
+   "electric_km": 47431,
+   "diesel_km": 80030,
+   "electric_vehicles": 758,
+   "diesel_vehicles": 4590,
+   "ratio": 0.5926652505
+  },
+  "2020": {
+   "electric_km": 50496,
+   "diesel_km": 74289,
+   "electric_vehicles": 1202,
+   "diesel_vehicles": 4290,
+   "ratio": 0.6797237814
+  },
+  "2021": {
+   "electric_km": 70330,
+   "diesel_km": 74580,
+   "electric_vehicles": 1340,
+   "diesel_vehicles": 3561,
+   "ratio": 0.9430142129
+  },
+  "2022": {
+   "electric_km": 70725,
+   "diesel_km": 73817,
+   "electric_vehicles": 1422,
+   "diesel_vehicles": 3235,
+   "ratio": 0.9581126299
+  },
+  "2023": {
+   "electric_km": 63308,
+   "diesel_km": 70993,
+   "electric_vehicles": 1602,
+   "diesel_vehicles": 3127,
+   "ratio": 0.8917498908
+  },
+  "2024": {
+   "electric_km": 62739,
+   "diesel_km": 68128,
+   "electric_vehicles": 2001,
+   "diesel_vehicles": 3161,
+   "ratio": 0.9208988962
+  },
+  "2025": {
+   "electric_km": 63026,
+   "diesel_km": 72889,
+   "electric_vehicles": 2775,
+   "diesel_vehicles": 2939,
+   "ratio": 0.8646846575
+  }
+ },
+ "sweden": {
+  "2023": {
+   "electric_km": 52595.40179,
+   "diesel_km": 52157.11373,
+   "electric_vehicles": 1232,
+   "diesel_vehicles": 12943,
+   "ratio": 1.008403227
+  },
+  "2024": {
+   "electric_km": 53632.37551,
+   "diesel_km": 52222.1349,
+   "electric_vehicles": 1478,
+   "diesel_vehicles": 12817,
+   "ratio": 1.027004653
+  },
+  "2025": {
+   "electric_km": 53449.63295,
+   "diesel_km": 49972.74001,
+   "electric_vehicles": 2361,
+   "diesel_vehicles": 12461,
+   "ratio": 1.069575791
+  }
+ },
+ "norway": {
+  "2017": {
+   "electric_km": 29671,
+   "diesel_km": 38416,
+   "electric_vehicles": 27,
+   "diesel_vehicles": 12690,
+   "ratio": 0.7723604748
+  },
+  "2018": {
+   "electric_km": 40834,
+   "diesel_km": 38351,
+   "electric_vehicles": 32,
+   "diesel_vehicles": 12719,
+   "ratio": 1.064744074
+  },
+  "2019": {
+   "electric_km": 18127,
+   "diesel_km": 35749,
+   "electric_vehicles": 188,
+   "diesel_vehicles": 13695,
+   "ratio": 0.5070631346
+  },
+  "2020": {
+   "electric_km": 33424,
+   "diesel_km": 34977,
+   "electric_vehicles": 416,
+   "diesel_vehicles": 13006,
+   "ratio": 0.9555993939
+  },
+  "2021": {
+   "electric_km": 47987,
+   "diesel_km": 32073,
+   "electric_vehicles": 498,
+   "diesel_vehicles": 12503,
+   "ratio": 1.496180588
+  },
+  "2022": {
+   "electric_km": 50917,
+   "diesel_km": 36696,
+   "electric_vehicles": 713,
+   "diesel_vehicles": 11625,
+   "ratio": 1.387535426
+  },
+  "2023": {
+   "electric_km": 44432,
+   "diesel_km": 38479,
+   "electric_vehicles": 1233,
+   "diesel_vehicles": 11281,
+   "ratio": 1.154707763
+  },
+  "2024": {
+   "electric_km": 50681,
+   "diesel_km": 37933,
+   "electric_vehicles": 1507,
+   "diesel_vehicles": 11341,
+   "ratio": 1.336066222
+  },
+  "2025": {
+   "electric_km": 47277,
+   "diesel_km": 37294,
+   "electric_vehicles": 2094,
+   "diesel_vehicles": 11007,
+   "ratio": 1.26768381
+  }
+ },
+ "norway_by_age": {
+  "0-4 years": {
+   "2017": {
+    "electric_km": 20427,
+    "diesel_km": 47136,
+    "ratio": 0.4333630346
+   },
+   "2018": {
+    "electric_km": 36315,
+    "diesel_km": 47540,
+    "ratio": 0.7638830459
+   },
+   "2019": {
+    "electric_km": 18398,
+    "diesel_km": 43139,
+    "ratio": 0.4264818378
+   },
+   "2020": {
+    "electric_km": 31170,
+    "diesel_km": 44924,
+    "ratio": 0.6938384828
+   },
+   "2021": {
+    "electric_km": 44633,
+    "diesel_km": 40692,
+    "ratio": 1.096849504
+   },
+   "2022": {
+    "electric_km": 44832,
+    "diesel_km": 48540,
+    "ratio": 0.9236093943
+   },
+   "2023": {
+    "electric_km": 41408,
+    "diesel_km": 50935,
+    "ratio": 0.8129576912
+   },
+   "2024": {
+    "electric_km": 45730,
+    "diesel_km": 47977,
+    "ratio": 0.9531650583
+   },
+   "2025": {
+    "electric_km": 40971,
+    "diesel_km": 42638,
+    "ratio": 0.9609034195
+   }
+  },
+  "5-9 years": {
+   "2022": {
+    "electric_km": 23759,
+    "diesel_km": 37537,
+    "ratio": 0.6329488238
+   },
+   "2023": {
+    "electric_km": 25458,
+    "diesel_km": 40656,
+    "ratio": 0.6261806375
+   },
+   "2024": {
+    "electric_km": 44690,
+    "diesel_km": 44319,
+    "ratio": 1.008371128
+   },
+   "2025": {
+    "electric_km": 52021,
+    "diesel_km": 45148,
+    "ratio": 1.152232657
+   }
+  }
+ },
+ "france": {
+  "2024": {
+   "electric_km": 32830.60862,
+   "diesel_km": 38475.50718,
+   "electric_vehicles": 2424,
+   "diesel_vehicles": 16479,
+   "ratio": 0.8532859222
+  }
+ },
+ "united_states": {
+  "2015": {
+   "electric_km": 20989.16414,
+   "diesel_km": 52243.50392,
+   "electric_vehicles": 113,
+   "diesel_vehicles": 48029,
+   "ratio": 0.4017564399
+  },
+  "2017": {
+   "electric_km": 19705.45919,
+   "diesel_km": 53286.88769,
+   "electric_vehicles": 257,
+   "diesel_vehicles": 44224,
+   "ratio": 0.3697994017
+  },
+  "2018": {
+   "electric_km": 18550.80743,
+   "diesel_km": 53411.86445,
+   "electric_vehicles": 367,
+   "diesel_vehicles": 41083,
+   "ratio": 0.3473162306
+  },
+  "2019": {
+   "electric_km": 19120.82128,
+   "diesel_km": 53201.44714,
+   "electric_vehicles": 596,
+   "diesel_vehicles": 39965,
+   "ratio": 0.3594041574
+  },
+  "2020": {
+   "electric_km": 24520.18146,
+   "diesel_km": 46933.95932,
+   "electric_vehicles": 759,
+   "diesel_vehicles": 38461,
+   "ratio": 0.5224400799
+  },
+  "2021": {
+   "electric_km": 22714.82662,
+   "diesel_km": 45737.35923,
+   "electric_vehicles": 1018,
+   "diesel_vehicles": 37964,
+   "ratio": 0.4966361636
+  },
+  "2022": {
+   "electric_km": 23641.58567,
+   "diesel_km": 48297.82532,
+   "electric_vehicles": 1468,
+   "diesel_vehicles": 36267,
+   "ratio": 0.4894958627
+  },
+  "2023": {
+   "electric_km": 26236.32019,
+   "diesel_km": 48761.40109,
+   "electric_vehicles": 1939,
+   "diesel_vehicles": 35879,
+   "ratio": 0.5380550927
+  },
+  "2024": {
+   "electric_km": 25161.51938,
+   "diesel_km": 51409.47695,
+   "electric_vehicles": 2439,
+   "diesel_vehicles": 35018,
+   "ratio": 0.4894334834
+  },
+  "2025": {
+   "electric_km": 26968.83591,
+   "diesel_km": 53193.46624,
+   "electric_vehicles": 2869,
+   "diesel_vehicles": 35095,
+   "ratio": 0.5069952724
+  }
+ },
+ "south_korea": {
+  "electric_km_a_day_2025": 200.3
+ }
+}

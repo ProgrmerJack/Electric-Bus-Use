@@ -1,0 +1,153 @@
+{
+ "model": {
+  "each_bus_alike": {
+   "ratio": 0.4999773256,
+   "low": 0.2750854081,
+   "high": 0.9087262309,
+   "log": -0.6931925304,
+   "se": 0.259098028,
+   "agencies": 9
+  },
+  "each_agency_alike": {
+   "ratio": 0.3834464956,
+   "low": 0.2060387142,
+   "high": 0.7136096512,
+   "log": -0.9585551839,
+   "se": 0.269355983,
+   "agencies": 9
+  },
+  "each_agency_alike_2007": {
+   "ratio": 1.843661695,
+   "low": 0.6484653947,
+   "high": 5.241742235,
+   "log": 0.6117536459,
+   "se": 0.4531216006
+  }
+ },
+ "mileage": {
+  "all_ise_buses": {
+   "2009": {
+    "miles_per_bus": 36908.6044,
+    "buses": 91
+   },
+   "2010": {
+    "miles_per_bus": 33381.46541,
+    "buses": 159
+   },
+   "2011": {
+    "miles_per_bus": 34049.86792,
+    "buses": 159
+   },
+   "2012": {
+    "miles_per_bus": 29734.66667,
+    "buses": 159
+   },
+   "2014": {
+    "miles_per_bus": 34197.656,
+    "buses": 125
+   },
+   "2015": {
+    "miles_per_bus": 29356.5283,
+    "buses": 159
+   },
+   "2017": {
+    "miles_per_bus": 28161.74051,
+    "buses": 158
+   },
+   "2018": {
+    "miles_per_bus": 26769.67606,
+    "buses": 142
+   },
+   "2019": {
+    "miles_per_bus": 25066.01429,
+    "buses": 140
+   }
+  },
+  "long_beach_ise_buses": {
+   "2009": {
+    "miles_per_bus": 38951.17742,
+    "buses": 62
+   },
+   "2010": {
+    "miles_per_bus": 37088.93103,
+    "buses": 87
+   },
+   "2011": {
+    "miles_per_bus": 36090.95506,
+    "buses": 89
+   },
+   "2012": {
+    "miles_per_bus": 30376.49438,
+    "buses": 89
+   },
+   "2014": {
+    "miles_per_bus": 38403.8764,
+    "buses": 89
+   },
+   "2015": {
+    "miles_per_bus": 34822.98876,
+    "buses": 89
+   },
+   "2017": {
+    "miles_per_bus": 32912.34831,
+    "buses": 89
+   },
+   "2018": {
+    "miles_per_bus": 29806.67045,
+    "buses": 88
+   },
+   "2019": {
+    "miles_per_bus": 27752.19318,
+    "buses": 88
+   }
+  },
+  "long_beach_other_buses": {
+   "2009": {
+    "miles_per_bus": 34608.47,
+    "buses": 100
+   },
+   "2010": {
+    "miles_per_bus": 35581.54,
+    "buses": 100
+   },
+   "2011": {
+    "miles_per_bus": 34388.63,
+    "buses": 100
+   },
+   "2012": {
+    "miles_per_bus": 38339.02083,
+    "buses": 96
+   },
+   "2014": {
+    "miles_per_bus": 34933.22857,
+    "buses": 70
+   },
+   "2015": {
+    "miles_per_bus": 31057.86957,
+    "buses": 69
+   },
+   "2017": {
+    "miles_per_bus": 24944.53571,
+    "buses": 56
+   },
+   "2018": {
+    "miles_per_bus": 10755.63158,
+    "buses": 38
+   },
+   "2019": {
+    "miles_per_bus": 13819.57692,
+    "buses": 26
+   }
+  }
+ },
+ "agency_by_agency": {
+  "ise": {
+   "agencies": 9,
+   "median": 0.9420510181
+  },
+  "other_hybrids": {
+   "agencies": 67,
+   "median": 1.313937657
+  }
+ }
+}

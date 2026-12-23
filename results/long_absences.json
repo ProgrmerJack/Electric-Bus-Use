@@ -1,0 +1,1294 @@
+{
+ "windows": {
+  "chicago_2023": {
+   "electric_buses": 23,
+   "other_buses": 450,
+   "in_service": {
+    "electric": {
+     "value": 0.3449275362,
+     "low": 0.2640942029,
+     "high": 0.418125
+    },
+    "other": {
+     "value": 0.7209444444,
+     "low": 0.704887963,
+     "high": 0.7355662037
+    }
+   },
+   "in_long_absences": {
+    "electric": {
+     "value": 0.3942028986,
+     "low": 0.2738858696,
+     "high": 0.5286865942
+    },
+    "other": {
+     "value": 0.08542592593,
+     "low": 0.069825,
+     "high": 0.1031157407
+    }
+   },
+   "in_short_absences": {
+    "electric": {
+     "value": 0.2608695652,
+     "low": 0.2075724638,
+     "high": 0.3152264493
+    },
+    "other": {
+     "value": 0.1936296296,
+     "low": 0.1856828704,
+     "high": 0.2014296296
+    }
+   },
+   "working_bus_out": {
+    "electric": {
+     "value": 0.5693779904,
+     "low": 0.5289450218,
+     "high": 0.6066940239
+    },
+    "other": {
+     "value": 0.7882843663,
+     "low": 0.7803560021,
+     "high": 0.7964686531
+    }
+   },
+   "working_bus_out_on_weekday": {
+    "electric": {
+     "value": 0.7061769616,
+     "low": 0.650909167,
+     "high": 0.7523918969
+    },
+    "other": {
+     "value": 0.8444243588,
+     "low": 0.8368019706,
+     "high": 0.852586612
+    }
+   },
+   "working_bus_out_on_weekend_day": {
+    "electric": {
+     "value": 0.223628692,
+     "low": 0.1887928807,
+     "high": 0.2567567568
+    },
+    "other": {
+     "value": 0.6461417435,
+     "low": 0.6335295279,
+     "high": 0.6599486693
+    }
+   },
+   "share_of_gap_in_long_absences": {
+    "value": 0.5587328525,
+    "low": 0.4081853196,
+    "high": 0.6668767231
+   }
+  },
+  "chicago": {
+   "electric_buses": 23,
+   "other_buses": 450,
+   "in_service": {
+    "electric": {
+     "value": 0.1934782609,
+     "low": 0.1119021739,
+     "high": 0.2677626812
+    },
+    "other": {
+     "value": 0.7545185185,
+     "low": 0.7370361111,
+     "high": 0.7708893519
+    }
+   },
+   "in_long_absences": {
+    "electric": {
+     "value": 0.6615942029,
+     "low": 0.5358423913,
+     "high": 0.8033061594
+    },
+    "other": {
+     "value": 0.07840740741,
+     "low": 0.05990601852,
+     "high": 0.0978625
+    }
+   },
+   "in_short_absences": {
+    "electric": {
+     "value": 0.1449275362,
+     "low": 0.08622282609,
+     "high": 0.2014583333
+    },
+    "other": {
+     "value": 0.1670740741,
+     "low": 0.1602393519,
+     "high": 0.173875
+    }
+   },
+   "working_bus_out": {
+    "electric": {
+     "value": 0.5717344754,
+     "low": 0.5320152024,
+     "high": 0.6077236527
+    },
+    "other": {
+     "value": 0.8187115701,
+     "low": 0.8117801405,
+     "high": 0.8256091522
+    }
+   },
+   "working_bus_out_on_weekday": {
+    "electric": {
+     "value": 0.7931034483,
+     "low": 0.7349997535,
+     "high": 0.8410496382
+    },
+    "other": {
+     "value": 0.9070618264,
+     "low": 0.9004694793,
+     "high": 0.9128882904
+    }
+   },
+   "working_bus_out_on_weekend_day": {
+    "electric": {
+     "value": 0.01872659176,
+     "low": 0.004114386495,
+     "high": 0.03765690377
+    },
+    "other": {
+     "value": 0.6039569833,
+     "low": 0.5919028899,
+     "high": 0.6162758383
+    }
+   },
+   "share_of_gap_in_long_absences": {
+    "value": 0.7361648171,
+    "low": 0.6459508429,
+    "high": 0.8186802662
+   }
+  },
+  "newyork40": {
+   "electric_buses": 60,
+   "other_buses": 835,
+   "in_service": {
+    "electric": {
+     "value": 0.4606944444,
+     "low": 0.4102743056,
+     "high": 0.5087534722
+    },
+    "other": {
+     "value": 0.7943313373,
+     "low": 0.7840783433,
+     "high": 0.8047307884
+    }
+   },
+   "in_long_absences": {
+    "electric": {
+     "value": 0.3072222222,
+     "low": 0.2458055556,
+     "high": 0.3772430556
+    },
+    "other": {
+     "value": 0.05959081836,
+     "low": 0.04942065868,
+     "high": 0.06966092814
+    }
+   },
+   "in_short_absences": {
+    "electric": {
+     "value": 0.2320833333,
+     "low": 0.2029166667,
+     "high": 0.2601423611
+    },
+    "other": {
+     "value": 0.1460778443,
+     "low": 0.1414343812,
+     "high": 0.1506090319
+    }
+   },
+   "working_bus_out": {
+    "electric": {
+     "value": 0.6649959904,
+     "low": 0.6370321114,
+     "high": 0.6906849455
+    },
+    "other": {
+     "value": 0.8446656549,
+     "low": 0.8402313979,
+     "high": 0.8495367841
+    }
+   },
+   "working_bus_out_on_weekday": {
+    "electric": {
+     "value": 0.8012439921,
+     "low": 0.7695216313,
+     "high": 0.8305333358
+    },
+    "other": {
+     "value": 0.9120964722,
+     "low": 0.9078101333,
+     "high": 0.9162964474
+    }
+   },
+   "working_bus_out_on_weekend_day": {
+    "electric": {
+     "value": 0.3328738801,
+     "low": 0.2925329572,
+     "high": 0.381957736
+    },
+    "other": {
+     "value": 0.6808255078,
+     "low": 0.6730795304,
+     "high": 0.689443826
+    }
+   },
+   "share_of_gap_in_long_absences": {
+    "value": 0.5609857969,
+    "low": 0.4675785463,
+    "high": 0.6433308362
+   }
+  },
+  "newyork60": {
+   "electric_buses": 15,
+   "other_buses": 161,
+   "in_service": {
+    "electric": {
+     "value": 0.3483333333,
+     "low": 0.2133194444,
+     "high": 0.470625
+    },
+    "other": {
+     "value": 0.7538819876,
+     "low": 0.7299585921,
+     "high": 0.7751061077
+    }
+   },
+   "in_long_absences": {
+    "electric": {
+     "value": 0.4138888889,
+     "low": 0.2288888889,
+     "high": 0.63
+    },
+    "other": {
+     "value": 0.06278467909,
+     "low": 0.04057841615,
+     "high": 0.08866589027
+    }
+   },
+   "in_short_absences": {
+    "electric": {
+     "value": 0.2377777778,
+     "low": 0.1555416667,
+     "high": 0.3100277778
+    },
+    "other": {
+     "value": 0.1833333333,
+     "low": 0.1723498965,
+     "high": 0.1951358696
+    }
+   },
+   "working_bus_out": {
+    "electric": {
+     "value": 0.5943127962,
+     "low": 0.5389750539,
+     "high": 0.642548245
+    },
+    "other": {
+     "value": 0.8043850445,
+     "low": 0.7924864731,
+     "high": 0.8158626226
+    }
+   },
+   "working_bus_out_on_weekday": {
+    "electric": {
+     "value": 0.779706275,
+     "low": 0.7193863326,
+     "high": 0.8260885716
+    },
+    "other": {
+     "value": 0.8873118615,
+     "low": 0.8759593436,
+     "high": 0.898235304
+    }
+   },
+   "working_bus_out_on_weekend_day": {
+    "electric": {
+     "value": 0.1405228758,
+     "low": 0.07761543344,
+     "high": 0.1988445434
+    },
+    "other": {
+     "value": 0.6031415594,
+     "low": 0.583052003,
+     "high": 0.6246709198
+    }
+   },
+   "share_of_gap_in_long_absences": {
+    "value": 0.607976021,
+    "low": 0.404935375,
+    "high": 0.7490248265
+   }
+  },
+  "sanfrancisco": {
+   "electric_buses": 10,
+   "other_buses": 200,
+   "in_service": {
+    "electric": {
+     "value": 0.26,
+     "low": 0.1499375,
+     "high": 0.3791666667
+    },
+    "other": {
+     "value": 0.645875,
+     "low": 0.6178583333,
+     "high": 0.6705489583
+    }
+   },
+   "in_long_absences": {
+    "electric": {
+     "value": 0.4425,
+     "low": 0.2041458333,
+     "high": 0.6716666667
+    },
+    "other": {
+     "value": 0.1319583333,
+     "low": 0.09887083333,
+     "high": 0.1682125
+    }
+   },
+   "in_short_absences": {
+    "electric": {
+     "value": 0.2975,
+     "low": 0.1782916667,
+     "high": 0.4191875
+    },
+    "other": {
+     "value": 0.2221666667,
+     "low": 0.2097895833,
+     "high": 0.2339197917
+    }
+   },
+   "working_bus_out": {
+    "electric": {
+     "value": 0.466367713,
+     "low": 0.4124070038,
+     "high": 0.5070623133
+    },
+    "other": {
+     "value": 0.744059905,
+     "low": 0.7361496297,
+     "high": 0.7524431592
+    }
+   },
+   "working_bus_out_on_weekday": {
+    "electric": {
+     "value": 0.5073684211,
+     "low": 0.4444199058,
+     "high": 0.5603513584
+    },
+    "other": {
+     "value": 0.8076036866,
+     "low": 0.7989655539,
+     "high": 0.816210128
+    }
+   },
+   "working_bus_out_on_weekend_day": {
+    "electric": {
+     "value": 0.3659793814,
+     "low": 0.2980019383,
+     "high": 0.4333369099
+    },
+    "other": {
+     "value": 0.5897646865,
+     "low": 0.5773457564,
+     "high": 0.6033182018
+    }
+   },
+   "share_of_gap_in_long_absences": {
+    "value": 0.4866088159,
+    "low": 0.1732547045,
+    "high": 0.675278411
+   }
+  },
+  "boston": {
+   "electric_buses": 5,
+   "other_buses": 89,
+   "in_service": {
+    "electric": {
+     "value": 0.2033333333,
+     "low": 0.03,
+     "high": 0.427
+    },
+    "other": {
+     "value": 0.6057116105,
+     "low": 0.55917603,
+     "high": 0.6496324906
+    }
+   },
+   "in_long_absences": {
+    "electric": {
+     "value": 0.6966666667,
+     "low": 0.397375,
+     "high": 0.945
+    },
+    "other": {
+     "value": 0.206928839,
+     "low": 0.1488740637,
+     "high": 0.269201779
+    }
+   },
+   "in_short_absences": {
+    "electric": {
+     "value": 0.1,
+     "low": 0.025,
+     "high": 0.175625
+    },
+    "other": {
+     "value": 0.1873595506,
+     "low": 0.1678815543,
+     "high": 0.2072144195
+    }
+   },
+   "working_bus_out": {
+    "electric": {
+     "value": 0.6703296703,
+     "low": 0.5454545455,
+     "high": 0.7169811321
+    },
+    "other": {
+     "value": 0.7637544274,
+     "low": 0.747258702,
+     "high": 0.7808743645
+    }
+   },
+   "working_bus_out_on_weekday": {
+    "electric": {
+     "value": 0.7109375,
+     "low": 0.5652173913,
+     "high": 0.7466666667
+    },
+    "other": {
+     "value": 0.8030656448,
+     "low": 0.7837884223,
+     "high": 0.822429965
+    }
+   },
+   "working_bus_out_on_weekend_day": {
+    "electric": {
+     "value": 0.5740740741,
+     "low": 0.4615384615,
+     "high": 0.6451612903
+    },
+    "other": {
+     "value": 0.6681523501,
+     "low": 0.6476727903,
+     "high": 0.6904313765
+    }
+   },
+   "share_of_gap_in_long_absences": {
+    "value": 0.880467412,
+    "low": 0.7118767977,
+    "high": 0.9528717496
+   }
+  }
+ },
+ "autumn_2026": {
+  "oakland": {
+   "electric_buses": 28,
+   "other_buses": 135,
+   "in_service": {
+    "electric": {
+     "value": 0.5868725869,
+     "low": 0.462001287,
+     "high": 0.7104568855
+    },
+    "other": {
+     "value": 0.8261594928,
+     "low": 0.8078712045,
+     "high": 0.8457807808
+    }
+   },
+   "in_long_absences": {
+    "electric": {
+     "value": 0.3034105534,
+     "low": 0.1682673745,
+     "high": 0.4450370013
+    },
+    "other": {
+     "value": 0.04064064064,
+     "low": 0.02407907908,
+     "high": 0.05706206206
+    }
+   },
+   "in_short_absences": {
+    "electric": {
+     "value": 0.1097168597,
+     "low": 0.07754182754,
+     "high": 0.1425514801
+    },
+    "other": {
+     "value": 0.1331998665,
+     "low": 0.1233233233,
+     "high": 0.1434134134
+    }
+   },
+   "working_bus_out": {
+    "electric": {
+     "value": 0.8424942263,
+     "low": 0.8018852157,
+     "high": 0.875859679
+    },
+    "other": {
+     "value": 0.8611574847,
+     "low": 0.8507203063,
+     "high": 0.871644213
+    }
+   },
+   "working_bus_out_on_weekday": {
+    "electric": {
+     "value": 0.9062095731,
+     "low": 0.865890346,
+     "high": 0.9381817599
+    },
+    "other": {
+     "value": 0.8924836282,
+     "low": 0.8811764884,
+     "high": 0.9040026922
+    }
+   },
+   "working_bus_out_on_weekend_day": {
+    "electric": {
+     "value": 0.6833602585,
+     "low": 0.6268493697,
+     "high": 0.7338113892
+    },
+    "other": {
+     "value": 0.7838359469,
+     "low": 0.7671248999,
+     "high": 0.800529361
+    }
+   },
+   "share_of_gap_in_long_absences": {
+    "value": 0.9359302278,
+    "low": 0.7903676483,
+    "high": 1.070793665
+   }
+  },
+  "santamonica": {
+   "electric_buses": 33,
+   "other_buses": 38,
+   "in_service": {
+    "electric": {
+     "value": 0.6385476385,
+     "low": 0.6052279552,
+     "high": 0.6674924925
+    },
+    "other": {
+     "value": 0.7162162162,
+     "low": 0.6870436226,
+     "high": 0.7427809388
+    }
+   },
+   "in_long_absences": {
+    "electric": {
+     "value": 0.06006006006,
+     "low": 0.0231981982,
+     "high": 0.1037742288
+    },
+    "other": {
+     "value": 0.05832147937,
+     "low": 0.02440730204,
+     "high": 0.09436344239
+    }
+   },
+   "in_short_absences": {
+    "electric": {
+     "value": 0.3013923014,
+     "low": 0.2798116298,
+     "high": 0.3218809719
+    },
+    "other": {
+     "value": 0.2254623044,
+     "low": 0.2062588905,
+     "high": 0.2437233286
+    }
+   },
+   "working_bus_out": {
+    "electric": {
+     "value": 0.6793494046,
+     "low": 0.6624922079,
+     "high": 0.6964499162
+    },
+    "other": {
+     "value": 0.7605740181,
+     "low": 0.7441336254,
+     "high": 0.7772659115
+    }
+   },
+   "working_bus_out_on_weekday": {
+    "electric": {
+     "value": 0.8691398288,
+     "low": 0.8499580311,
+     "high": 0.8883876835
+    },
+    "other": {
+     "value": 0.8400566171,
+     "low": 0.8241574677,
+     "high": 0.8553314208
+    }
+   },
+   "working_bus_out_on_weekend_day": {
+    "electric": {
+     "value": 0.2090909091,
+     "low": 0.1846430155,
+     "high": 0.2327257236
+    },
+    "other": {
+     "value": 0.5645724258,
+     "low": 0.5333156966,
+     "high": 0.5977537126
+    }
+   },
+   "share_of_gap_in_long_absences": {
+    "value": 0.01609923266,
+    "low": -0.9144186941,
+    "high": 0.3558858093
+   }
+  },
+  "seattle40": {
+   "electric_buses": 38,
+   "other_buses": 195,
+   "in_service": {
+    "electric": {
+     "value": 0.3855390904,
+     "low": 0.2858520695,
+     "high": 0.4734606541
+    },
+    "other": {
+     "value": 0.6630321135,
+     "low": 0.6401219816,
+     "high": 0.6850933532
+    }
+   },
+   "in_long_absences": {
+    "electric": {
+     "value": 0.4399591211,
+     "low": 0.3152721002,
+     "high": 0.5840763924
+    },
+    "other": {
+     "value": 0.09733632064,
+     "low": 0.07373412995,
+     "high": 0.1208414239
+    }
+   },
+   "in_short_absences": {
+    "electric": {
+     "value": 0.1745017885,
+     "low": 0.1277273889,
+     "high": 0.2174310169
+    },
+    "other": {
+     "value": 0.2396315658,
+     "low": 0.223897187,
+     "high": 0.2559148618
+    }
+   },
+   "working_bus_out": {
+    "electric": {
+     "value": 0.6884124088,
+     "low": 0.6562508261,
+     "high": 0.7224916293
+    },
+    "other": {
+     "value": 0.734528406,
+     "low": 0.7182579098,
+     "high": 0.7505491556
+    }
+   },
+   "working_bus_out_on_weekday": {
+    "electric": {
+     "value": 0.795235029,
+     "low": 0.7475968017,
+     "high": 0.8384091554
+    },
+    "other": {
+     "value": 0.8733655044,
+     "low": 0.8630255525,
+     "high": 0.8830682963
+    }
+   },
+   "working_bus_out_on_weekend_day": {
+    "electric": {
+     "value": 0.4287949922,
+     "low": 0.3742285429,
+     "high": 0.4903357308
+    },
+    "other": {
+     "value": 0.3968193866,
+     "low": 0.3413125189,
+     "high": 0.4541173293
+    }
+   },
+   "share_of_gap_in_long_absences": {
+    "value": 0.8804078367,
+    "low": 0.7685821981,
+    "high": 0.9756574486
+   }
+  },
+  "seattle60": {
+   "electric_buses": 20,
+   "other_buses": 83,
+   "in_service": {
+    "electric": {
+     "value": 0.1665048544,
+     "low": 0.08203883495,
+     "high": 0.2636043689
+    },
+    "other": {
+     "value": 0.6619487659,
+     "low": 0.6300035092,
+     "high": 0.6935431045
+    }
+   },
+   "in_long_absences": {
+    "electric": {
+     "value": 0.722815534,
+     "low": 0.5577305825,
+     "high": 0.8612257282
+    },
+    "other": {
+     "value": 0.07813779389,
+     "low": 0.04631828284,
+     "high": 0.1161627091
+    }
+   },
+   "in_short_absences": {
+    "electric": {
+     "value": 0.1106796117,
+     "low": 0.05145631068,
+     "high": 0.1800970874
+    },
+    "other": {
+     "value": 0.2599134402,
+     "low": 0.236398994,
+     "high": 0.2834395836
+    }
+   },
+   "working_bus_out": {
+    "electric": {
+     "value": 0.6007005254,
+     "low": 0.5679835017,
+     "high": 0.6414717885
+    },
+    "other": {
+     "value": 0.7180560843,
+     "low": 0.6958057906,
+     "high": 0.7411814216
+    }
+   },
+   "working_bus_out_on_weekday": {
+    "electric": {
+     "value": 0.8386308068,
+     "low": 0.7952027298,
+     "high": 0.8867644604
+    },
+    "other": {
+     "value": 0.7827098622,
+     "low": 0.7590426784,
+     "high": 0.8067167384
+    }
+   },
+   "working_bus_out_on_weekend_day": {
+    "electric": {
+     "value": 0.0,
+     "low": 0.0,
+     "high": 0.0
+    },
+    "other": {
+     "value": 0.5605928509,
+     "low": 0.5292807603,
+     "high": 0.5940351175
+    }
+   },
+   "share_of_gap_in_long_absences": {
+    "value": 0.8707029015,
+    "low": 0.7864654702,
+    "high": 0.9402599785
+   }
+  },
+  "madison": {
+   "electric_buses": 62,
+   "other_buses": 42,
+   "in_service": {
+    "electric": {
+     "value": 0.6442894507,
+     "low": 0.5897958442,
+     "high": 0.697202848
+    },
+    "other": {
+     "value": 0.6317031317,
+     "low": 0.5770002145,
+     "high": 0.6812526813
+    }
+   },
+   "in_long_absences": {
+    "electric": {
+     "value": 0.1646323743,
+     "low": 0.1083732926,
+     "high": 0.2289414414
+    },
+    "other": {
+     "value": 0.1531531532,
+     "low": 0.09330759331,
+     "high": 0.2192299442
+    }
+   },
+   "in_short_absences": {
+    "electric": {
+     "value": 0.1910781749,
+     "low": 0.1700050857,
+     "high": 0.2115736704
+    },
+    "other": {
+     "value": 0.2151437151,
+     "low": 0.190470828,
+     "high": 0.2383097383
+    }
+   },
+   "working_bus_out": {
+    "electric": {
+     "value": 0.7712645678,
+     "low": 0.7494141701,
+     "high": 0.7920310338
+    },
+    "other": {
+     "value": 0.7459473151,
+     "low": 0.7238983385,
+     "high": 0.7678381433
+    }
+   },
+   "working_bus_out_on_weekday": {
+    "electric": {
+     "value": 0.8593063019,
+     "low": 0.8371808002,
+     "high": 0.8816652974
+    },
+    "other": {
+     "value": 0.8681123356,
+     "low": 0.8472718408,
+     "high": 0.8883967371
+    }
+   },
+   "working_bus_out_on_weekend_day": {
+    "electric": {
+     "value": 0.5534743202,
+     "low": 0.5252698005,
+     "high": 0.5810609111
+    },
+    "other": {
+     "value": 0.4431718062,
+     "low": 0.379662574,
+     "high": 0.4982098065
+    }
+   },
+   "share_of_gap_in_long_absences": {
+    "value": -0.6917881636,
+    "low": -7.054578503,
+    "high": 7.600026985
+   }
+  },
+  "seattle40newflyer": {
+   "electric_buses": 20,
+   "other_buses": 195,
+   "in_service": {
+    "electric": {
+     "value": 0.3208737864,
+     "low": 0.1723179612,
+     "high": 0.4860072816
+    },
+    "other": {
+     "value": 0.6630321135,
+     "low": 0.6406684093,
+     "high": 0.6847411003
+    }
+   },
+   "in_long_absences": {
+    "electric": {
+     "value": 0.5601941748,
+     "low": 0.3495145631,
+     "high": 0.7601941748
+    },
+    "other": {
+     "value": 0.09733632064,
+     "low": 0.07487303958,
+     "high": 0.1207406024
+    }
+   },
+   "in_short_absences": {
+    "electric": {
+     "value": 0.1189320388,
+     "low": 0.06115291262,
+     "high": 0.1825485437
+    },
+    "other": {
+     "value": 0.2396315658,
+     "low": 0.2233507593,
+     "high": 0.2557144635
+    }
+   },
+   "working_bus_out": {
+    "electric": {
+     "value": 0.729580574,
+     "low": 0.6885584703,
+     "high": 0.7633596278
+    },
+    "other": {
+     "value": 0.734528406,
+     "low": 0.7178281468,
+     "high": 0.7504704632
+    }
+   },
+   "working_bus_out_on_weekday": {
+    "electric": {
+     "value": 0.8956386293,
+     "low": 0.852047131,
+     "high": 0.9315410959
+    },
+    "other": {
+     "value": 0.8733655044,
+     "low": 0.8633356973,
+     "high": 0.8831379211
+    }
+   },
+   "working_bus_out_on_weekend_day": {
+    "electric": {
+     "value": 0.3257575758,
+     "low": 0.2906976744,
+     "high": 0.3571514838
+    },
+    "other": {
+     "value": 0.3968193866,
+     "low": 0.3399903667,
+     "high": 0.4533052196
+    }
+   },
+   "share_of_gap_in_long_absences": {
+    "value": 0.9906874022,
+    "low": 0.9124962441,
+    "high": 1.072110583
+   }
+  },
+  "seattle40gillig": {
+   "electric_buses": 18,
+   "other_buses": 195,
+   "in_service": {
+    "electric": {
+     "value": 0.4573894283,
+     "low": 0.3683926645,
+     "high": 0.5361380798
+    },
+    "other": {
+     "value": 0.6630321135,
+     "low": 0.6405700772,
+     "high": 0.6846489918
+    }
+   },
+   "in_long_absences": {
+    "electric": {
+     "value": 0.306364617,
+     "low": 0.1877022654,
+     "high": 0.4423408846
+    },
+    "other": {
+     "value": 0.09733632064,
+     "low": 0.07383619617,
+     "high": 0.1196913119
+    }
+   },
+   "in_short_absences": {
+    "electric": {
+     "value": 0.2362459547,
+     "low": 0.1779935275,
+     "high": 0.2918015102
+    },
+    "other": {
+     "value": 0.2396315658,
+     "low": 0.2241884491,
+     "high": 0.2563629574
+    }
+   },
+   "working_bus_out": {
+    "electric": {
+     "value": 0.6594090202,
+     "low": 0.6201676151,
+     "high": 0.6989825127
+    },
+    "other": {
+     "value": 0.734528406,
+     "low": 0.717366313,
+     "high": 0.7509579011
+    }
+   },
+   "working_bus_out_on_weekday": {
+    "electric": {
+     "value": 0.724478595,
+     "low": 0.6849595394,
+     "high": 0.7624767195
+    },
+    "other": {
+     "value": 0.8733655044,
+     "low": 0.8632795093,
+     "high": 0.8830034055
+    }
+   },
+   "working_bus_out_on_weekend_day": {
+    "electric": {
+     "value": 0.5013333333,
+     "low": 0.4285624325,
+     "high": 0.5774766246
+    },
+    "other": {
+     "value": 0.3968193866,
+     "low": 0.342879361,
+     "high": 0.4523919255
+    }
+   },
+   "share_of_gap_in_long_absences": {
+    "value": 0.7094315354,
+    "low": 0.4444857661,
+    "high": 0.8938820021
+   }
+  },
+  "madisonwithparked": {
+   "electric_buses": 65,
+   "other_buses": 42,
+   "in_service": {
+    "electric": {
+     "value": 0.6145530146,
+     "low": 0.5543762994,
+     "high": 0.6697262647
+    },
+    "other": {
+     "value": 0.6317031317,
+     "low": 0.5795474045,
+     "high": 0.6793543544
+    }
+   },
+   "in_long_absences": {
+    "electric": {
+     "value": 0.2031878032,
+     "low": 0.1362439362,
+     "high": 0.2763790714
+    },
+    "other": {
+     "value": 0.1531531532,
+     "low": 0.09373659374,
+     "high": 0.2207421707
+    }
+   },
+   "in_short_absences": {
+    "electric": {
+     "value": 0.1822591823,
+     "low": 0.1593866944,
+     "high": 0.2033264033
+    },
+    "other": {
+     "value": 0.2151437151,
+     "low": 0.1913341913,
+     "high": 0.2378807379
+    }
+   },
+   "working_bus_out": {
+    "electric": {
+     "value": 0.7712645678,
+     "low": 0.7478132657,
+     "high": 0.7916848855
+    },
+    "other": {
+     "value": 0.7459473151,
+     "low": 0.7229030356,
+     "high": 0.7664872552
+    }
+   },
+   "working_bus_out_on_weekday": {
+    "electric": {
+     "value": 0.8593063019,
+     "low": 0.8342731121,
+     "high": 0.8805142361
+    },
+    "other": {
+     "value": 0.8681123356,
+     "low": 0.8461946511,
+     "high": 0.8882454932
+    }
+   },
+   "working_bus_out_on_weekend_day": {
+    "electric": {
+     "value": 0.5534743202,
+     "low": 0.5254095264,
+     "high": 0.5809168736
+    },
+    "other": {
+     "value": 0.4431718062,
+     "low": 0.3855535905,
+     "high": 0.4964049323
+    }
+   },
+   "share_of_gap_in_long_absences": {
+    "value": 2.212616461,
+    "low": -8.537227235,
+    "high": 11.59026845
+   }
+  },
+  "missoula": {
+   "electric_buses": 20,
+   "in_service": {
+    "electric": {
+     "value": 0.6872727273,
+     "low": 0.5499659091,
+     "high": 0.8122840909
+    }
+   },
+   "in_long_absences": {
+    "electric": {
+     "value": 0.1595454545,
+     "low": 0.02272727273,
+     "high": 0.306375
+    }
+   },
+   "in_short_absences": {
+    "electric": {
+     "value": 0.1531818182,
+     "low": 0.09817045455,
+     "high": 0.2122840909
+    }
+   },
+   "working_bus_out": {
+    "electric": {
+     "value": 0.8177393186,
+     "low": 0.7513289943,
+     "high": 0.8773619271
+    }
+   },
+   "working_bus_out_on_weekday": {
+    "electric": {
+     "value": 0.9268292683,
+     "low": 0.889726336,
+     "high": 0.9591967556
+    }
+   },
+   "working_bus_out_on_weekend_day": {
+    "electric": {
+     "value": 0.5512104283,
+     "low": 0.4158690238,
+     "high": 0.6827434739
+    }
+   }
+  }
+ },
+ "days_in_autumn_2026": {
+  "oakland": {
+   "first": "2026-09-01",
+   "last": "2026-12-20",
+   "days": 111
+  },
+  "santamonica": {
+   "first": "2026-09-01",
+   "last": "2026-12-20",
+   "days": 111
+  },
+  "seattle40": {
+   "first": "2026-09-09",
+   "last": "2026-12-20",
+   "days": 103
+  },
+  "seattle60": {
+   "first": "2026-09-09",
+   "last": "2026-12-20",
+   "days": 103
+  },
+  "madison": {
+   "first": "2026-09-01",
+   "last": "2026-12-20",
+   "days": 111
+  },
+  "seattle40newflyer": {
+   "first": "2026-09-09",
+   "last": "2026-12-20",
+   "days": 103
+  },
+  "seattle40gillig": {
+   "first": "2026-09-09",
+   "last": "2026-12-20",
+   "days": 103
+  },
+  "madisonwithparked": {
+   "first": "2026-09-01",
+   "last": "2026-12-20",
+   "days": 111
+  },
+  "missoula": {
+   "first": "2026-09-01",
+   "last": "2026-12-20",
+   "days": 110
+  }
+ },
+ "share_of_gap_with_other_lines": {
+  "7": {
+   "chicago_2023": 0.7019576021,
+   "chicago": 0.7376649561,
+   "newyork40": 0.6790348197,
+   "newyork60": 0.6576098346,
+   "sanfrancisco": 0.589078536,
+   "boston": 0.8550677376
+  },
+  "30": {
+   "chicago_2023": 0.4378088337,
+   "chicago": 0.6924807217,
+   "newyork40": 0.3680242912,
+   "newyork60": 0.575539155,
+   "sanfrancisco": 0.3415055717,
+   "boston": 0.756300625
+  }
+ },
+ "share_of_distance_gap": {
+  "chicago": 0.5111946763,
+  "newyork40": 0.2983475539,
+  "newyork60": 0.2396346538,
+  "sanfrancisco": 0.4022087456,
+  "boston": 0.4170192963
+ },
+ "silent_trackers": {
+  "chicago": {
+   "expected_if_running": 2.95503212,
+   "electric": 1.463644322,
+   "other": 0.936272382
+  },
+  "newyork40": {
+   "expected_if_running": 1.443464314,
+   "electric": 1.139228688,
+   "other": 1.282323734
+  },
+  "newyork60": {
+   "expected_if_running": 1.706161137,
+   "electric": 1.444482627,
+   "other": 0.9754497814
+  },
+  "sanfrancisco": {
+   "expected_if_running": 1.793721973,
+   "electric": 1.034695878,
+   "other": 1.220598942
+  },
+  "boston": {
+   "expected_if_running": 3.296703297,
+   "electric": 0.842797684,
+   "other": 1.200762911
+  }
+ },
+ "boston": {
+  "days": 120,
+  "in_long_absences": {
+   "1295": 120,
+   "1296": 77,
+   "1297": 87,
+   "1298": 14,
+   "1299": 120
+  }
+ }
+}

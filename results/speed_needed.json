@@ -1,0 +1,10 @@
+{
+ "miles_an_hour_at_agencies_with_both": 12.03871918,
+ "distance_ratio_2025": 0.3922707038,
+ "miles_an_hour_needed": 4.722436847,
+ "large_systems": 131,
+ "slowest_large_system": {
+  "agency": "20008",
+  "miles_an_hour": 7.607373125
+ }
+}

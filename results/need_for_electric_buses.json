@@ -1,0 +1,121 @@
+{
+ "by_cover_of_peak": {
+  "covered_with_20_percent_to_spare": {
+   "at_the_same_agency": {
+    "ratio": 0.367975412,
+    "low": 0.3037815266,
+    "high": 0.44573449,
+    "log": -0.9997391583,
+    "se": 0.0970329146,
+    "agencies": 153
+   },
+   "against_national_average": 0.386034789,
+   "share_of_battery_buses_2025": 0.5447891251
+  },
+  "covered_with_less_to_spare": {
+   "at_the_same_agency": {
+    "ratio": 0.3888745479,
+    "low": 0.3387523019,
+    "high": 0.4464129487,
+    "log": -0.9444984864,
+    "se": 0.06922003866,
+    "agencies": 73
+   },
+   "against_national_average": 0.4523097163,
+   "share_of_battery_buses_2025": 0.230045312
+  },
+  "not_covered": {
+   "at_the_same_agency": {
+    "ratio": 0.6414194975,
+    "low": 0.4905889566,
+    "high": 0.8386225703,
+    "log": -0.4440715939,
+    "se": 0.1295898665,
+    "agencies": 24
+   },
+   "against_national_average": 0.6673978983,
+   "share_of_battery_buses_2025": 0.2157546183
+  }
+ },
+ "needed_over_spare": {
+  "ratio": 1.712609042,
+  "low": 1.293252386,
+  "high": 2.26794844,
+  "log": 0.5380179635,
+  "se": 0.1423749178
+ },
+ "within_agencies_per_tenth_of_peak_uncovered": {
+  "ratio": 1.001630266,
+  "low": 0.9549410174,
+  "high": 1.050602259,
+  "log": 0.001628938905,
+  "se": 0.02419807573,
+  "agencies": 189
+ },
+ "since_2017": {
+  "peak_vehicles_all_agencies": {
+   "2015": 56226.0,
+   "2016": 56843.0,
+   "2017": 57008.0,
+   "2018": 56967.0,
+   "2019": 57543.0,
+   "2020": 57554.0,
+   "2021": 50988.0,
+   "2022": 50426.0,
+   "2023": 49778.0,
+   "2024": 50352.0,
+   "2025": 51096.0
+  },
+  "by_year": {
+   "2017": {
+    "battery_buses": 257,
+    "covered": 0.5097276265,
+    "covered_at_2019_peak": 0.4980544747
+   },
+   "2018": {
+    "battery_buses": 367,
+    "covered": 0.4659400545,
+    "covered_at_2019_peak": 0.4250681199
+   },
+   "2019": {
+    "battery_buses": 596,
+    "covered": 0.427852349,
+    "covered_at_2019_peak": 0.427852349
+   },
+   "2020": {
+    "battery_buses": 759,
+    "covered": 0.3926218709,
+    "covered_at_2019_peak": 0.3781291173
+   },
+   "2021": {
+    "battery_buses": 1018,
+    "covered": 0.594302554,
+    "covered_at_2019_peak": 0.3231827112
+   },
+   "2022": {
+    "battery_buses": 1468,
+    "covered": 0.5974114441,
+    "covered_at_2019_peak": 0.39373297
+   },
+   "2023": {
+    "battery_buses": 1939,
+    "covered": 0.6482723053,
+    "covered_at_2019_peak": 0.3517276947
+   },
+   "2024": {
+    "battery_buses": 2439,
+    "covered": 0.5686756868,
+    "covered_at_2019_peak": 0.2324723247
+   },
+   "2025": {
+    "battery_buses": 2869,
+    "covered": 0.5447891251,
+    "covered_at_2019_peak": 0.2087835483
+   }
+  },
+  "agencies_with_battery_buses_2025": {
+   "peak_2025_over_2019": 0.894431019,
+   "combustion_buses_2025_over_2019": 0.9146076972
+  }
+ }
+}

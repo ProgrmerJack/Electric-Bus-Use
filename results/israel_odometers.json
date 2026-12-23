@@ -1,0 +1,132 @@
+{
+ "buses_listed": 15592,
+ "electric_buses_listed": 3598,
+ "against_diesel": {
+  "ratio": 0.7325583484,
+  "low": 0.5862750285,
+  "high": 0.9153412779,
+  "log": -0.3112122847,
+  "se": 0.1012064901,
+  "agencies": 12,
+  "electric_buses": 1509,
+  "other_buses": 2313,
+  "km_a_year": {
+   "electric": 37012.21771,
+   "other": 46685.89471
+  }
+ },
+ "against_diesel_and_gas": {
+  "ratio": 0.759315988,
+  "low": 0.619853904,
+  "high": 0.930155906,
+  "log": -0.2753372668,
+  "se": 0.09220153066,
+  "agencies": 12,
+  "electric_buses": 1509,
+  "other_buses": 2784,
+  "km_a_year": {
+   "electric": 37012.21771,
+   "other": 46368.58603
+  }
+ },
+ "same_cluster_of_lines": {
+  "ratio": 0.7117391622,
+  "low": 0.5545511828,
+  "high": 0.9134822009,
+  "log": -0.34004378,
+  "se": 0.113382133,
+  "agencies": 12,
+  "electric_buses": 1319,
+  "other_buses": 2118,
+  "km_a_year": {
+   "electric": 37190.22501,
+   "other": 46642.6192
+  }
+ },
+ "built_since_2022_against_diesel": {
+  "ratio": 0.8337748475,
+  "low": 0.7996514642,
+  "high": 0.8693543718,
+  "log": -0.1817918801,
+  "se": 0.0189857872,
+  "agencies": 12,
+  "electric_buses": 1427,
+  "other_buses": 1219,
+  "km_a_year": {
+   "electric": 38766.17034,
+   "other": 46019.57627
+  }
+ },
+ "built_since_2022_against_diesel_and_gas": {
+  "ratio": 0.854309155,
+  "low": 0.8234961383,
+  "high": 0.8862751122,
+  "log": -0.1574621425,
+  "se": 0.01668992455,
+  "agencies": 12,
+  "electric_buses": 1427,
+  "other_buses": 1616,
+  "km_a_year": {
+   "electric": 38766.17034,
+   "other": 45479.38733
+  }
+ },
+ "by_build_year": {
+  "2022": {
+   "ratio": 0.8532239358,
+   "low": 0.8002122741,
+   "high": 0.9097474609,
+   "log": -0.1587332387,
+   "se": 0.02835568025,
+   "agencies": 10,
+   "electric_buses": 477,
+   "other_buses": 458,
+   "km_a_year": {
+    "electric": 40754.54392,
+    "other": 50650.25156
+   }
+  },
+  "2023": {
+   "ratio": 0.7822580257,
+   "low": 0.7145474694,
+   "high": 0.8563848379,
+   "log": -0.2455706367,
+   "se": 0.03699978396,
+   "agencies": 7,
+   "electric_buses": 236,
+   "other_buses": 338,
+   "km_a_year": {
+    "electric": 34371.95941,
+    "other": 41849.11413
+   }
+  },
+  "2024": {
+   "ratio": 0.8557945353,
+   "low": 0.8163126952,
+   "high": 0.897185957,
+   "log": -0.1557249605,
+   "se": 0.01930303782,
+   "agencies": 7,
+   "electric_buses": 399,
+   "other_buses": 273,
+   "km_a_year": {
+    "electric": 39575.03881,
+    "other": 40504.53204
+   }
+  },
+  "2025": {
+   "ratio": 0.7209165421,
+   "low": 0.5909301363,
+   "high": 0.8794959484,
+   "log": -0.3272319013,
+   "se": 0.08125571821,
+   "agencies": 7,
+   "electric_buses": 315,
+   "other_buses": 150,
+   "km_a_year": {
+    "electric": 35660.14037,
+    "other": 42074.09524
+   }
+  }
+ }
+}

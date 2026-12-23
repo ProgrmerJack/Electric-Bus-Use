@@ -1,0 +1,3197 @@
+{
+"source": "Eurostat road_tf_vehage, buses (BUS), all ages, million vehicle-km by motor energy, read 2026-12-22",
+"rows": [
+{
+"country": "CZ",
+"energy": "CNG",
+"year": 2022,
+"million_km": 110.572
+},
+{
+"country": "CZ",
+"energy": "CNG",
+"year": 2023,
+"million_km": 98.024
+},
+{
+"country": "CZ",
+"energy": "CNG",
+"year": 2024,
+"million_km": 99.65
+},
+{
+"country": "EE",
+"energy": "CNG",
+"year": 2023,
+"million_km": 45.7
+},
+{
+"country": "FR",
+"energy": "CNG",
+"year": 2013,
+"million_km": 111.031
+},
+{
+"country": "FR",
+"energy": "CNG",
+"year": 2014,
+"million_km": 112.115
+},
+{
+"country": "FR",
+"energy": "CNG",
+"year": 2015,
+"million_km": 111.842
+},
+{
+"country": "FR",
+"energy": "CNG",
+"year": 2016,
+"million_km": 121.384
+},
+{
+"country": "FR",
+"energy": "CNG",
+"year": 2017,
+"million_km": 110.037
+},
+{
+"country": "FR",
+"energy": "CNG",
+"year": 2018,
+"million_km": 113.815
+},
+{
+"country": "FR",
+"energy": "CNG",
+"year": 2019,
+"million_km": 124.868
+},
+{
+"country": "FR",
+"energy": "CNG",
+"year": 2020,
+"million_km": 118.879
+},
+{
+"country": "FR",
+"energy": "CNG",
+"year": 2021,
+"million_km": 163.529
+},
+{
+"country": "FR",
+"energy": "CNG",
+"year": 2022,
+"million_km": 200.557
+},
+{
+"country": "FR",
+"energy": "CNG",
+"year": 2023,
+"million_km": 224.211
+},
+{
+"country": "FR",
+"energy": "CNG",
+"year": 2024,
+"million_km": 255.255
+},
+{
+"country": "HR",
+"energy": "CNG",
+"year": 2019,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "CNG",
+"year": 2020,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "CNG",
+"year": 2021,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "CNG",
+"year": 2022,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "CNG",
+"year": 2023,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "CNG",
+"year": 2024,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "CNG",
+"year": 2021,
+"million_km": 0.5
+},
+{
+"country": "LV",
+"energy": "CNG",
+"year": 2022,
+"million_km": 1.4
+},
+{
+"country": "LV",
+"energy": "CNG",
+"year": 2023,
+"million_km": 2.6
+},
+{
+"country": "LV",
+"energy": "CNG",
+"year": 2024,
+"million_km": 3.3
+},
+{
+"country": "MT",
+"energy": "CNG",
+"year": 2015,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "CNG",
+"year": 2016,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "CNG",
+"year": 2017,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "CNG",
+"year": 2018,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "CNG",
+"year": 2019,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "CNG",
+"year": 2020,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "CNG",
+"year": 2021,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "CNG",
+"year": 2022,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "CNG",
+"year": 2023,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "CNG",
+"year": 2024,
+"million_km": 0.0
+},
+{
+"country": "NO",
+"energy": "CNG",
+"year": 2023,
+"million_km": 29.0
+},
+{
+"country": "NO",
+"energy": "CNG",
+"year": 2024,
+"million_km": 25.0
+},
+{
+"country": "SE",
+"energy": "CNG",
+"year": 2024,
+"million_km": 195.816
+},
+{
+"country": "SI",
+"energy": "CNG",
+"year": 2015,
+"million_km": 5.0
+},
+{
+"country": "SI",
+"energy": "CNG",
+"year": 2016,
+"million_km": 5.0
+},
+{
+"country": "SI",
+"energy": "CNG",
+"year": 2017,
+"million_km": 5.0
+},
+{
+"country": "SI",
+"energy": "CNG",
+"year": 2018,
+"million_km": 5.0
+},
+{
+"country": "SI",
+"energy": "CNG",
+"year": 2019,
+"million_km": 6.0
+},
+{
+"country": "SI",
+"energy": "CNG",
+"year": 2020,
+"million_km": 4.0
+},
+{
+"country": "SI",
+"energy": "CNG",
+"year": 2021,
+"million_km": 5.0
+},
+{
+"country": "SI",
+"energy": "CNG",
+"year": 2022,
+"million_km": 5.0
+},
+{
+"country": "SI",
+"energy": "CNG",
+"year": 2023,
+"million_km": 5.0
+},
+{
+"country": "SI",
+"energy": "CNG",
+"year": 2024,
+"million_km": 5.0
+},
+{
+"country": "TR",
+"energy": "CNG",
+"year": 2015,
+"million_km": 156.49
+},
+{
+"country": "TR",
+"energy": "CNG",
+"year": 2016,
+"million_km": 195.785
+},
+{
+"country": "TR",
+"energy": "CNG",
+"year": 2017,
+"million_km": 202.35
+},
+{
+"country": "TR",
+"energy": "CNG",
+"year": 2018,
+"million_km": 210.574
+},
+{
+"country": "TR",
+"energy": "CNG",
+"year": 2019,
+"million_km": 195.01
+},
+{
+"country": "TR",
+"energy": "CNG",
+"year": 2020,
+"million_km": 177.926
+},
+{
+"country": "TR",
+"energy": "CNG",
+"year": 2021,
+"million_km": 193.027
+},
+{
+"country": "TR",
+"energy": "CNG",
+"year": 2022,
+"million_km": 245.837
+},
+{
+"country": "TR",
+"energy": "CNG",
+"year": 2023,
+"million_km": 278.773
+},
+{
+"country": "TR",
+"energy": "CNG",
+"year": 2024,
+"million_km": 246.209
+},
+{
+"country": "CZ",
+"energy": "DIE",
+"year": 2022,
+"million_km": 732.314
+},
+{
+"country": "CZ",
+"energy": "DIE",
+"year": 2023,
+"million_km": 787.458
+},
+{
+"country": "CZ",
+"energy": "DIE",
+"year": 2024,
+"million_km": 811.92
+},
+{
+"country": "EE",
+"energy": "DIE",
+"year": 2023,
+"million_km": 116.8
+},
+{
+"country": "FR",
+"energy": "DIE",
+"year": 2013,
+"million_km": 721.709
+},
+{
+"country": "FR",
+"energy": "DIE",
+"year": 2014,
+"million_km": 741.059
+},
+{
+"country": "FR",
+"energy": "DIE",
+"year": 2015,
+"million_km": 773.413
+},
+{
+"country": "FR",
+"energy": "DIE",
+"year": 2016,
+"million_km": 738.499
+},
+{
+"country": "FR",
+"energy": "DIE",
+"year": 2017,
+"million_km": 722.763
+},
+{
+"country": "FR",
+"energy": "DIE",
+"year": 2018,
+"million_km": 760.894
+},
+{
+"country": "FR",
+"energy": "DIE",
+"year": 2019,
+"million_km": 798.37
+},
+{
+"country": "FR",
+"energy": "DIE",
+"year": 2020,
+"million_km": 706.359
+},
+{
+"country": "FR",
+"energy": "DIE",
+"year": 2021,
+"million_km": 765.759
+},
+{
+"country": "FR",
+"energy": "DIE",
+"year": 2022,
+"million_km": 716.723
+},
+{
+"country": "FR",
+"energy": "DIE",
+"year": 2023,
+"million_km": 669.72
+},
+{
+"country": "FR",
+"energy": "DIE",
+"year": 2024,
+"million_km": 634.043
+},
+{
+"country": "HR",
+"energy": "DIE",
+"year": 2019,
+"million_km": 271.0
+},
+{
+"country": "HR",
+"energy": "DIE",
+"year": 2020,
+"million_km": 193.0
+},
+{
+"country": "HR",
+"energy": "DIE",
+"year": 2021,
+"million_km": 202.0
+},
+{
+"country": "HR",
+"energy": "DIE",
+"year": 2022,
+"million_km": 243.0
+},
+{
+"country": "HR",
+"energy": "DIE",
+"year": 2023,
+"million_km": 263.0
+},
+{
+"country": "HR",
+"energy": "DIE",
+"year": 2024,
+"million_km": 297.0
+},
+{
+"country": "IE",
+"energy": "DIE",
+"year": 2015,
+"million_km": 313.0
+},
+{
+"country": "IE",
+"energy": "DIE",
+"year": 2016,
+"million_km": 329.0
+},
+{
+"country": "IE",
+"energy": "DIE",
+"year": 2017,
+"million_km": 361.0
+},
+{
+"country": "IE",
+"energy": "DIE",
+"year": 2018,
+"million_km": 386.0
+},
+{
+"country": "IE",
+"energy": "DIE",
+"year": 2019,
+"million_km": 392.0
+},
+{
+"country": "IE",
+"energy": "DIE",
+"year": 2020,
+"million_km": 271.0
+},
+{
+"country": "IE",
+"energy": "DIE",
+"year": 2021,
+"million_km": 256.0
+},
+{
+"country": "IE",
+"energy": "DIE",
+"year": 2022,
+"million_km": 317.0
+},
+{
+"country": "IE",
+"energy": "DIE",
+"year": 2023,
+"million_km": 403.0
+},
+{
+"country": "IS",
+"energy": "DIE",
+"year": 2017,
+"million_km": 12.0
+},
+{
+"country": "IS",
+"energy": "DIE",
+"year": 2018,
+"million_km": 147.0
+},
+{
+"country": "IS",
+"energy": "DIE",
+"year": 2020,
+"million_km": 20.0
+},
+{
+"country": "LV",
+"energy": "DIE",
+"year": 2013,
+"million_km": 208.0
+},
+{
+"country": "LV",
+"energy": "DIE",
+"year": 2014,
+"million_km": 219.6
+},
+{
+"country": "LV",
+"energy": "DIE",
+"year": 2015,
+"million_km": 217.6
+},
+{
+"country": "LV",
+"energy": "DIE",
+"year": 2016,
+"million_km": 220.1
+},
+{
+"country": "LV",
+"energy": "DIE",
+"year": 2017,
+"million_km": 220.7
+},
+{
+"country": "LV",
+"energy": "DIE",
+"year": 2018,
+"million_km": 215.0
+},
+{
+"country": "LV",
+"energy": "DIE",
+"year": 2019,
+"million_km": 204.8
+},
+{
+"country": "LV",
+"energy": "DIE",
+"year": 2020,
+"million_km": 166.1
+},
+{
+"country": "LV",
+"energy": "DIE",
+"year": 2021,
+"million_km": 149.2
+},
+{
+"country": "LV",
+"energy": "DIE",
+"year": 2022,
+"million_km": 158.0
+},
+{
+"country": "LV",
+"energy": "DIE",
+"year": 2023,
+"million_km": 161.2
+},
+{
+"country": "LV",
+"energy": "DIE",
+"year": 2024,
+"million_km": 157.7
+},
+{
+"country": "MT",
+"energy": "DIE",
+"year": 2013,
+"million_km": 17.05
+},
+{
+"country": "MT",
+"energy": "DIE",
+"year": 2014,
+"million_km": 19.59
+},
+{
+"country": "MT",
+"energy": "DIE",
+"year": 2015,
+"million_km": 21.99
+},
+{
+"country": "MT",
+"energy": "DIE",
+"year": 2016,
+"million_km": 35.4
+},
+{
+"country": "MT",
+"energy": "DIE",
+"year": 2017,
+"million_km": 32.38
+},
+{
+"country": "MT",
+"energy": "DIE",
+"year": 2018,
+"million_km": 32.27
+},
+{
+"country": "MT",
+"energy": "DIE",
+"year": 2019,
+"million_km": 35.45
+},
+{
+"country": "MT",
+"energy": "DIE",
+"year": 2020,
+"million_km": 33.0
+},
+{
+"country": "MT",
+"energy": "DIE",
+"year": 2021,
+"million_km": 29.26
+},
+{
+"country": "MT",
+"energy": "DIE",
+"year": 2022,
+"million_km": 32.839
+},
+{
+"country": "MT",
+"energy": "DIE",
+"year": 2023,
+"million_km": 36.305
+},
+{
+"country": "MT",
+"energy": "DIE",
+"year": 2024,
+"million_km": 34.449
+},
+{
+"country": "NO",
+"energy": "DIE",
+"year": 2013,
+"million_km": 309.0
+},
+{
+"country": "NO",
+"energy": "DIE",
+"year": 2014,
+"million_km": 299.0
+},
+{
+"country": "NO",
+"energy": "DIE",
+"year": 2015,
+"million_km": 291.0
+},
+{
+"country": "NO",
+"energy": "DIE",
+"year": 2016,
+"million_km": 422.0
+},
+{
+"country": "NO",
+"energy": "DIE",
+"year": 2017,
+"million_km": 427.0
+},
+{
+"country": "NO",
+"energy": "DIE",
+"year": 2018,
+"million_km": 417.0
+},
+{
+"country": "NO",
+"energy": "DIE",
+"year": 2019,
+"million_km": 410.0
+},
+{
+"country": "NO",
+"energy": "DIE",
+"year": 2020,
+"million_km": 393.0
+},
+{
+"country": "NO",
+"energy": "DIE",
+"year": 2021,
+"million_km": 357.0
+},
+{
+"country": "NO",
+"energy": "DIE",
+"year": 2022,
+"million_km": 360.0
+},
+{
+"country": "NO",
+"energy": "DIE",
+"year": 2023,
+"million_km": 360.0
+},
+{
+"country": "NO",
+"energy": "DIE",
+"year": 2024,
+"million_km": 349.0
+},
+{
+"country": "SE",
+"energy": "DIE",
+"year": 2024,
+"million_km": 526.829
+},
+{
+"country": "SI",
+"energy": "DIE",
+"year": 2015,
+"million_km": 134.0
+},
+{
+"country": "SI",
+"energy": "DIE",
+"year": 2016,
+"million_km": 119.0
+},
+{
+"country": "SI",
+"energy": "DIE",
+"year": 2017,
+"million_km": 123.0
+},
+{
+"country": "SI",
+"energy": "DIE",
+"year": 2018,
+"million_km": 123.0
+},
+{
+"country": "SI",
+"energy": "DIE",
+"year": 2019,
+"million_km": 123.0
+},
+{
+"country": "SI",
+"energy": "DIE",
+"year": 2020,
+"million_km": 66.0
+},
+{
+"country": "SI",
+"energy": "DIE",
+"year": 2021,
+"million_km": 85.0
+},
+{
+"country": "SI",
+"energy": "DIE",
+"year": 2022,
+"million_km": 105.0
+},
+{
+"country": "SI",
+"energy": "DIE",
+"year": 2023,
+"million_km": 116.0
+},
+{
+"country": "SI",
+"energy": "DIE",
+"year": 2024,
+"million_km": 121.0
+},
+{
+"country": "TR",
+"energy": "DIE",
+"year": 2015,
+"million_km": 19422.223
+},
+{
+"country": "TR",
+"energy": "DIE",
+"year": 2016,
+"million_km": 19289.836
+},
+{
+"country": "TR",
+"energy": "DIE",
+"year": 2017,
+"million_km": 19931.805
+},
+{
+"country": "TR",
+"energy": "DIE",
+"year": 2018,
+"million_km": 20588.386
+},
+{
+"country": "TR",
+"energy": "DIE",
+"year": 2019,
+"million_km": 18872.944
+},
+{
+"country": "TR",
+"energy": "DIE",
+"year": 2020,
+"million_km": 16591.34
+},
+{
+"country": "TR",
+"energy": "DIE",
+"year": 2021,
+"million_km": 18509.741
+},
+{
+"country": "TR",
+"energy": "DIE",
+"year": 2022,
+"million_km": 19201.418
+},
+{
+"country": "TR",
+"energy": "DIE",
+"year": 2023,
+"million_km": 19613.392
+},
+{
+"country": "TR",
+"energy": "DIE",
+"year": 2024,
+"million_km": 19851.475
+},
+{
+"country": "CZ",
+"energy": "ELC",
+"year": 2022,
+"million_km": 3.219
+},
+{
+"country": "CZ",
+"energy": "ELC",
+"year": 2023,
+"million_km": 5.295
+},
+{
+"country": "CZ",
+"energy": "ELC",
+"year": 2024,
+"million_km": 5.92
+},
+{
+"country": "EE",
+"energy": "ELC",
+"year": 2023,
+"million_km": 0.0
+},
+{
+"country": "FR",
+"energy": "ELC",
+"year": 2013,
+"million_km": 8.95
+},
+{
+"country": "FR",
+"energy": "ELC",
+"year": 2014,
+"million_km": 9.172
+},
+{
+"country": "FR",
+"energy": "ELC",
+"year": 2015,
+"million_km": 9.38
+},
+{
+"country": "FR",
+"energy": "ELC",
+"year": 2016,
+"million_km": 10.772
+},
+{
+"country": "FR",
+"energy": "ELC",
+"year": 2017,
+"million_km": 11.352
+},
+{
+"country": "FR",
+"energy": "ELC",
+"year": 2018,
+"million_km": 9.379
+},
+{
+"country": "FR",
+"energy": "ELC",
+"year": 2019,
+"million_km": 11.038
+},
+{
+"country": "FR",
+"energy": "ELC",
+"year": 2020,
+"million_km": 15.309
+},
+{
+"country": "FR",
+"energy": "ELC",
+"year": 2021,
+"million_km": 29.88
+},
+{
+"country": "FR",
+"energy": "ELC",
+"year": 2022,
+"million_km": 45.286
+},
+{
+"country": "FR",
+"energy": "ELC",
+"year": 2023,
+"million_km": 61.41
+},
+{
+"country": "FR",
+"energy": "ELC",
+"year": 2024,
+"million_km": 79.58
+},
+{
+"country": "HR",
+"energy": "ELC",
+"year": 2019,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "ELC",
+"year": 2020,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "ELC",
+"year": 2021,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "ELC",
+"year": 2022,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "ELC",
+"year": 2023,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "ELC",
+"year": 2024,
+"million_km": 0.0
+},
+{
+"country": "IS",
+"energy": "ELC",
+"year": 2017,
+"million_km": 0.0
+},
+{
+"country": "IS",
+"energy": "ELC",
+"year": 2018,
+"million_km": 0.3
+},
+{
+"country": "IS",
+"energy": "ELC",
+"year": 2019,
+"million_km": 1.0
+},
+{
+"country": "IS",
+"energy": "ELC",
+"year": 2020,
+"million_km": 1.2
+},
+{
+"country": "LV",
+"energy": "ELC",
+"year": 2016,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "ELC",
+"year": 2017,
+"million_km": 0.05
+},
+{
+"country": "LV",
+"energy": "ELC",
+"year": 2018,
+"million_km": 0.1
+},
+{
+"country": "LV",
+"energy": "ELC",
+"year": 2019,
+"million_km": 0.33
+},
+{
+"country": "LV",
+"energy": "ELC",
+"year": 2020,
+"million_km": 0.4
+},
+{
+"country": "LV",
+"energy": "ELC",
+"year": 2021,
+"million_km": 0.7
+},
+{
+"country": "LV",
+"energy": "ELC",
+"year": 2022,
+"million_km": 1.8
+},
+{
+"country": "LV",
+"energy": "ELC",
+"year": 2023,
+"million_km": 2.2
+},
+{
+"country": "LV",
+"energy": "ELC",
+"year": 2024,
+"million_km": 4.2
+},
+{
+"country": "MT",
+"energy": "ELC",
+"year": 2013,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "ELC",
+"year": 2014,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "ELC",
+"year": 2015,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "ELC",
+"year": 2016,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "ELC",
+"year": 2017,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "ELC",
+"year": 2018,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "ELC",
+"year": 2019,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "ELC",
+"year": 2020,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "ELC",
+"year": 2021,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "ELC",
+"year": 2022,
+"million_km": 0.013
+},
+{
+"country": "MT",
+"energy": "ELC",
+"year": 2023,
+"million_km": 0.113
+},
+{
+"country": "MT",
+"energy": "ELC",
+"year": 2024,
+"million_km": 1.951
+},
+{
+"country": "NO",
+"energy": "ELC",
+"year": 2016,
+"million_km": 0.0
+},
+{
+"country": "NO",
+"energy": "ELC",
+"year": 2017,
+"million_km": 0.0
+},
+{
+"country": "NO",
+"energy": "ELC",
+"year": 2018,
+"million_km": 1.0
+},
+{
+"country": "NO",
+"energy": "ELC",
+"year": 2019,
+"million_km": 0.0
+},
+{
+"country": "NO",
+"energy": "ELC",
+"year": 2020,
+"million_km": 0.0
+},
+{
+"country": "NO",
+"energy": "ELC",
+"year": 2021,
+"million_km": 24.0
+},
+{
+"country": "NO",
+"energy": "ELC",
+"year": 2022,
+"million_km": 37.0
+},
+{
+"country": "NO",
+"energy": "ELC",
+"year": 2023,
+"million_km": 56.0
+},
+{
+"country": "NO",
+"energy": "ELC",
+"year": 2024,
+"million_km": 75.0
+},
+{
+"country": "SE",
+"energy": "ELC",
+"year": 2024,
+"million_km": 79.247
+},
+{
+"country": "SI",
+"energy": "ELC",
+"year": 2015,
+"million_km": 0.0
+},
+{
+"country": "SI",
+"energy": "ELC",
+"year": 2023,
+"million_km": 0.0
+},
+{
+"country": "SI",
+"energy": "ELC",
+"year": 2024,
+"million_km": 1.0
+},
+{
+"country": "TR",
+"energy": "ELC",
+"year": 2015,
+"million_km": 0.994
+},
+{
+"country": "TR",
+"energy": "ELC",
+"year": 2016,
+"million_km": 0.457
+},
+{
+"country": "TR",
+"energy": "ELC",
+"year": 2017,
+"million_km": 2.982
+},
+{
+"country": "TR",
+"energy": "ELC",
+"year": 2018,
+"million_km": 4.553
+},
+{
+"country": "TR",
+"energy": "ELC",
+"year": 2019,
+"million_km": 3.814
+},
+{
+"country": "TR",
+"energy": "ELC",
+"year": 2020,
+"million_km": 2.782
+},
+{
+"country": "TR",
+"energy": "ELC",
+"year": 2021,
+"million_km": 2.765
+},
+{
+"country": "TR",
+"energy": "ELC",
+"year": 2022,
+"million_km": 5.783
+},
+{
+"country": "TR",
+"energy": "ELC",
+"year": 2023,
+"million_km": 13.328
+},
+{
+"country": "TR",
+"energy": "ELC",
+"year": 2024,
+"million_km": 16.364
+},
+{
+"country": "CZ",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2022,
+"million_km": 0.301
+},
+{
+"country": "CZ",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2023,
+"million_km": 2.849
+},
+{
+"country": "CZ",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2024,
+"million_km": 2.72
+},
+{
+"country": "EE",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2023,
+"million_km": 2.0
+},
+{
+"country": "FR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2013,
+"million_km": 9.118
+},
+{
+"country": "FR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2014,
+"million_km": 14.713
+},
+{
+"country": "FR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2015,
+"million_km": 24.303
+},
+{
+"country": "FR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2016,
+"million_km": 59.109
+},
+{
+"country": "FR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2017,
+"million_km": 44.451
+},
+{
+"country": "FR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2018,
+"million_km": 49.276
+},
+{
+"country": "FR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2019,
+"million_km": 57.984
+},
+{
+"country": "FR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2020,
+"million_km": 67.322
+},
+{
+"country": "FR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2021,
+"million_km": 99.414
+},
+{
+"country": "FR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2022,
+"million_km": 104.505
+},
+{
+"country": "FR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2023,
+"million_km": 108.922
+},
+{
+"country": "FR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2024,
+"million_km": 117.07
+},
+{
+"country": "HR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2019,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2020,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2021,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2022,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2023,
+"million_km": 1.0
+},
+{
+"country": "HR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2024,
+"million_km": 1.0
+},
+{
+"country": "LV",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2016,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2017,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2018,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2019,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2020,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2021,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2022,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2023,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2024,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2014,
+"million_km": 0.25
+},
+{
+"country": "MT",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2015,
+"million_km": 0.08
+},
+{
+"country": "MT",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2016,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2017,
+"million_km": 0.04
+},
+{
+"country": "MT",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2018,
+"million_km": 0.13
+},
+{
+"country": "MT",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2019,
+"million_km": 0.02
+},
+{
+"country": "MT",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2020,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2021,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2022,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2023,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2024,
+"million_km": 0.0
+},
+{
+"country": "NO",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2016,
+"million_km": 4.0
+},
+{
+"country": "NO",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2017,
+"million_km": 4.0
+},
+{
+"country": "NO",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2018,
+"million_km": 4.0
+},
+{
+"country": "NO",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2019,
+"million_km": 4.0
+},
+{
+"country": "NO",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2020,
+"million_km": 4.0
+},
+{
+"country": "NO",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2021,
+"million_km": 12.0
+},
+{
+"country": "NO",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2022,
+"million_km": 11.0
+},
+{
+"country": "NO",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2023,
+"million_km": 12.0
+},
+{
+"country": "NO",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2024,
+"million_km": 12.0
+},
+{
+"country": "SE",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2024,
+"million_km": 3.676
+},
+{
+"country": "SI",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2015,
+"million_km": 0.0
+},
+{
+"country": "TR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2015,
+"million_km": 0.0
+},
+{
+"country": "TR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2016,
+"million_km": 0.0
+},
+{
+"country": "TR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2017,
+"million_km": 0.008
+},
+{
+"country": "TR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2018,
+"million_km": 0.058
+},
+{
+"country": "TR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2019,
+"million_km": 0.055
+},
+{
+"country": "TR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2020,
+"million_km": 0.002
+},
+{
+"country": "TR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2021,
+"million_km": 0.017
+},
+{
+"country": "TR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2022,
+"million_km": 0.199
+},
+{
+"country": "TR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2023,
+"million_km": 0.207
+},
+{
+"country": "TR",
+"energy": "ELC_DIE_HYB_PI",
+"year": 2024,
+"million_km": 0.077
+},
+{
+"country": "CZ",
+"energy": "LPG",
+"year": 2022,
+"million_km": 0.039
+},
+{
+"country": "CZ",
+"energy": "LPG",
+"year": 2023,
+"million_km": 0.014
+},
+{
+"country": "CZ",
+"energy": "LPG",
+"year": 2024,
+"million_km": 0.11
+},
+{
+"country": "EE",
+"energy": "LPG",
+"year": 2023,
+"million_km": 0.0
+},
+{
+"country": "FR",
+"energy": "LPG",
+"year": 2013,
+"million_km": 4.427
+},
+{
+"country": "FR",
+"energy": "LPG",
+"year": 2014,
+"million_km": 3.869
+},
+{
+"country": "FR",
+"energy": "LPG",
+"year": 2015,
+"million_km": 3.061
+},
+{
+"country": "FR",
+"energy": "LPG",
+"year": 2016,
+"million_km": 2.441
+},
+{
+"country": "FR",
+"energy": "LPG",
+"year": 2017,
+"million_km": 2.306
+},
+{
+"country": "FR",
+"energy": "LPG",
+"year": 2018,
+"million_km": 2.244
+},
+{
+"country": "FR",
+"energy": "LPG",
+"year": 2019,
+"million_km": 2.101
+},
+{
+"country": "FR",
+"energy": "LPG",
+"year": 2020,
+"million_km": 0.465
+},
+{
+"country": "FR",
+"energy": "LPG",
+"year": 2021,
+"million_km": 0.246
+},
+{
+"country": "FR",
+"energy": "LPG",
+"year": 2022,
+"million_km": 0.488
+},
+{
+"country": "FR",
+"energy": "LPG",
+"year": 2023,
+"million_km": 0.376
+},
+{
+"country": "FR",
+"energy": "LPG",
+"year": 2024,
+"million_km": 0.399
+},
+{
+"country": "HR",
+"energy": "LPG",
+"year": 2019,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "LPG",
+"year": 2020,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "LPG",
+"year": 2021,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "LPG",
+"year": 2022,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "LPG",
+"year": 2023,
+"million_km": 0.0
+},
+{
+"country": "HR",
+"energy": "LPG",
+"year": 2024,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "LPG",
+"year": 2016,
+"million_km": 0.4
+},
+{
+"country": "LV",
+"energy": "LPG",
+"year": 2017,
+"million_km": 0.25
+},
+{
+"country": "LV",
+"energy": "LPG",
+"year": 2018,
+"million_km": 0.1
+},
+{
+"country": "LV",
+"energy": "LPG",
+"year": 2019,
+"million_km": 0.5
+},
+{
+"country": "LV",
+"energy": "LPG",
+"year": 2020,
+"million_km": 0.3
+},
+{
+"country": "LV",
+"energy": "LPG",
+"year": 2021,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "LPG",
+"year": 2022,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "LPG",
+"year": 2023,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "LPG",
+"year": 2024,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "LPG",
+"year": 2013,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "LPG",
+"year": 2014,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "LPG",
+"year": 2015,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "LPG",
+"year": 2016,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "LPG",
+"year": 2017,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "LPG",
+"year": 2018,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "LPG",
+"year": 2019,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "LPG",
+"year": 2020,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "LPG",
+"year": 2021,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "LPG",
+"year": 2022,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "LPG",
+"year": 2023,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "LPG",
+"year": 2024,
+"million_km": 0.0
+},
+{
+"country": "NO",
+"energy": "LPG",
+"year": 2023,
+"million_km": 0.0
+},
+{
+"country": "SI",
+"energy": "LPG",
+"year": 2015,
+"million_km": 0.0
+},
+{
+"country": "TR",
+"energy": "LPG",
+"year": 2015,
+"million_km": 9.606
+},
+{
+"country": "TR",
+"energy": "LPG",
+"year": 2016,
+"million_km": 10.258
+},
+{
+"country": "TR",
+"energy": "LPG",
+"year": 2017,
+"million_km": 11.442
+},
+{
+"country": "TR",
+"energy": "LPG",
+"year": 2018,
+"million_km": 12.352
+},
+{
+"country": "TR",
+"energy": "LPG",
+"year": 2019,
+"million_km": 12.386
+},
+{
+"country": "TR",
+"energy": "LPG",
+"year": 2020,
+"million_km": 6.601
+},
+{
+"country": "TR",
+"energy": "LPG",
+"year": 2021,
+"million_km": 5.773
+},
+{
+"country": "TR",
+"energy": "LPG",
+"year": 2022,
+"million_km": 9.221
+},
+{
+"country": "TR",
+"energy": "LPG",
+"year": 2023,
+"million_km": 9.401
+},
+{
+"country": "TR",
+"energy": "LPG",
+"year": 2024,
+"million_km": 8.347
+},
+{
+"country": "CZ",
+"energy": "OTH",
+"year": 2022,
+"million_km": 5.843
+},
+{
+"country": "CZ",
+"energy": "OTH",
+"year": 2023,
+"million_km": 7.726
+},
+{
+"country": "CZ",
+"energy": "OTH",
+"year": 2024,
+"million_km": 2.31
+},
+{
+"country": "EE",
+"energy": "OTH",
+"year": 2023,
+"million_km": 0.0
+},
+{
+"country": "FR",
+"energy": "OTH",
+"year": 2013,
+"million_km": 0.805
+},
+{
+"country": "FR",
+"energy": "OTH",
+"year": 2014,
+"million_km": 0.741
+},
+{
+"country": "FR",
+"energy": "OTH",
+"year": 2015,
+"million_km": 0.633
+},
+{
+"country": "FR",
+"energy": "OTH",
+"year": 2016,
+"million_km": 0.537
+},
+{
+"country": "FR",
+"energy": "OTH",
+"year": 2017,
+"million_km": 0.539
+},
+{
+"country": "FR",
+"energy": "OTH",
+"year": 2018,
+"million_km": 0.502
+},
+{
+"country": "FR",
+"energy": "OTH",
+"year": 2019,
+"million_km": 0.532
+},
+{
+"country": "FR",
+"energy": "OTH",
+"year": 2020,
+"million_km": 2.114
+},
+{
+"country": "FR",
+"energy": "OTH",
+"year": 2021,
+"million_km": 5.894
+},
+{
+"country": "FR",
+"energy": "OTH",
+"year": 2022,
+"million_km": 10.978
+},
+{
+"country": "FR",
+"energy": "OTH",
+"year": 2023,
+"million_km": 20.831
+},
+{
+"country": "FR",
+"energy": "OTH",
+"year": 2024,
+"million_km": 31.29
+},
+{
+"country": "HR",
+"energy": "OTH",
+"year": 2019,
+"million_km": 5.0
+},
+{
+"country": "HR",
+"energy": "OTH",
+"year": 2020,
+"million_km": 5.0
+},
+{
+"country": "HR",
+"energy": "OTH",
+"year": 2021,
+"million_km": 5.0
+},
+{
+"country": "HR",
+"energy": "OTH",
+"year": 2022,
+"million_km": 6.0
+},
+{
+"country": "HR",
+"energy": "OTH",
+"year": 2023,
+"million_km": 4.0
+},
+{
+"country": "HR",
+"energy": "OTH",
+"year": 2024,
+"million_km": 2.0
+},
+{
+"country": "IE",
+"energy": "OTH",
+"year": 2022,
+"million_km": 11.0
+},
+{
+"country": "IE",
+"energy": "OTH",
+"year": 2023,
+"million_km": 16.0
+},
+{
+"country": "LV",
+"energy": "OTH",
+"year": 2013,
+"million_km": 1.3
+},
+{
+"country": "LV",
+"energy": "OTH",
+"year": 2014,
+"million_km": 0.5
+},
+{
+"country": "LV",
+"energy": "OTH",
+"year": 2015,
+"million_km": 0.3
+},
+{
+"country": "LV",
+"energy": "OTH",
+"year": 2016,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "OTH",
+"year": 2017,
+"million_km": 0.12
+},
+{
+"country": "LV",
+"energy": "OTH",
+"year": 2018,
+"million_km": 0.1
+},
+{
+"country": "LV",
+"energy": "OTH",
+"year": 2019,
+"million_km": 0.12
+},
+{
+"country": "LV",
+"energy": "OTH",
+"year": 2020,
+"million_km": 0.2
+},
+{
+"country": "LV",
+"energy": "OTH",
+"year": 2021,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "OTH",
+"year": 2022,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "OTH",
+"year": 2023,
+"million_km": 0.0
+},
+{
+"country": "LV",
+"energy": "OTH",
+"year": 2024,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "OTH",
+"year": 2013,
+"million_km": 0.3
+},
+{
+"country": "MT",
+"energy": "OTH",
+"year": 2014,
+"million_km": 0.05
+},
+{
+"country": "MT",
+"energy": "OTH",
+"year": 2015,
+"million_km": 0.07
+},
+{
+"country": "MT",
+"energy": "OTH",
+"year": 2016,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "OTH",
+"year": 2017,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "OTH",
+"year": 2018,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "OTH",
+"year": 2019,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "OTH",
+"year": 2020,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "OTH",
+"year": 2021,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "OTH",
+"year": 2022,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "OTH",
+"year": 2023,
+"million_km": 0.0
+},
+{
+"country": "MT",
+"energy": "OTH",
+"year": 2024,
+"million_km": 0.0
+},
+{
+"country": "NO",
+"energy": "OTH",
+"year": 2013,
+"million_km": 32.0
+},
+{
+"country": "NO",
+"energy": "OTH",
+"year": 2014,
+"million_km": 33.0
+},
+{
+"country": "NO",
+"energy": "OTH",
+"year": 2015,
+"million_km": 36.0
+},
+{
+"country": "NO",
+"energy": "OTH",
+"year": 2016,
+"million_km": 43.0
+},
+{
+"country": "NO",
+"energy": "OTH",
+"year": 2017,
+"million_km": 43.0
+},
+{
+"country": "NO",
+"energy": "OTH",
+"year": 2018,
+"million_km": 45.0
+},
+{
+"country": "NO",
+"energy": "OTH",
+"year": 2019,
+"million_km": 46.0
+},
+{
+"country": "NO",
+"energy": "OTH",
+"year": 2020,
+"million_km": 45.0
+},
+{
+"country": "NO",
+"energy": "OTH",
+"year": 2021,
+"million_km": 46.0
+},
+{
+"country": "NO",
+"energy": "OTH",
+"year": 2022,
+"million_km": 45.0
+},
+{
+"country": "NO",
+"energy": "OTH",
+"year": 2023,
+"million_km": 14.0
+},
+{
+"country": "NO",
+"energy": "OTH",
+"year": 2024,
+"million_km": 13.0
+},
+{
+"country": "SE",
+"energy": "OTH",
+"year": 2024,
+"million_km": 7.529
+},
+{
+"country": "SI",
+"energy": "OTH",
+"year": 2015,
+"million_km": 0.0
+},
+{
+"country": "SI",
+"energy": "OTH",
+"year": 2023,
+"million_km": 2.0
+},
+{
+"country": "SI",
+"energy": "OTH",
+"year": 2024,
+"million_km": 2.0
+},
+{
+"country": "TR",
+"energy": "OTH",
+"year": 2015,
+"million_km": 100.952
+},
+{
+"country": "TR",
+"energy": "OTH",
+"year": 2016,
+"million_km": 106.879
+},
+{
+"country": "TR",
+"energy": "OTH",
+"year": 2017,
+"million_km": 142.555
+},
+{
+"country": "TR",
+"energy": "OTH",
+"year": 2018,
+"million_km": 139.273
+},
+{
+"country": "TR",
+"energy": "OTH",
+"year": 2019,
+"million_km": 109.189
+},
+{
+"country": "TR",
+"energy": "OTH",
+"year": 2020,
+"million_km": 92.596
+},
+{
+"country": "TR",
+"energy": "OTH",
+"year": 2021,
+"million_km": 94.692
+},
+{
+"country": "TR",
+"energy": "OTH",
+"year": 2022,
+"million_km": 81.929
+},
+{
+"country": "TR",
+"energy": "OTH",
+"year": 2023,
+"million_km": 101.263
+},
+{
+"country": "TR",
+"energy": "OTH",
+"year": 2024,
+"million_km": 74.26
+},
+{
+"country": "BE",
+"energy": "TOTAL",
+"year": 2013,
+"million_km": 333.0
+},
+{
+"country": "BE",
+"energy": "TOTAL",
+"year": 2014,
+"million_km": 331.0
+},
+{
+"country": "BE",
+"energy": "TOTAL",
+"year": 2015,
+"million_km": 332.0
+},
+{
+"country": "BE",
+"energy": "TOTAL",
+"year": 2016,
+"million_km": 332.0
+},
+{
+"country": "BE",
+"energy": "TOTAL",
+"year": 2017,
+"million_km": 329.0
+},
+{
+"country": "BG",
+"energy": "TOTAL",
+"year": 2014,
+"million_km": 474.1
+},
+{
+"country": "BG",
+"energy": "TOTAL",
+"year": 2015,
+"million_km": 512.8
+},
+{
+"country": "BG",
+"energy": "TOTAL",
+"year": 2016,
+"million_km": 577.7
+},
+{
+"country": "BG",
+"energy": "TOTAL",
+"year": 2020,
+"million_km": 329.1
+},
+{
+"country": "BG",
+"energy": "TOTAL",
+"year": 2021,
+"million_km": 353.0
+},
+{
+"country": "BG",
+"energy": "TOTAL",
+"year": 2022,
+"million_km": 360.0
+},
+{
+"country": "BG",
+"energy": "TOTAL",
+"year": 2023,
+"million_km": 405.0
+},
+{
+"country": "BG",
+"energy": "TOTAL",
+"year": 2024,
+"million_km": 479.1
+},
+{
+"country": "CZ",
+"energy": "TOTAL",
+"year": 2022,
+"million_km": 852.287
+},
+{
+"country": "CZ",
+"energy": "TOTAL",
+"year": 2023,
+"million_km": 901.366
+},
+{
+"country": "CZ",
+"energy": "TOTAL",
+"year": 2024,
+"million_km": 922.63
+},
+{
+"country": "DE",
+"energy": "TOTAL",
+"year": 2013,
+"million_km": 4130.0
+},
+{
+"country": "DE",
+"energy": "TOTAL",
+"year": 2014,
+"million_km": 4240.0
+},
+{
+"country": "DE",
+"energy": "TOTAL",
+"year": 2015,
+"million_km": 4378.0
+},
+{
+"country": "DE",
+"energy": "TOTAL",
+"year": 2016,
+"million_km": 4515.0
+},
+{
+"country": "DE",
+"energy": "TOTAL",
+"year": 2017,
+"million_km": 4477.0
+},
+{
+"country": "DE",
+"energy": "TOTAL",
+"year": 2018,
+"million_km": 4486.0
+},
+{
+"country": "DE",
+"energy": "TOTAL",
+"year": 2019,
+"million_km": 4427.0
+},
+{
+"country": "DE",
+"energy": "TOTAL",
+"year": 2020,
+"million_km": 4075.0
+},
+{
+"country": "DE",
+"energy": "TOTAL",
+"year": 2021,
+"million_km": 3997.0
+},
+{
+"country": "DE",
+"energy": "TOTAL",
+"year": 2022,
+"million_km": 4176.0
+},
+{
+"country": "DE",
+"energy": "TOTAL",
+"year": 2023,
+"million_km": 4292.0
+},
+{
+"country": "DE",
+"energy": "TOTAL",
+"year": 2024,
+"million_km": 4357.0
+},
+{
+"country": "EE",
+"energy": "TOTAL",
+"year": 2023,
+"million_km": 164.5
+},
+{
+"country": "FR",
+"energy": "TOTAL",
+"year": 2013,
+"million_km": 856.039
+},
+{
+"country": "FR",
+"energy": "TOTAL",
+"year": 2014,
+"million_km": 881.67
+},
+{
+"country": "FR",
+"energy": "TOTAL",
+"year": 2015,
+"million_km": 922.632
+},
+{
+"country": "FR",
+"energy": "TOTAL",
+"year": 2016,
+"million_km": 932.814
+},
+{
+"country": "FR",
+"energy": "TOTAL",
+"year": 2017,
+"million_km": 891.448
+},
+{
+"country": "FR",
+"energy": "TOTAL",
+"year": 2018,
+"million_km": 936.11
+},
+{
+"country": "FR",
+"energy": "TOTAL",
+"year": 2019,
+"million_km": 994.893
+},
+{
+"country": "FR",
+"energy": "TOTAL",
+"year": 2020,
+"million_km": 910.448
+},
+{
+"country": "FR",
+"energy": "TOTAL",
+"year": 2021,
+"million_km": 1064.722
+},
+{
+"country": "FR",
+"energy": "TOTAL",
+"year": 2022,
+"million_km": 1078.536
+},
+{
+"country": "FR",
+"energy": "TOTAL",
+"year": 2023,
+"million_km": 1085.47
+},
+{
+"country": "FR",
+"energy": "TOTAL",
+"year": 2024,
+"million_km": 1117.637
+},
+{
+"country": "HR",
+"energy": "TOTAL",
+"year": 2019,
+"million_km": 277.0
+},
+{
+"country": "HR",
+"energy": "TOTAL",
+"year": 2020,
+"million_km": 198.0
+},
+{
+"country": "HR",
+"energy": "TOTAL",
+"year": 2021,
+"million_km": 207.0
+},
+{
+"country": "HR",
+"energy": "TOTAL",
+"year": 2022,
+"million_km": 249.0
+},
+{
+"country": "HR",
+"energy": "TOTAL",
+"year": 2023,
+"million_km": 268.0
+},
+{
+"country": "HR",
+"energy": "TOTAL",
+"year": 2024,
+"million_km": 301.0
+},
+{
+"country": "IE",
+"energy": "TOTAL",
+"year": 2017,
+"million_km": 361.0
+},
+{
+"country": "IS",
+"energy": "TOTAL",
+"year": 2017,
+"million_km": 12.0
+},
+{
+"country": "IS",
+"energy": "TOTAL",
+"year": 2018,
+"million_km": 148.0
+},
+{
+"country": "IS",
+"energy": "TOTAL",
+"year": 2020,
+"million_km": 21.0
+},
+{
+"country": "LV",
+"energy": "TOTAL",
+"year": 2013,
+"million_km": 209.3
+},
+{
+"country": "LV",
+"energy": "TOTAL",
+"year": 2014,
+"million_km": 220.1
+},
+{
+"country": "LV",
+"energy": "TOTAL",
+"year": 2015,
+"million_km": 217.9
+},
+{
+"country": "LV",
+"energy": "TOTAL",
+"year": 2016,
+"million_km": 220.5
+},
+{
+"country": "LV",
+"energy": "TOTAL",
+"year": 2017,
+"million_km": 221.2
+},
+{
+"country": "LV",
+"energy": "TOTAL",
+"year": 2018,
+"million_km": 215.3
+},
+{
+"country": "LV",
+"energy": "TOTAL",
+"year": 2019,
+"million_km": 205.7
+},
+{
+"country": "LV",
+"energy": "TOTAL",
+"year": 2020,
+"million_km": 167.0
+},
+{
+"country": "LV",
+"energy": "TOTAL",
+"year": 2021,
+"million_km": 150.4
+},
+{
+"country": "LV",
+"energy": "TOTAL",
+"year": 2022,
+"million_km": 161.2
+},
+{
+"country": "LV",
+"energy": "TOTAL",
+"year": 2023,
+"million_km": 166.0
+},
+{
+"country": "LV",
+"energy": "TOTAL",
+"year": 2024,
+"million_km": 165.1
+},
+{
+"country": "MT",
+"energy": "TOTAL",
+"year": 2013,
+"million_km": 17.35
+},
+{
+"country": "MT",
+"energy": "TOTAL",
+"year": 2014,
+"million_km": 19.89
+},
+{
+"country": "MT",
+"energy": "TOTAL",
+"year": 2015,
+"million_km": 22.14
+},
+{
+"country": "MT",
+"energy": "TOTAL",
+"year": 2016,
+"million_km": 35.4
+},
+{
+"country": "MT",
+"energy": "TOTAL",
+"year": 2017,
+"million_km": 32.42
+},
+{
+"country": "MT",
+"energy": "TOTAL",
+"year": 2018,
+"million_km": 32.4
+},
+{
+"country": "MT",
+"energy": "TOTAL",
+"year": 2019,
+"million_km": 35.47
+},
+{
+"country": "MT",
+"energy": "TOTAL",
+"year": 2020,
+"million_km": 33.0
+},
+{
+"country": "MT",
+"energy": "TOTAL",
+"year": 2021,
+"million_km": 29.26
+},
+{
+"country": "MT",
+"energy": "TOTAL",
+"year": 2022,
+"million_km": 32.85
+},
+{
+"country": "MT",
+"energy": "TOTAL",
+"year": 2023,
+"million_km": 36.418
+},
+{
+"country": "MT",
+"energy": "TOTAL",
+"year": 2024,
+"million_km": 36.401
+},
+{
+"country": "NL",
+"energy": "TOTAL",
+"year": 2013,
+"million_km": 503.0
+},
+{
+"country": "NL",
+"energy": "TOTAL",
+"year": 2014,
+"million_km": 485.0
+},
+{
+"country": "NL",
+"energy": "TOTAL",
+"year": 2015,
+"million_km": 480.0
+},
+{
+"country": "NL",
+"energy": "TOTAL",
+"year": 2016,
+"million_km": 465.0
+},
+{
+"country": "NL",
+"energy": "TOTAL",
+"year": 2017,
+"million_km": 495.0
+},
+{
+"country": "NL",
+"energy": "TOTAL",
+"year": 2018,
+"million_km": 471.0
+},
+{
+"country": "NL",
+"energy": "TOTAL",
+"year": 2019,
+"million_km": 466.0
+},
+{
+"country": "NL",
+"energy": "TOTAL",
+"year": 2020,
+"million_km": 435.0
+},
+{
+"country": "NL",
+"energy": "TOTAL",
+"year": 2021,
+"million_km": 425.0
+},
+{
+"country": "NL",
+"energy": "TOTAL",
+"year": 2022,
+"million_km": 398.0
+},
+{
+"country": "NL",
+"energy": "TOTAL",
+"year": 2023,
+"million_km": 381.0
+},
+{
+"country": "NL",
+"energy": "TOTAL",
+"year": 2024,
+"million_km": 405.0
+},
+{
+"country": "NO",
+"energy": "TOTAL",
+"year": 2013,
+"million_km": 342.0
+},
+{
+"country": "NO",
+"energy": "TOTAL",
+"year": 2014,
+"million_km": 332.0
+},
+{
+"country": "NO",
+"energy": "TOTAL",
+"year": 2015,
+"million_km": 327.0
+},
+{
+"country": "NO",
+"energy": "TOTAL",
+"year": 2016,
+"million_km": 469.0
+},
+{
+"country": "NO",
+"energy": "TOTAL",
+"year": 2017,
+"million_km": 474.0
+},
+{
+"country": "NO",
+"energy": "TOTAL",
+"year": 2018,
+"million_km": 468.0
+},
+{
+"country": "NO",
+"energy": "TOTAL",
+"year": 2019,
+"million_km": 460.0
+},
+{
+"country": "NO",
+"energy": "TOTAL",
+"year": 2020,
+"million_km": 443.0
+},
+{
+"country": "NO",
+"energy": "TOTAL",
+"year": 2021,
+"million_km": 439.0
+},
+{
+"country": "NO",
+"energy": "TOTAL",
+"year": 2022,
+"million_km": 454.0
+},
+{
+"country": "NO",
+"energy": "TOTAL",
+"year": 2023,
+"million_km": 470.0
+},
+{
+"country": "NO",
+"energy": "TOTAL",
+"year": 2024,
+"million_km": 474.0
+},
+{
+"country": "SE",
+"energy": "TOTAL",
+"year": 2024,
+"million_km": 813.098
+},
+{
+"country": "SI",
+"energy": "TOTAL",
+"year": 2015,
+"million_km": 139.0
+},
+{
+"country": "SI",
+"energy": "TOTAL",
+"year": 2016,
+"million_km": 124.0
+},
+{
+"country": "SI",
+"energy": "TOTAL",
+"year": 2017,
+"million_km": 129.0
+},
+{
+"country": "SI",
+"energy": "TOTAL",
+"year": 2018,
+"million_km": 128.0
+},
+{
+"country": "SI",
+"energy": "TOTAL",
+"year": 2019,
+"million_km": 130.0
+},
+{
+"country": "SI",
+"energy": "TOTAL",
+"year": 2020,
+"million_km": 70.0
+},
+{
+"country": "SI",
+"energy": "TOTAL",
+"year": 2021,
+"million_km": 91.0
+},
+{
+"country": "SI",
+"energy": "TOTAL",
+"year": 2022,
+"million_km": 112.0
+},
+{
+"country": "SI",
+"energy": "TOTAL",
+"year": 2023,
+"million_km": 123.0
+},
+{
+"country": "SI",
+"energy": "TOTAL",
+"year": 2024,
+"million_km": 129.0
+},
+{
+"country": "TR",
+"energy": "TOTAL",
+"year": 2015,
+"million_km": 19690.265
+},
+{
+"country": "TR",
+"energy": "TOTAL",
+"year": 2016,
+"million_km": 19603.216
+},
+{
+"country": "TR",
+"energy": "TOTAL",
+"year": 2017,
+"million_km": 20291.142
+},
+{
+"country": "TR",
+"energy": "TOTAL",
+"year": 2018,
+"million_km": 20955.197
+},
+{
+"country": "TR",
+"energy": "TOTAL",
+"year": 2019,
+"million_km": 19193.399
+},
+{
+"country": "TR",
+"energy": "TOTAL",
+"year": 2020,
+"million_km": 16871.246
+},
+{
+"country": "TR",
+"energy": "TOTAL",
+"year": 2021,
+"million_km": 18806.016
+},
+{
+"country": "TR",
+"energy": "TOTAL",
+"year": 2022,
+"million_km": 19544.387
+},
+{
+"country": "TR",
+"energy": "TOTAL",
+"year": 2023,
+"million_km": 20016.365
+},
+{
+"country": "TR",
+"energy": "TOTAL",
+"year": 2024,
+"million_km": 20196.731
+}
+]
+}

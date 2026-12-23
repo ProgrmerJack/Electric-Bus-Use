@@ -1,0 +1,45 @@
+{
+ "fleets": {
+  "diesel": {
+   "buses": 35,
+   "miles_per_bus": 52719.05714,
+   "ready": 0.8921,
+   "miles_between_road_calls": 14761.336
+  },
+  "hybrid": {
+   "buses": 25,
+   "miles_per_bus": 44548.68,
+   "ready": 0.8559,
+   "miles_between_road_calls": 7843.077465
+  },
+  "hydrogen": {
+   "buses": 30,
+   "miles_per_bus": 27508.3,
+   "ready": 0.5737,
+   "miles_between_road_calls": 5393.784314
+  },
+  "battery-electric": {
+   "buses": 28,
+   "miles_per_bus": 15925.75,
+   "ready": 0.6519,
+   "miles_between_road_calls": 5791.181818
+  }
+ },
+ "against_diesel": {
+  "hybrid": {
+   "distance": 0.8450204236,
+   "ready": 0.9594215895,
+   "share_of_gap_from_readiness": 0.2459978887
+  },
+  "hydrogen": {
+   "distance": 0.5217904396,
+   "ready": 0.6430893398,
+   "share_of_gap_from_readiness": 0.6786762993
+  },
+  "battery-electric": {
+   "distance": 0.3020871553,
+   "ready": 0.730747674,
+   "share_of_gap_from_readiness": 0.2620523408
+  }
+ }
+}

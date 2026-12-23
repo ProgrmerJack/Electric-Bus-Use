@@ -1,0 +1,453 @@
+{
+ "sampled_days": 33,
+ "first_day": "2021-02-23",
+ "last_day": "2026-12-06",
+ "ebusco": {
+  "main": {
+   "both": {
+    "out_by_noon": {
+     "ratio": 0.9757828994,
+     "low": 0.9255852088,
+     "high": 1.028702985,
+     "log": -0.0245151565,
+     "se": 0.02694588107
+    },
+    "minutes_before_noon": {
+     "ratio": 0.955668401,
+     "low": 0.8995572239,
+     "high": 1.015279594,
+     "log": -0.04534428698,
+     "se": 0.03087159345
+    },
+    "buses": 236,
+    "vdl_buses_compared": 154,
+    "days_before": 14,
+    "days_after": 16
+   },
+   "groningen_drenthe": {
+    "out_by_noon": {
+     "ratio": 1.142085704,
+     "low": 1.038928162,
+     "high": 1.255485994,
+     "log": 0.132856156,
+     "se": 0.04829927962
+    },
+    "minutes_before_noon": {
+     "ratio": 1.230573627,
+     "low": 1.103992476,
+     "high": 1.371668272,
+     "log": 0.207480424,
+     "se": 0.05538127129
+    },
+    "buses": 60,
+    "vdl_buses_compared": 44,
+    "days_before": 13,
+    "days_after": 16
+   },
+   "connexxion": {
+    "out_by_noon": {
+     "ratio": 0.9132335938,
+     "low": 0.8585691798,
+     "high": 0.9713784473,
+     "log": -0.09076357813,
+     "se": 0.03149206203
+    },
+    "minutes_before_noon": {
+     "ratio": 0.8759671625,
+     "low": 0.8171526494,
+     "high": 0.9390148467,
+     "log": -0.1324266745,
+     "se": 0.03546055394
+    },
+    "buses": 176,
+    "vdl_buses_compared": 110,
+    "days_before": 14,
+    "days_after": 16
+   }
+  },
+  "2024 only": {
+   "both": {
+    "out_by_noon": {
+     "ratio": 0.9693083546,
+     "low": 0.8995851806,
+     "high": 1.044435487,
+     "log": -0.03117249832,
+     "se": 0.03808624184
+    },
+    "minutes_before_noon": {
+     "ratio": 0.9362496156,
+     "low": 0.8586648113,
+     "high": 1.020844608,
+     "log": -0.06587315467,
+     "se": 0.04413443188
+    },
+    "buses": 216,
+    "vdl_buses_compared": 144,
+    "days_before": 14,
+    "days_after": 5
+   },
+   "groningen_drenthe": {
+    "out_by_noon": {
+     "ratio": 1.233335472,
+     "low": 1.079044581,
+     "high": 1.409688175,
+     "log": 0.2097222649,
+     "se": 0.06818686855
+    },
+    "minutes_before_noon": {
+     "ratio": 1.291941509,
+     "low": 1.098575995,
+     "high": 1.519342195,
+     "log": 0.256146133,
+     "se": 0.08272007242
+    },
+    "buses": 60,
+    "vdl_buses_compared": 44,
+    "days_before": 13,
+    "days_after": 5
+   },
+   "connexxion": {
+    "out_by_noon": {
+     "ratio": 0.8749425077,
+     "low": 0.8020901085,
+     "high": 0.9544119589,
+     "log": -0.1335971003,
+     "se": 0.04435572569
+    },
+    "minutes_before_noon": {
+     "ratio": 0.8415734884,
+     "low": 0.7619833934,
+     "high": 0.929476866,
+     "log": -0.1724819389,
+     "se": 0.05068805004
+    },
+    "buses": 156,
+    "vdl_buses_compared": 100,
+    "days_before": 14,
+    "days_after": 5
+   }
+  },
+  "August 2024 to July 2025": {
+   "both": {
+    "out_by_noon": {
+     "ratio": 0.9416582199,
+     "low": 0.8764322607,
+     "high": 1.011738434,
+     "log": -0.06011289409,
+     "se": 0.03662396295
+    },
+    "minutes_before_noon": {
+     "ratio": 0.957536492,
+     "low": 0.8832755914,
+     "high": 1.038040836,
+     "log": -0.04339144692,
+     "se": 0.0411870266
+    },
+    "buses": 216,
+    "vdl_buses_compared": 144,
+    "days_before": 14,
+    "days_after": 5
+   },
+   "groningen_drenthe": {
+    "out_by_noon": {
+     "ratio": 1.291881362,
+     "low": 1.12414193,
+     "high": 1.484650123,
+     "log": 0.2560995763,
+     "se": 0.07095895946
+    },
+    "minutes_before_noon": {
+     "ratio": 1.426328067,
+     "low": 1.217363439,
+     "high": 1.671162195,
+     "log": 0.3551033568,
+     "se": 0.08082446558
+    },
+    "buses": 60,
+    "vdl_buses_compared": 44,
+    "days_before": 13,
+    "days_after": 5
+   },
+   "connexxion": {
+    "out_by_noon": {
+     "ratio": 0.8262392189,
+     "low": 0.7635480534,
+     "high": 0.8940776469,
+     "log": -0.1908709361,
+     "se": 0.04025932747
+    },
+    "minutes_before_noon": {
+     "ratio": 0.8366626383,
+     "low": 0.7649118591,
+     "high": 0.9151438327,
+     "log": -0.1783343503,
+     "se": 0.04574506042
+    },
+    "buses": 156,
+    "vdl_buses_compared": 100,
+    "days_before": 14,
+    "days_after": 5
+   }
+  },
+  "from October 2024, before to June 2024": {
+   "both": {
+    "out_by_noon": {
+     "ratio": 0.9929578526,
+     "low": 0.9428406821,
+     "high": 1.045739027,
+     "log": -0.007067060358,
+     "se": 0.02642392767
+    },
+    "minutes_before_noon": {
+     "ratio": 0.9875362697,
+     "low": 0.9297295399,
+     "high": 1.048937182,
+     "log": -0.01254205408,
+     "se": 0.03077525425
+    },
+    "buses": 236,
+    "vdl_buses_compared": 154,
+    "days_before": 20,
+    "days_after": 12
+   },
+   "groningen_drenthe": {
+    "out_by_noon": {
+     "ratio": 1.12,
+     "low": 1.010381738,
+     "high": 1.241510958,
+     "log": 0.1133286853,
+     "se": 0.05255125866
+    },
+    "minutes_before_noon": {
+     "ratio": 1.202742073,
+     "low": 1.05997985,
+     "high": 1.36473207,
+     "log": 0.184604011,
+     "se": 0.06446638398
+    },
+    "buses": 60,
+    "vdl_buses_compared": 44,
+    "days_before": 19,
+    "days_after": 12
+   },
+   "connexxion": {
+    "out_by_noon": {
+     "ratio": 0.9447901776,
+     "low": 0.891344633,
+     "high": 1.001440348,
+     "log": -0.05679241044,
+     "se": 0.0297100624
+    },
+    "minutes_before_noon": {
+     "ratio": 0.9237248318,
+     "low": 0.8641087319,
+     "high": 0.9874539319,
+     "log": -0.07934105281,
+     "se": 0.03403858073
+    },
+    "buses": 176,
+    "vdl_buses_compared": 110,
+    "days_before": 20,
+    "days_after": 12
+   }
+  },
+  "from 2025": {
+   "both": {
+    "out_by_noon": {
+     "ratio": 0.9783984089,
+     "low": 0.9241923229,
+     "high": 1.035783811,
+     "log": -0.02183832083,
+     "se": 0.02907998292
+    },
+    "minutes_before_noon": {
+     "ratio": 0.9641798478,
+     "low": 0.9019871784,
+     "high": 1.030660747,
+     "log": -0.03647743765,
+     "se": 0.03401915104
+    },
+    "buses": 236,
+    "vdl_buses_compared": 154,
+    "days_before": 14,
+    "days_after": 11
+   },
+   "groningen_drenthe": {
+    "out_by_noon": {
+     "ratio": 1.102663599,
+     "low": 0.9946404072,
+     "high": 1.22241868,
+     "log": 0.09772870673,
+     "se": 0.05260342534
+    },
+    "minutes_before_noon": {
+     "ratio": 1.205070035,
+     "low": 1.06663745,
+     "high": 1.361468968,
+     "log": 0.1865376854,
+     "se": 0.06225844661
+    },
+    "buses": 60,
+    "vdl_buses_compared": 44,
+    "days_before": 13,
+    "days_after": 11
+   },
+   "connexxion": {
+    "out_by_noon": {
+     "ratio": 0.9308194581,
+     "low": 0.8702661344,
+     "high": 0.9955860965,
+     "log": -0.07168994304,
+     "se": 0.03431952523
+    },
+    "minutes_before_noon": {
+     "ratio": 0.8930692571,
+     "low": 0.8268398551,
+     "high": 0.9646035966,
+     "log": -0.1130911456,
+     "se": 0.03931280754
+    },
+    "buses": 176,
+    "vdl_buses_compared": 110,
+    "days_before": 14,
+    "days_after": 11
+   }
+  }
+ },
+ "share_out_by_noon": {
+  "Ebusco": {
+   "before": 0.7220788795,
+   "after": 0.6870805369
+  },
+  "VDL": {
+   "before": 0.7175456389,
+   "after": 0.6933164129
+  }
+ },
+ "van_hool": {
+  "out_by_noon": {
+   "ratio": 1.109405363,
+   "low": 0.9743141376,
+   "high": 1.263227344,
+   "log": 0.1038241631,
+   "se": 0.06624778941
+  },
+  "minutes_before_noon": {
+   "ratio": 1.147136066,
+   "low": 0.9819515567,
+   "high": 1.340108019,
+   "log": 0.1372684592,
+   "se": 0.07932742976
+  },
+  "buses": 30,
+  "vdl_buses_compared": 44,
+  "days_before": 17,
+  "days_after": 15
+ },
+ "van_hool_without_its_first_year": {
+  "out_by_noon": {
+   "ratio": 1.050447634,
+   "low": 0.9182103466,
+   "high": 1.20172925,
+   "log": 0.04921639135,
+   "se": 0.068645495
+  },
+  "minutes_before_noon": {
+   "ratio": 1.090419186,
+   "low": 0.9250926585,
+   "high": 1.285291792,
+   "log": 0.08656219637,
+   "se": 0.08388957729
+  },
+  "buses": 30,
+  "vdl_buses_compared": 44,
+  "days_before": 13,
+  "days_after": 15
+ },
+ "by_year": {
+  "ebusco": {
+   "2021": {
+    "ratio": 1.084106546,
+    "low": 0.9897789317,
+    "high": 1.187423743,
+    "log": 0.08075618812,
+    "se": 0.04644380111
+   },
+   "2022": {
+    "ratio": 1.037745419,
+    "low": 0.95852359,
+    "high": 1.123514921,
+    "log": 0.03705049387,
+    "se": 0.04051612209
+   },
+   "2023": {
+    "ratio": 1.0,
+    "low": 1.0,
+    "high": 1.0
+   },
+   "2024": {
+    "ratio": 1.022827385,
+    "low": 0.9425174302,
+    "high": 1.109980385,
+    "log": 0.02257073881,
+    "se": 0.04172020668
+   },
+   "2025": {
+    "ratio": 1.022093992,
+    "low": 0.9424460279,
+    "high": 1.108473162,
+    "log": 0.0218534564,
+    "se": 0.04139289926
+   },
+   "2026": {
+    "ratio": 1.041679715,
+    "low": 0.9664187571,
+    "high": 1.122801706,
+    "log": 0.04083452092,
+    "se": 0.03826151206
+   }
+  },
+  "van_hool": {
+   "2021": {
+    "ratio": 0.5982429229,
+    "low": 0.3894787788,
+    "high": 0.9189065343,
+    "log": -0.513758382,
+    "se": 0.2189732227
+   },
+   "2022": {
+    "ratio": 0.969878678,
+    "low": 0.8085360424,
+    "high": 1.163417091,
+    "log": -0.03058428953,
+    "se": 0.09282945514
+   },
+   "2023": {
+    "ratio": 1.0,
+    "low": 1.0,
+    "high": 1.0
+   },
+   "2024": {
+    "ratio": 1.147614761,
+    "low": 0.9302997695,
+    "high": 1.415693827,
+    "log": 0.137685668,
+    "se": 0.1071092245
+   },
+   "2025": {
+    "ratio": 0.7543767622,
+    "low": 0.5829616345,
+    "high": 0.9761951141,
+    "log": -0.2818633512,
+    "se": 0.131515587
+   },
+   "2026": {
+    "ratio": 1.136963696,
+    "low": 0.9121604965,
+    "high": 1.417169952,
+    "log": 0.1283612849,
+    "se": 0.1123982685
+   }
+  }
+ }
+}

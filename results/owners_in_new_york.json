@@ -1,0 +1,283 @@
+{
+ "electric_over_other": {
+  "private": {
+   "ratio": 1.058893042,
+   "low": 1.01337926,
+   "high": 1.10645098,
+   "log": 0.05722406288,
+   "se": 0.02236795748
+  },
+  "ride-hail": {
+   "ratio": 0.8605299302,
+   "low": 0.8107313131,
+   "high": 0.9133873933,
+   "log": -0.1502068816,
+   "se": 0.03035022372
+  },
+  "government": {
+   "ratio": 0.857400204,
+   "low": 0.730111268,
+   "high": 1.006880926,
+   "log": -0.1538504868,
+   "se": 0.0818215052
+  },
+  "stations": 572
+ },
+ "by_make": {
+  "private Teslas": {
+   "ratio": 1.118826713,
+   "low": 1.0514524,
+   "high": 1.190518196,
+   "log": 0.1122805589,
+   "se": 0.03162122651
+  },
+  "private cars of other makes": {
+   "ratio": 0.9021389748,
+   "low": 0.8383584965,
+   "high": 0.9707717322,
+   "log": -0.1029866967,
+   "se": 0.0373309689
+  },
+  "ride-hail": {
+   "ratio": 0.8602662831,
+   "low": 0.8104308601,
+   "high": 0.913166211,
+   "log": -0.1505133062,
+   "se": 0.03038292996
+  },
+  "government": {
+   "ratio": 0.8574002045,
+   "low": 0.7301112684,
+   "high": 1.006880927,
+   "log": -0.1538504863,
+   "se": 0.08182150519
+  },
+  "stations": 572
+ },
+ "without_regions": {
+  "private": {
+   "ratio": 1.021352089,
+   "low": 0.9677896449,
+   "high": 1.077878954,
+   "log": 0.02112732733,
+   "se": 0.02742584612
+  },
+  "ride-hail": {
+   "ratio": 0.8629204416,
+   "low": 0.812938173,
+   "high": 0.9159757942,
+   "log": -0.1474327803,
+   "se": 0.0303786021
+  },
+  "government": {
+   "ratio": 0.7214515913,
+   "low": 0.6305094962,
+   "high": 0.8255107999,
+   "log": -0.3264899975,
+   "se": 0.06859894898
+  },
+  "stations": 572
+ },
+ "same_station": {
+  "private": {
+   "ratio": 1.052588162,
+   "low": 1.018400564,
+   "high": 1.087923434,
+   "log": 0.05125204745,
+   "se": 0.01668218923
+  },
+  "ride-hail": {
+   "ratio": 0.8724684603,
+   "low": 0.8276506245,
+   "high": 0.919713212,
+   "log": -0.1364287742,
+   "se": 0.02664372271
+  },
+  "government": {
+   "ratio": 0.7639339799,
+   "low": 0.5760989201,
+   "high": 1.013012011,
+   "log": -0.2692739073,
+   "se": 0.1425780955
+  },
+  "stations": 125
+ },
+ "with_police_models": {
+  "private": {
+   "ratio": 1.056840346,
+   "low": 1.01087301,
+   "high": 1.104897951,
+   "log": 0.05528365122,
+   "se": 0.02265928925
+  },
+  "ride-hail": {
+   "ratio": 0.8608195431,
+   "low": 0.8111931747,
+   "high": 0.9134819042,
+   "log": -0.1498703864,
+   "se": 0.03025632782
+  },
+  "government": {
+   "ratio": 0.6491241679,
+   "low": 0.5281848315,
+   "high": 0.7977551801,
+   "log": -0.4321312586,
+   "se": 0.1050576048
+  },
+  "stations": 930
+ },
+ "as_in_massachusetts": {
+  "government": {
+   "ratio": 0.5278809444,
+   "low": 0.4443856879,
+   "high": 0.6270640551,
+   "log": -0.6388845047,
+   "se": 0.087715903,
+   "agencies": 809
+  },
+  "government_without_police_models": {
+   "ratio": 0.6970337547,
+   "low": 0.5926618899,
+   "high": 0.819786228,
+   "log": -0.3609214409,
+   "se": 0.08253701826,
+   "agencies": 447
+  },
+  "government_without_police_models_by_body_type": {
+   "ratio": 0.8793787478,
+   "low": 0.7500202771,
+   "high": 1.0310481,
+   "log": -0.1285395893,
+   "se": 0.0809625372,
+   "agencies": 447
+  },
+  "private": {
+   "ratio": 1.046891496,
+   "low": 1.000248901,
+   "high": 1.09570908,
+   "log": 0.04582529284,
+   "se": 0.02280713502,
+   "agencies": 64
+  }
+ },
+ "share_of_teslas": {
+  "government": 0.01616628176,
+  "private": 0.7051826678,
+  "ride-hail": 0.4526265672
+ },
+ "most_common_models_of_governments": {
+  "Chevrolet Bolt EV": 326,
+  "Ford Mustang Mach-E": 52,
+  "Nissan Leaf": 22,
+  "Chevrolet Bolt EUV": 16
+ },
+ "government_over_private": {
+  "all": {
+   "ratio": 0.8097137,
+   "low": 0.6854280689,
+   "high": 0.9565354933,
+   "log": -0.2110745506,
+   "se": 0.08484031142
+  },
+  "without_teslas": {
+   "ratio": 0.9406589194,
+   "low": 0.7848254947,
+   "high": 1.127434326,
+   "log": -0.06117467122,
+   "se": 0.09221358487
+  },
+  "most_common_models_of_governments": {
+   "ratio": 0.8602690444,
+   "low": 0.7063847239,
+   "high": 1.047676717,
+   "log": -0.1505100963,
+   "se": 0.1003419839
+  }
+ },
+ "government_over_ride_hail": {
+  "ratio": 0.9963630244,
+  "low": 0.8394007402,
+  "high": 1.182676198,
+  "log": -0.003643605461,
+  "se": 0.0872771564
+ },
+ "vehicles": {
+  "government": {
+   "electric": {
+    "vehicles": 433,
+    "miles_a_year": 5362.833665
+   },
+   "other": {
+    "vehicles": 1031,
+    "miles_a_year": 7836.647254
+   },
+   "share_hybrid_of_others": 0.08050436469
+  },
+  "private": {
+   "electric": {
+    "vehicles": 3531,
+    "miles_a_year": 9766.960804
+   },
+   "other": {
+    "vehicles": 76990,
+    "miles_a_year": 9477.264737
+   },
+   "share_hybrid_of_others": 0.08045200675
+  },
+  "ride-hail": {
+   "electric": {
+    "vehicles": 6301,
+    "miles_a_year": 30308.27645
+   },
+   "other": {
+    "vehicles": 18250,
+    "miles_a_year": 34467.2977
+   },
+   "share_hybrid_of_others": 0.3153424658
+  }
+ },
+ "same_model": {
+  "Chevrolet Bolt EV": {
+   "private": {
+    "vehicles": 293,
+    "miles_a_year": 10293.23467
+   },
+   "ride-hail": {
+    "vehicles": 92,
+    "miles_a_year": 25079.80807
+   },
+   "government": {
+    "vehicles": 326,
+    "miles_a_year": 4833.627902
+   }
+  },
+  "Nissan Leaf": {
+   "private": {
+    "vehicles": 174,
+    "miles_a_year": 7588.641333
+   },
+   "ride-hail": {
+    "vehicles": 108,
+    "miles_a_year": 21321.02336
+   },
+   "government": {
+    "vehicles": 22,
+    "miles_a_year": 3378.549928
+   }
+  },
+  "Ford Mustang Mach-E": {
+   "private": {
+    "vehicles": 386,
+    "miles_a_year": 11111.79869
+   },
+   "ride-hail": {
+    "vehicles": 124,
+    "miles_a_year": 31448.98632
+   },
+   "government": {
+    "vehicles": 52,
+    "miles_a_year": 9604.818966
+   }
+  }
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "source": "Finnish Transport and Communications Agency, statistics database, tables 030_ensirek_tau_103 (first registrations, buses and coaches, mainland Finland) and 040_kanta_tau_104 (vehicles in traffic, buses and coaches, electricity), read 2026-12-22",
+ "first_registrations": {
+  "2014": 691,
+  "2015": 526,
+  "2016": 586,
+  "2017": 514,
+  "2018": 475,
+  "2019": 593
+ },
+ "electric_buses_in_traffic": {
+  "2016Q4": 13,
+  "2017Q4": 22,
+  "2018Q4": 21,
+  "2019Q4": 62,
+  "2020Q4": 87,
+  "2021Q4": 271,
+  "2022Q4": 550,
+  "2023Q4": 653,
+  "2024Q4": 962,
+  "2025Q4": 1106,
+  "2026Q3": 1284
+ }
+}
