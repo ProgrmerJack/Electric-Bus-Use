@@ -106,6 +106,7 @@ def since_purchase():
     rows = [
         ('2017–2022', r['all_makers']),
         ('2017–2022 without Proterra', r['without_proterra']),
+        ('2022–2024', r['built_2022_to_2024']),
         *r['by_build_year'].items(),
     ]
     gone = r['share_gone_by_2025_built_2017_2019']
@@ -488,8 +489,8 @@ def one_week():
 
     def us_ratios(x):
         days, hours = (x['electric_over_other'][m] for m in measures[:2])
-        left_out = '–'.join(two(y) for y in days['without_one_city'])
-        return f'days {with_interval(days)}, or {left_out} without any one city, and hours {with_interval(hours)}'
+        of_these = (interval(y['among_these_buses']) for y in (days, hours))
+        return f'days {with_interval(days)} and hours {with_interval(hours)}, among these buses alone {" and ".join(of_these)}'
 
     parts = ', '.join(f'{ALL_FLEETS[fleet]["name"]} {x["buses"]}' for fleet, x in us['fleets_built_since_2022'].items())
     return (
@@ -530,7 +531,8 @@ def one_week():
         'Electric / other buses. In service means 30 minutes or more on trips. United States: weekdays of the windows of '
         'Supplementary Tables 9 and 10; the last column takes all spells of six days that begin on a Thursday. In the rows for all '
         'fleets each electric bus counts alike and the other buses of a fleet get the weight of its electric ones. Electric over '
-        f'other buses, with intervals from resampling buses: {us_ratios(every)}; built since 2022 ({parts}): {us_ratios(recent)}. '
+        f'other buses, with intervals from leaving out one city at a time: {us_ratios(every)}; built since 2022 ({parts}): '
+        f'{us_ratios(recent)}. '
         'Israel: city buses built in 2022–2025, read every ten minutes from '
         f'{r["days_read"][0]} to {r["days_read"][-1]}: four working days (Sunday to Thursday), a Friday and a Saturday. The row '
         'takes electric buses for which there are diesel buses of the same operator, build year and size, and gives these diesel '
@@ -946,6 +948,11 @@ def duties_given():
     def ratio(limit, offer, fleet):
         return two(traded[limit][offer]['fleets'][fleet]['after'])
 
+    def share_on_the_road(hour):
+        clock = r['on_the_road']
+        i = clock['from_hour'].index(hour)
+        return ' / '.join(f'{percent(clock["all_fleets"][kind][i])}%' for kind in ('electric', 'combustion'))
+
     short, long = by_length['up_to_nine_hours'], by_length['over_nine_hours']
     in_four, in_twenty = traded['one_day_in_four'], traded['one_day_in_twenty']
     rows = [
@@ -1015,8 +1022,10 @@ def duties_given():
         f'for the part that electric buses run of duties of that length. That would close {part(in_four["any_duty"]["part_closed"])} '
         f'and {part(in_twenty["any_duty"]["part_closed"])} of the shortfall in miles, or '
         f'{part(in_four["on_routes_served"]["part_closed"])} and {part(in_twenty["on_routes_served"]["part_closed"])} with duties '
-        "only on routes that electric buses of the fleet served on the days read. Santa Monica's timetable leaves the duty "
-        'blank, and for San Francisco no timetable of the days read was found.',
+        'only on routes that electric buses of the fleet served on the days read. On weekdays, from eight in the morning, '
+        f'{share_on_the_road(8)} of the electric / other buses in service that day are on the road, from noon '
+        f'{share_on_the_road(12)}, from nine in the evening {share_on_the_road(21)} (each electric bus alike). '
+        "Santa Monica's timetable leaves the duty blank, and for San Francisco no timetable of the days read was found.",
     )
 
 

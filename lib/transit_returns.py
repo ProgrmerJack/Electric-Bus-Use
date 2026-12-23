@@ -7,6 +7,25 @@ from paths import RETURNS
 BUS_MODES = ['MB', 'RB', 'CB']  # local bus, bus rapid transit, commuter bus
 
 
+# gallons of diesel with the energy (lower heating value) of a gallon; gas is filed in gallon equivalents
+DIESEL_EQUIVALENT = {
+    'diesel_gal': 1.0,
+    'bio_diesel_gal': 0.93,
+    'gasoline_gal': 0.87,
+    'liquefied_petroleum_gas_gal': 0.66,
+    'compressed_natural_gas_gal': 1.0,
+    'other_fuel_gal_gal_equivalent': 1.0,
+}
+COMBUSTION_MILES = [
+    'diesel',
+    'gasoline',
+    'liquefied_petroleum_gas',
+    'compressed_natural_gas',
+    'other_fuel',
+    'dual_fuel',
+]
+
+
 def _number(column):
     return pd.to_numeric(column, errors='coerce')
 
@@ -39,6 +58,26 @@ def energy_returns():
     }
     numbers = {name: _number(e[column]).fillna(0) for name, column in columns.items()}
     return pd.DataFrame({'agency': e.ntd_id, 'year': e.report_year.astype(int), **numbers})
+
+
+def fuel_returns(modes=BUS_MODES):
+    """Fuel burned in gallons of diesel equivalent, and miles of combustion and of electric buses, by agency and year."""
+    e = pd.read_csv(RETURNS / 'fuel_and_energy_2022_2025.csv.gz', dtype=str, low_memory=False)
+    e = e[e.modecd.isin(modes)]
+
+    def total(columns):
+        return sum(_number(e[column]).fillna(0) * weight for column, weight in columns.items())
+
+    returns = pd.DataFrame(
+        {
+            'agency': e.ntd_id.str.lstrip('0'),
+            'year': e.report_year.astype(int),
+            'fuel': total(DIESEL_EQUIVALENT),
+            'combustion_miles': total(dict.fromkeys(COMBUSTION_MILES, 1)),
+            'electric_miles': total({'electric_battery': 1}),
+        }
+    )
+    return returns.groupby(['agency', 'year']).sum()
 
 
 def peak_vehicles():

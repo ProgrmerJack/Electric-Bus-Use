@@ -18,6 +18,7 @@ import pandas as pd
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 from paths import DUTIES, POSITIONS
+from estimation import ratio_leaving_one_out
 from positions import (
     ALL_FLEETS,
     BUILT_SINCE_2022,
@@ -85,7 +86,8 @@ NAMES = ('days_in_service', 'hours_on_such_days', 'out_on_none_of_six_days')
 
 
 def together(buses):
-    """All fleets, each electric bus alike, with the ratio of days and hours and two intervals: buses, and cities left out."""
+    """All fleets, each electric bus alike. The interval of a ratio comes from leaving out one city at a time, as elsewhere
+    for all fleets together; that from resampling buses holds for these buses only."""
     weight = np.array([len(x['electric']) for x in buses.values()], float)
 
     def level(some, w):
@@ -112,10 +114,8 @@ def together(buses):
         **{g: dict(zip(NAMES, everything[g])) for g in GROUPS},
         'electric_over_other': {
             name: {
-                'ratio': ratio[i],
-                'low': low[i],
-                'high': high[i],
-                'without_one_city': [min(x[i] for x in left_out), max(x[i] for x in left_out)],
+                **ratio_leaving_one_out(ratio[i], [x[i] for x in left_out]),
+                'among_these_buses': {'ratio': ratio[i], 'low': low[i], 'high': high[i]},
             }
             for i, name in enumerate(NAMES[:2])
         },

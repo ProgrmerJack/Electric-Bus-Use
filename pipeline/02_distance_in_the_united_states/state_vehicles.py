@@ -12,12 +12,10 @@ Paper   Abstract; section 2.7; Fig. 5a and b; Supplementary Table 24
 import pathlib
 import sys
 
-import numpy as np
-from scipy.stats import t as student_t
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 import paths  # noqa: F401  (makes lib/ importable)
-from estimation import fit_ratio, group_id
+from estimation import fit_ratio, group_id, ratio_leaving_one_out
 from state_fleet import SMALL_CARS, WITH_ENGINE, in_ordinary_use, load_state_fleet
 from storage import save
 
@@ -79,14 +77,12 @@ def leaving_out_agencies(fleet):
     d = d[d.groupby('cell').is_electric.transform('nunique') > 1]
     d['age_and_year'] = group_id(d.age, d.year)
 
-    def log_ratio(q):
-        return np.log(fit_ratio(q, 'is_electric', ['cell', 'age_and_year'])['ratio'])
+    def ratio(q):
+        return fit_ratio(q, 'is_electric', ['cell', 'age_and_year'])['ratio']
 
     agencies = d.agency.unique()
-    n, whole = len(agencies), log_ratio(d)
-    left_out = np.array([log_ratio(d[d.agency != agency]) for agency in agencies])
-    width = student_t.ppf(0.975, n - 1) * np.sqrt((n - 1) / n * ((left_out - left_out.mean()) ** 2).sum())
-    return {'ratio': np.exp(whole), 'low': np.exp(whole - width), 'high': np.exp(whole + width), 'agencies': n}
+    left_out = [ratio(d[d.agency != agency]) for agency in agencies]
+    return {**ratio_leaving_one_out(ratio(d), left_out), 'agencies': len(agencies)}
 
 
 def cars_of_one_agency(fleet, agency, year):

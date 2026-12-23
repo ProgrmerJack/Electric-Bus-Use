@@ -31,6 +31,22 @@
    "combustion": 11616
   }
  },
+ "built_2022_to_2024": {
+  "ratio": 0.3959724334,
+  "low": 0.3293366356,
+  "high": 0.476090878,
+  "log": -0.9264106828,
+  "se": 0.09259210437,
+  "agencies": 81,
+  "miles_per_bus_bought_and_year": {
+   "electric": 15016.5112,
+   "combustion": 34318.97337
+  },
+  "buses_bought": {
+   "electric": 851,
+   "combustion": 3397
+  }
+ },
  "by_build_year": {
   "2017": {
    "ratio": 0.2525864811,

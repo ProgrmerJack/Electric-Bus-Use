@@ -248,5 +248,13 @@
   "against_own_combustion_buses": 0.690957363,
   "leased_diesel_coaches_2024": 25,
   "miles_of_the_leased_coaches": 139576.0
+ },
+ "antelope_valley_local_service": {
+  "gallons_of_fuel_2022_2025": 0.0,
+  "buses_2025": 78.0,
+  "of_these_electric": 78.0,
+  "needed_at_peak_2025": 48.0,
+  "miles_per_bus_2025": 34928.78205,
+  "electric_miles_over_miles_of_service_2025": 0.9915715626
  }
 }

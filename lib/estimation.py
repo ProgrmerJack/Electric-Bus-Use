@@ -41,6 +41,14 @@ def as_ratio(b, se, clusters=None):
     return {'ratio': np.exp(b), 'low': np.exp(b - width * se), 'high': np.exp(b + width * se), 'log': b, 'se': se}
 
 
+def ratio_leaving_one_out(whole, left_out):
+    """A ratio with its interval from leaving out one city or agency at a time (jackknife of its log, t distribution)."""
+    logs = np.log(np.asarray(left_out, float))
+    n = len(logs)
+    width = student_t.ppf(0.975, n - 1) * np.sqrt((n - 1) / n * ((logs - logs.mean()) ** 2).sum())
+    return {'ratio': whole, 'low': whole * np.exp(-width), 'high': whole * np.exp(width)}
+
+
 def _dummies(codes):
     n = len(codes)
     return sparse.csr_matrix((np.ones(n), (np.arange(n), codes)), shape=(n, codes.max() + 1))

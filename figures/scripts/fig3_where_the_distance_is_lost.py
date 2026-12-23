@@ -1,4 +1,4 @@
-"""Fig. 3: distance by its factors (a), how long buses are away (b), where the distance is lost (c), time of day (d)."""
+"""Fig. 3: distance by its factors (a), how long buses are away (b), where the distance is lost (c)."""
 
 from style import BLUE, GREY, ORANGE, PALE, SMALL, dashed, load, plt, save, tag
 from text import minus  # style.py makes lib/ importable
@@ -6,7 +6,7 @@ from text import minus  # style.py makes lib/ importable
 positions, absences, gap = load('bus_positions'), load('long_absences'), load('what_holds_the_gap')
 positions = {**positions['fleets'], **positions['autumn_2026']}
 absences = {**absences['windows'], **absences['autumn_2026']}
-rotterdam, clock = load('netherlands_bus_days')['rotterdam_battery_against_hybrid'], load('duties')['on_the_road']
+rotterdam = load('netherlands_bus_days')['rotterdam_battery_against_hybrid']
 FLEETS = {
     'chicago': 'Chicago',
     'newyork40': 'New York, 40 ft',
@@ -22,12 +22,11 @@ FLEETS = {
 MILES_PER_KM = 0.621371
 N = len(FLEETS)
 
-fig = plt.figure(figsize=(7.2, 8.4))
-grid = fig.add_gridspec(2, 1, height_ratios=[1, 1.08], hspace=0.27)
+fig = plt.figure(figsize=(7.2, 7.6))
+grid = fig.add_gridspec(2, 1, height_ratios=[1.1, 1], hspace=0.3)
 top = grid[0].subgridspec(1, 4, wspace=0.14)
 bottom = grid[1].subgridspec(1, 2, wspace=0.95, width_ratios=[1.2, 1])
-right = bottom[1].subgridspec(2, 1, hspace=0.56)
-b, c, d = fig.add_subplot(bottom[0]), fig.add_subplot(right[0]), fig.add_subplot(right[1])
+b, c = fig.add_subplot(bottom[0]), fig.add_subplot(bottom[1])
 
 
 # ---- a: electric over combustion buses in each factor of distance
@@ -66,7 +65,7 @@ for i, (factor, title, write) in enumerate(FACTORS):
     ax.set_title(title, fontsize=7)
     if i == 0:
         tag(ax, 'a', y=1.05)
-fig.text(0.5, 0.519, 'electric buses over combustion buses', ha='center', va='center')
+fig.text(0.5, 0.488, 'electric buses over combustion buses', ha='center', va='center')
 
 # ---- b: days in service, in short and in long absences
 KINDS = (
@@ -119,16 +118,4 @@ c.set_xlim(-12, 62)
 c.set_xlabel('share of the gap in distance (%)')
 tag(c, 'c')
 
-# ---- d: buses on the road by hour of the clock, of those in service on that day
-middle_of_hour = [hour + 0.5 for hour in clock['from_hour']]
-for group, name, color, marker in (('electric', 'electric', BLUE, 'o'), ('combustion', 'comparison buses', GREY, 's')):
-    shares = [100 * share for share in clock['all_fleets'][group]]
-    d.plot(middle_of_hour, shares, marker=marker, color=color, ms=3, lw=1.3, label=name)
-d.set_xlim(4, 25)
-d.set_xticks([6, 9, 12, 15, 18, 21, 24])
-d.set_ylim(0, 85)
-d.set_xlabel('hour of the day (weekdays)')
-d.set_ylabel('on the road (% of buses\nin service that day)')
-d.legend(loc='lower left', bbox_to_anchor=(-0.02, 1.0), ncol=2, handletextpad=0.4, columnspacing=1.2)
-tag(d, 'd')
 save(fig, 'fig3_where_the_distance_is_lost')

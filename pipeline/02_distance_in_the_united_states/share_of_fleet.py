@@ -21,6 +21,7 @@ from estimation import as_ratio, drop_groups_without_miles, fit_ratio, fit_ratio
 from fleets import fleet_sizes, follow_fleets, load_panel, look_up, same_agency_ratio, with_expected_miles
 from inventory import COMBUSTION
 from storage import save
+from transit_returns import fuel_returns, service_returns
 
 SHARES = {
     'up to 5%': (0, 0.05),
@@ -125,6 +126,20 @@ def antelope_valley(panel, electric):
     }
 
 
+def local_service_of_antelope_valley(panel):
+    """Which fuel its local service burns, and how far each bus of that service runs (coaches run its commuter lines)."""
+    burned, served = fuel_returns(['MB']).loc[ANTELOPE_VALLEY], service_returns(['MB']).loc[ANTELOPE_VALLEY]
+    buses = panel[(panel.agency == ANTELOPE_VALLEY) & (panel.year == 2025) & panel.type.isin(['bus', 'articulated'])]
+    return {
+        'gallons_of_fuel_2022_2025': burned.fuel.sum(),
+        'buses_2025': buses.buses.sum(),
+        'of_these_electric': buses.buses[buses.electric].sum(),
+        'needed_at_peak_2025': served.peak_vehicles[2025],
+        'miles_per_bus_2025': buses.miles.sum() / buses.buses.sum(),
+        'electric_miles_over_miles_of_service_2025': burned.electric_miles[2025] / served.miles[2025],
+    }
+
+
 def main():
     panel = load_panel()
     sizes = fleet_sizes(panel)
@@ -159,6 +174,7 @@ def main():
             'within_agencies_per_ten_points': within_agencies(buses),
             'same_buses_per_ten_points': follow_same_buses(panel, sizes.share),
             'antelope_valley': antelope_valley(panel, electric),
+            'antelope_valley_local_service': local_service_of_antelope_valley(panel),
         },
     )
 

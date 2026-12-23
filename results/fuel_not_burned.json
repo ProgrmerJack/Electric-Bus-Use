@@ -1,0 +1,81 @@
+{
+ "share_of_bus_miles": 0.8825732403,
+ "share_at_mid_year": {
+  "fuel": {
+   "ratio": 0.8993069632,
+   "low": 0.4795808201,
+   "high": 1.319033106,
+   "agencies": 220
+  },
+  "fuel_every_agency_alike": {
+   "ratio": 0.5307911232,
+   "low": 0.2517370341,
+   "high": 0.8098452122,
+   "agencies": 220
+  },
+  "odometers": {
+   "ratio": 0.6817278883,
+   "low": 0.4540599022,
+   "high": 0.9093958743,
+   "agencies": 220
+  },
+  "odometers_every_agency_alike": {
+   "ratio": 0.6358307501,
+   "low": 0.4447577045,
+   "high": 0.8269037957,
+   "agencies": 220
+  }
+ },
+ "share_at_the_end_of_the_year": {
+  "fuel": {
+   "ratio": 0.6136496843,
+   "low": 0.2780950259,
+   "high": 0.9492043427,
+   "agencies": 220
+  },
+  "fuel_every_agency_alike": {
+   "ratio": 0.3506034592,
+   "low": 0.1327535987,
+   "high": 0.5684533198,
+   "agencies": 220
+  },
+  "odometers": {
+   "ratio": 0.4852972673,
+   "low": 0.3412791694,
+   "high": 0.6293153651,
+   "agencies": 220
+  },
+  "odometers_every_agency_alike": {
+   "ratio": 0.4615282787,
+   "low": 0.3392887102,
+   "high": 0.5837678472,
+   "agencies": 220
+  }
+ },
+ "above_5_million_miles": {
+  "fuel": {
+   "ratio": 1.081779199,
+   "low": 0.4531928531,
+   "high": 1.710365546,
+   "agencies": 74
+  },
+  "fuel_every_agency_alike": {
+   "ratio": 1.014730316,
+   "low": 0.4186134905,
+   "high": 1.610847141,
+   "agencies": 74
+  },
+  "odometers": {
+   "ratio": 0.6526034922,
+   "low": 0.3122861507,
+   "high": 0.9929208337,
+   "agencies": 74
+  },
+  "odometers_every_agency_alike": {
+   "ratio": 0.716239467,
+   "low": 0.4188230973,
+   "high": 1.013655837,
+   "agencies": 74
+  }
+ }
+}

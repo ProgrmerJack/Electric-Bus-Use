@@ -32,6 +32,8 @@ manifest:
     comment: One week of every city bus in Israel (abstract, Fig. 4c, Supplementary Table 13)
   - file: results/same_clock.json
     comment: US fleets by the same measures (abstract, Fig. 4a and b, Supplementary Table 13)
+  - file: results/fuel_not_burned.json
+    comment: Fuel per mile of service as buses became electric (Supplementary Note 1)
   - file: results/cost_per_mile.json
     comment: Cost per mile at the measured distances (abstract, Discussion)
   - file: results/owners_in_new_york.json
@@ -49,7 +51,7 @@ manifest:
   - file: results/what_holds_the_gap.json
     comment: Where the distance is lost, and what range could explain (abstract, Fig. 3c, Table 1, Supplementary Table 11)
   - file: results/duties.json
-    comment: Duties given and finished, time of day, trading of duties (abstract, Fig. 3d, Table 1, Supplementary Table 14)
+    comment: Duties given and finished, time of day, trading of duties (Table 1, Supplementary Table 14)
   - file: results/recorded_reasons.json
     comment: 'Agencies'' notes and Miami-Dade''s list (Supplementary Fig. 3i, Supplementary Tables 18 and 32)'
   - file: results/evaluation_logs.json

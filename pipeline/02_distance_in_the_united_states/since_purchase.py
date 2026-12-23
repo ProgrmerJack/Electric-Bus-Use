@@ -71,11 +71,13 @@ def main():
     panel = load_panel()
     bought = since_purchase(follow_fleets(panel))
     public = since_purchase(follow_fleets(panel[panel.owner == 'public']))
+    recent = since_purchase(follow_fleets(panel), built=(2022, 2024))
     save(
         'since_purchase',
         {
             'all_makers': ratio_since_purchase(bought),
             'without_proterra': ratio_since_purchase(bought[bought.maker != 'Proterra']),
+            'built_2022_to_2024': ratio_since_purchase(recent),
             'by_build_year': {year: ratio_since_purchase(bought[bought.built == year]) for year in BUILD_YEARS},
             'change_in_ratio_per_later_build_year': change_per_build_year(bought),
             'share_gone_by_2025_built_2017_2019': share_gone(bought),
