@@ -239,5 +239,14 @@
     "agencies": 558
    }
   }
+ },
+ "united_states_built_2022_to_2024": {
+  "ratio": 0.4469088924,
+  "low": 0.3189674837,
+  "high": 0.6261690245,
+  "log": -0.8054005252,
+  "se": 0.1674519739,
+  "agencies": 46,
+  "electric_buses": 403
  }
 }

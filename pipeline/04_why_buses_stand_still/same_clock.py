@@ -5,7 +5,7 @@ on none of six days in a row that begin on a Thursday (in Israel the days read a
 known, the share of all buses owned that are on the road. Israel's buses were built since 2022, so the US electric buses built
 since then are also measured alone. Each electric bus counts alike; the other buses of a fleet get the weight of its electric ones.
 
-Reads   data/extracts/us_bus_positions/, data/extracts/us_bus_duties/
+Reads   data/extracts/us_bus_positions/, data/extracts/us_bus_duties/, data/derived/bus_panel_2002_2025.csv.gz
 Writes  results/same_clock.json
 Paper   Abstract; section 2.4; Fig. 4; Supplementary Table 13
 """
@@ -19,6 +19,7 @@ import pandas as pd
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 from paths import DUTIES, POSITIONS
 from estimation import ratio_leaving_one_out
+from fleets import load_panel
 from positions import (
     ALL_FLEETS,
     BUILT_SINCE_2022,
@@ -37,6 +38,14 @@ HOURS_KNOWN = ('chicago', 'newyork40', 'newyork60', 'boston', 'oakland', 'seattl
 COMPARED = {fleet: ALL_FLEETS[fleet]['electric'] for fleet in (*FLEETS, *FLEETS_2026) if numbers(fleet, 'combustion')}
 CLOCK = range(4, 25)
 SIX_DAYS, THURSDAY = 6, 3
+OWNERS = {  # the agencies with electric buses built since 2022, by their numbers in the inventory
+    'newyork40': '20008',
+    'sanfrancisco': '90015',
+    'oakland': '90014',
+    'santamonica': '90008',
+    'seattle40': '1',
+    'madison': '50005',
+}
 DRAWS, SEED = 2000, 1
 
 
@@ -79,10 +88,10 @@ def per_bus(fleet, ids):
 
 def measures(rows):
     owned, out, hours, spells, without = rows.sum(axis=0)
-    return np.array([out / owned, hours / out if out else np.nan, without / spells])
+    return np.array([out / owned, hours / out if out else np.nan, hours / owned, without / spells])
 
 
-NAMES = ('days_in_service', 'hours_on_such_days', 'out_on_none_of_six_days')
+NAMES = ('days_in_service', 'hours_on_such_days', 'hours_per_bus', 'out_on_none_of_six_days')
 
 
 def together(buses):
@@ -117,7 +126,7 @@ def together(buses):
                 **ratio_leaving_one_out(ratio[i], [x[i] for x in left_out]),
                 'among_these_buses': {'ratio': ratio[i], 'low': low[i], 'high': high[i]},
             }
-            for i, name in enumerate(NAMES[:2])
+            for i, name in enumerate(NAMES[:3])
         },
     }
 
@@ -154,6 +163,13 @@ def by_the_clock(electric):
     }
 
 
+def newer_than_the_inventory(sample):
+    """Electric buses followed that the federal inventory of 2025 does not list yet, so that they were built later."""
+    panel = load_panel()
+    listed = panel[panel.electric & (panel.year == 2025) & (panel.built >= 2022)].groupby('agency').buses.sum()
+    return sum(max(0, len(x['electric']) - int(listed[OWNERS[fleet]])) for fleet, x in sample.items())
+
+
 def main():
     others = {fleet: per_bus(fleet, numbers(fleet, 'combustion')) for fleet in COMPARED}
     samples = {'all_electric_buses': COMPARED, 'built_since_2022': BUILT_SINCE_2022}
@@ -176,6 +192,7 @@ def main():
                 for fleet, x in buses['built_since_2022'].items()
             },
             **{name: together(sample) for name, sample in buses.items()},
+            'newer_than_the_inventory_of_2025': newer_than_the_inventory(buses['built_since_2022']),
             'on_the_road': by_the_clock({f: COMPARED[f] for f in HOURS_KNOWN}),
             'on_the_road_built_since_2022': by_the_clock(
                 {f: r for f, r in BUILT_SINCE_2022.items() if f in HOURS_KNOWN}

@@ -488,9 +488,14 @@ def one_week():
         return f'{with_interval(x["days_in_service"])}, {with_interval(x["hours_on_such_days"])} and {with_interval(x["km_per_bus"])}'
 
     def us_ratios(x):
-        days, hours = (x['electric_over_other'][m] for m in measures[:2])
-        of_these = (interval(y['among_these_buses']) for y in (days, hours))
-        return f'days {with_interval(days)} and hours {with_interval(hours)}, among these buses alone {" and ".join(of_these)}'
+        days, hours, per_bus = (
+            x['electric_over_other'][m] for m in ('days_in_service', 'hours_on_such_days', 'hours_per_bus')
+        )
+        of_these = (interval(y['among_these_buses']) for y in (days, hours, per_bus))
+        return (
+            f'days {with_interval(days)}, hours {with_interval(hours)} and hours a bus, days in the depot included, '
+            f'{with_interval(per_bus)}, among these buses alone {", ".join(of_these)}'
+        )
 
     parts = ', '.join(f'{ALL_FLEETS[fleet]["name"]} {x["buses"]}' for fleet, x in us['fleets_built_since_2022'].items())
     return (

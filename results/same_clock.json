@@ -5,12 +5,14 @@
     "buses": 23,
     "days_in_service": 0.2705882353,
     "hours_on_such_days": 8.889098929,
+    "hours_per_bus": 2.405285592,
     "out_on_none_of_six_days": 0.6440217391
    },
    "combustion": {
     "buses": 522,
     "days_in_service": 0.9155887028,
     "hours_on_such_days": 11.36418467,
+    "hours_per_bus": 10.4049191,
     "out_on_none_of_six_days": 0.03151041667
    }
   },
@@ -19,12 +21,14 @@
     "buses": 60,
     "days_in_service": 0.5556862745,
     "hours_on_such_days": 7.327593507,
+    "hours_per_bus": 4.071843137,
     "out_on_none_of_six_days": 0.3041666667
    },
    "combustion": {
     "buses": 835,
     "days_in_service": 0.8578654456,
     "hours_on_such_days": 11.12228527,
+    "hours_per_bus": 9.54142421,
     "out_on_none_of_six_days": 0.06526946108
    }
   },
@@ -33,12 +37,14 @@
     "buses": 15,
     "days_in_service": 0.4580392157,
     "hours_on_such_days": 5.280022831,
+    "hours_per_bus": 2.418457516,
     "out_on_none_of_six_days": 0.425
    },
    "combustion": {
     "buses": 161,
     "days_in_service": 0.8314212642,
     "hours_on_such_days": 11.33632888,
+    "hours_per_bus": 9.425264889,
     "out_on_none_of_six_days": 0.07919254658
    }
   },
@@ -47,12 +53,14 @@
     "buses": 12,
     "days_in_service": 0.2507374631,
     "hours_on_such_days": 10.39901961,
+    "hours_per_bus": 2.607423795,
     "out_on_none_of_six_days": 0.484375
    },
    "combustion": {
     "buses": 200,
     "days_in_service": 0.701,
     "hours_on_such_days": 13.01740231,
+    "hours_per_bus": 9.12519902,
     "out_on_none_of_six_days": 0.1425
    }
   },
@@ -61,12 +69,14 @@
     "buses": 5,
     "days_in_service": 0.2141176471,
     "hours_on_such_days": 3.57985348,
+    "hours_per_bus": 0.7665098039,
     "out_on_none_of_six_days": 0.675
    },
    "combustion": {
     "buses": 89,
     "days_in_service": 0.6371447455,
     "hours_on_such_days": 10.19551176,
+    "hours_per_bus": 6.496016744,
     "out_on_none_of_six_days": 0.2219101124
    }
   },
@@ -75,12 +85,14 @@
     "buses": 28,
     "days_in_service": 0.633363472,
     "hours_on_such_days": 11.30252206,
+    "hours_per_bus": 7.158604611,
     "out_on_none_of_six_days": 0.2880952381
    },
    "combustion": {
     "buses": 135,
     "days_in_service": 0.8561650258,
     "hours_on_such_days": 12.1589003,
+    "hours_per_bus": 10.41002519,
     "out_on_none_of_six_days": 0.0449382716
    }
   },
@@ -89,12 +101,14 @@
     "buses": 33,
     "days_in_service": 0.8177982355,
     "hours_on_such_days": 8.676918285,
+    "hours_per_bus": 7.095968463,
     "out_on_none_of_six_days": 0.06262626263
    },
    "combustion": {
     "buses": 38,
     "days_in_service": 0.7908061292,
     "hours_on_such_days": 12.72636717,
+    "hours_per_bus": 10.06408916,
     "out_on_none_of_six_days": 0.07894736842
    }
   },
@@ -103,12 +117,14 @@
     "buses": 88,
     "days_in_service": 0.5321922111,
     "hours_on_such_days": 7.160793184,
+    "hours_per_bus": 3.810918357,
     "out_on_none_of_six_days": 0.2995918367
    },
    "combustion": {
     "buses": 195,
     "days_in_service": 0.7882683527,
     "hours_on_such_days": 8.72646624,
+    "hours_per_bus": 6.878797168,
     "out_on_none_of_six_days": 0.08241758242
    }
   },
@@ -117,12 +133,14 @@
     "buses": 20,
     "days_in_service": 0.2349315068,
     "hours_on_such_days": 2.583286783,
+    "hours_per_bus": 0.6068954566,
     "out_on_none_of_six_days": 0.7107142857
    },
    "combustion": {
     "buses": 83,
     "days_in_service": 0.7217362601,
     "hours_on_such_days": 9.314418252,
+    "hours_per_bus": 6.722553394,
     "out_on_none_of_six_days": 0.09036144578
    }
   },
@@ -131,12 +149,14 @@
     "buses": 62,
     "days_in_service": 0.7182523479,
     "hours_on_such_days": 8.93984566,
+    "hours_per_bus": 6.421065135,
     "out_on_none_of_six_days": 0.1688172043
    },
    "combustion": {
     "buses": 42,
     "days_in_service": 0.7359855335,
     "hours_on_such_days": 12.23292581,
+    "hours_per_bus": 9.003256425,
     "out_on_none_of_six_days": 0.1650793651
    }
   }
@@ -146,36 +166,42 @@
    "buses": 60,
    "days_in_service": 0.5556862745,
    "hours_on_such_days": 7.327593507,
+   "hours_per_bus": 4.071843137,
    "out_on_none_of_six_days": 0.3041666667
   },
   "sanfrancisco": {
    "buses": 5,
    "days_in_service": 0.172985782,
    "hours_on_such_days": 9.394748858,
+   "hours_per_bus": 1.625157978,
    "out_on_none_of_six_days": 0.6125
   },
   "oakland": {
    "buses": 21,
    "days_in_service": 0.7480409885,
    "hours_on_such_days": 11.62139478,
+   "hours_per_bus": 8.693279636,
    "out_on_none_of_six_days": 0.1841269841
   },
   "santamonica": {
    "buses": 15,
    "days_in_service": 0.8253164557,
    "hours_on_such_days": 10.08892918,
+   "hours_per_bus": 8.326559269,
    "out_on_none_of_six_days": 0.04888888889
   },
   "seattle40": {
    "buses": 68,
    "days_in_service": 0.5733496333,
    "hours_on_such_days": 7.536719729,
+   "hours_per_bus": 4.321175492,
    "out_on_none_of_six_days": 0.219047619
   },
   "madison": {
    "buses": 62,
    "days_in_service": 0.7182523479,
    "hours_on_such_days": 8.93984566,
+   "hours_per_bus": 6.421065135,
    "out_on_none_of_six_days": 0.1688172043
   }
  },
@@ -185,11 +211,13 @@
   "electric": {
    "days_in_service": 0.5528885583,
    "hours_on_such_days": 7.817594274,
+   "hours_per_bus": 4.483362155,
    "out_on_none_of_six_days": 0.3173507727
   },
   "combustion": {
    "days_in_service": 0.7979831673,
    "hours_on_such_days": 10.92203122,
+   "hours_per_bus": 8.718909832,
    "out_on_none_of_six_days": 0.09192710282
   },
   "electric_over_other": {
@@ -212,6 +240,16 @@
      "low": 0.7016855991,
      "high": 0.7294726981
     }
+   },
+   "hours_per_bus": {
+    "ratio": 0.5142113224,
+    "low": 0.3753796557,
+    "high": 0.7043889568,
+    "among_these_buses": {
+     "ratio": 0.5142113224,
+     "low": 0.487001536,
+     "high": 0.5427857163
+    }
    }
   }
  },
@@ -221,11 +259,13 @@
   "electric": {
    "days_in_service": 0.6312300156,
    "hours_on_such_days": 8.436276862,
+   "hours_per_bus": 5.419219097,
    "out_on_none_of_six_days": 0.2219671202
   },
   "combustion": {
    "days_in_service": 0.7967611916,
    "hours_on_such_days": 10.95453526,
+   "hours_per_bus": 8.717071082,
    "out_on_none_of_six_days": 0.09781774084
   },
   "electric_over_other": {
@@ -248,9 +288,20 @@
      "low": 0.7553866255,
      "high": 0.7839659321
     }
+   },
+   "hours_per_bus": {
+    "ratio": 0.6216788926,
+    "low": 0.4461195193,
+    "high": 0.8663253428,
+    "among_these_buses": {
+     "ratio": 0.6216788926,
+     "low": 0.5877613752,
+     "high": 0.6564371335
+    }
    }
   }
  },
+ "newer_than_the_inventory_of_2025": 63,
  "on_the_road": {
   "from_hour": [
    4,

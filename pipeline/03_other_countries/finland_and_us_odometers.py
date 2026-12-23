@@ -18,7 +18,7 @@ import pandas as pd
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 from paths import EXTRACTS, STATISTICS
-from estimation import drop_groups_without_miles, fit_ratio
+from estimation import drop_groups_without_miles, fit_ratio, group_id
 from inventory import TOO_FAR, inventory_2025
 from storage import save
 
@@ -156,14 +156,27 @@ def first_electric_buses(register):
 # ---- United States
 
 
-def united_states():
-    """The same measure for US transit buses: average lifetime miles of active buses over years since manufacture."""
+def us_lifetime_miles(ages=AGES):
+    """US transit buses with the average lifetime miles of active buses over years since manufacture."""
     r = inventory_2025()
     r = r[(r.electric | r.combustion) & (r.active > 0) & (r.lifetime_miles > 0)]
     r = r.assign(years=2025 - r.built)
-    r = r[r.years.between(*AGES) & (r.lifetime_miles / r.years < TOO_FAR)]
-    r = r.assign(miles=r.lifetime_miles * r.active, buses=r.active * r.years)
+    r = r[r.years.between(*ages) & (r.lifetime_miles / r.years < TOO_FAR)]
+    return r.assign(miles=r.lifetime_miles * r.active, buses=r.active * r.years)
 
+
+def like_israel(r):
+    """US buses built since 2022 in the model of israel_odometers.py: same agency and build year, size by build year."""
+    d = r.assign(agency_built=group_id(r.agency, r.built), type_built=group_id(r.type, r.built))
+    d = d[d.groupby('agency_built').electric.transform('nunique') > 1]
+    return {
+        **fit_ratio(d, 'electric', ['agency_built', 'type_built']),
+        'electric_buses': int(d[d.electric].active.sum()),
+    }
+
+
+def united_states(r):
+    """The same measure as for Finland, by maker."""
     result = {}
     for maker in ('all makers', 'BYD', 'Proterra', 'New Flyer', 'Gillig'):
         d = r if maker == 'all makers' else r[r.combustion | r.maker.eq(maker)]
@@ -185,7 +198,8 @@ def main():
         {
             'finland': finland(register),
             'finlands_first_electric_buses': first_electric_buses(register),
-            'united_states': united_states(),
+            'united_states': united_states(us_lifetime_miles()),
+            'united_states_built_2022_to_2024': like_israel(us_lifetime_miles(ages=(1, 3))),
         },
     )
 
