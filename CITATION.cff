@@ -1,15 +1,15 @@
 cff-version: 1.2.0
 message: If you use this code or data, please cite the paper and the archive below.
-title: "Publicly bought electric buses are underused in the United States: data, results and code"
+title: "Counting US electric buses hides how little they run: data, results and code"
 type: software
 authors:
   - family-names: Ashuraliyev
     given-names: Abduxoliq
     affiliation: Independent Researcher, Open Data Initiative, Tashkent, Uzbekistan
     orcid: https://orcid.org/0009-0003-5482-5526
-version: 1.1.0
+version: 1.2.0
 date-released: 2026-12-23
-doi: 10.5281/zenodo.25568469
+doi: 10.5281/zenodo.25578072
 repository-code: https://github.com/ProgrmerJack/Electric-Bus-Use
 # licences: see README.md; the code is under MIT, the data under the terms listed in data/README.md
 keywords:

@@ -2,7 +2,7 @@
 # A checker runs `./run_pipeline.sh` (see README) and compares these outputs.
 version: https://codecheck.org.uk/spec/config/1.0/
 paper:
-  title: Publicly bought electric buses are underused in the United States
+  title: Counting US electric buses hides how little they run
   authors:
     - name: Abduxoliq Ashuraliyev
       ORCID: 0009-0003-5482-5526

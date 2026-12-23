@@ -1,8 +1,8 @@
-# Publicly bought electric buses are underused in the United States
+# Counting US electric buses hides how little they run
 
 Code and data for the paper by **Abduxoliq Ashuraliyev** (Independent Researcher, Open Data Initiative, Tashkent, Uzbekistan; ORCID [0009-0003-5482-5526](https://orcid.org/0009-0003-5482-5526)).
 
-**Archive:** Zenodo, doi:[10.5281/zenodo.25568469](https://doi.org/10.5281/zenodo.25568469) · **Code:** [github.com/ProgrmerJack/Electric-Bus-Use](https://github.com/ProgrmerJack/Electric-Bus-Use) · **Version:** 1.1.0
+**Archive:** Zenodo, doi:[10.5281/zenodo.25578072](https://doi.org/10.5281/zenodo.25578072) · **Code:** [github.com/ProgrmerJack/Electric-Bus-Use](https://github.com/ProgrmerJack/Electric-Bus-Use) · **Version:** 1.2.0
 
 Governments count the clean vehicles they buy. This paper measures how far they run. It follows the full-size buses that US transit agencies reported in 21 yearly inventories from 2002 to 2025 and compares electric with combustion buses of the same agency and age. The main findings, with 95% intervals in brackets:
 
@@ -24,7 +24,7 @@ Governments count the clean vehicles they buy. This paper measures how far they 
 
 The paper also asks what became of buses after their maker failed, was sold or left the market. Its supplement adds the cars of one failed maker, Fisker, and a test of California's minimum mileage for state vehicles.
 
-Version 1.2.0 adds a week of positions of every bus in Israel, the same measures for the US fleets, the cost per mile, buses built in 2022–2024 and a check by fuel; all earlier results are unchanged. There is a new Fig. 4 and a new Supplementary Table 13, later tables move up by one, and Fig. 3 has lost its fourth panel. In version 1.1.0 the two topics had moved from the paper to its supplement.
+Version 1.2.0 adds a week of positions of every bus in Israel, the same measures for the US fleets, the cost per mile, buses built in 2022–2024 and a check by fuel; all earlier results are unchanged. There is a new Fig. 4 and a new Supplementary Table 13, later tables move up by one, and Fig. 3 has lost its fourth panel. In version 1.1.0 the two topics had moved from the paper to its supplement. Versions 1.0.0 and 1.1.0 carried the earlier title of the paper, “Publicly bought electric buses are underused in the United States”.
 
 ---
 
@@ -178,9 +178,9 @@ Random draws (resampling, shuffling) use fixed seeds.
 
 ## Citation
 
-> Ashuraliyev, A. Publicly bought electric buses are underused in the United States (2026).
+> Ashuraliyev, A. Counting US electric buses hides how little they run (2026).
 >
-> Data, results and code: Ashuraliyev, A. Publicly bought electric buses are underused in the United States: data, results and code, version 1.1.0. Zenodo (2026). https://doi.org/10.5281/zenodo.25568469
+> Data, results and code: Ashuraliyev, A. Counting US electric buses hides how little they run: data, results and code, version 1.2.0. Zenodo (2026). https://doi.org/10.5281/zenodo.25578072
 
 ## Licence
 
