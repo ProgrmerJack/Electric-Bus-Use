@@ -8,7 +8,7 @@ Writes  data/fresh/israel_snapshots/: the files as downloaded
         data/fresh/israel_week_buses.csv.gz: city buses, with running numbers instead of their registration numbers
         data/fresh/israel_week.csv.gz: for each bus and day the ten-minute slots with a fresh message on a trip, and kilometres
 
-    python israel_bus_week.py FIRST LAST     (the paper uses 2026-12-17 2026-12-23; needs brotli)
+    python israel_bus_week.py FIRST LAST     (the paper uses 2026-12-17 2026-12-22; needs brotli)
 
 A day runs from three in the morning to three the next, local time. The 144 slots of a day are written as 36 hexadecimal
 figures, the first slot first. Kilometres are the speeds in the messages times ten minutes, added up.

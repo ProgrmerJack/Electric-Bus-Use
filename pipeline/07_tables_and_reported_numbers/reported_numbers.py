@@ -88,6 +88,7 @@ def share_with_interval(x):
 def abstract():
     p, state = load('since_purchase')['all_makers'], load('state_vehicles')['all']
     p_recent = load('since_purchase')['built_2022_to_2024']
+    by_odometer = load('finland_and_us_odometers')['united_states_built_2022_to_2024']
     return [
         (
             f'have covered {percent(p["ratio"])}% (95% interval {percent(p["low"])}–{percent(p["high"])}%) of the '
@@ -99,9 +100,11 @@ def abstract():
             'since_purchase: all_makers; shortfall: carbon',
         ),
         (
-            f'Of buses built since 2022, electric ones have run {percent(p_recent["ratio"])}% as far as others in the United States '
+            f'Of buses built since 2022, electric ones have run {percent(p_recent["ratio"])}–{percent(by_odometer["ratio"])}% as far as '
+            'others in the United States '
             f'and {percent(load("israel_odometers")["built_since_2022_against_diesel"]["ratio"])}% in Israel',
-            'since_purchase: built_2022_to_2024; israel_odometers: built_since_2022_against_diesel',
+            'since_purchase: built_2022_to_2024; finland_and_us_odometers: united_states_built_2022_to_2024; israel_odometers: '
+            'built_since_2022_against_diesel',
         ),
         (
             f"California's electric state vehicles lag too ({percent(state['ratio'])}%)",
@@ -1633,7 +1636,7 @@ def claims():
             'bus_positions: the_nine_agencies',
         ),
         (
-            'more than any other city we followed',
+            'more than any other US city we followed',
             missoula['days_in_service']['electric'] > max(x['days_in_service']['electric'] for x in fleets.values()),
             'bus_positions',
         ),

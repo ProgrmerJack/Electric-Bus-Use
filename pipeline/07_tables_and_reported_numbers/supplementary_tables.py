@@ -224,8 +224,8 @@ def share_and_need():
         f'{thousands(valley["own_combustion_miles_per_bus_2015_2019"])} in 2015–2019 (ratio '
         f'{two(valley["against_own_combustion_buses"])}). In 2024 it leased '
         f'{valley["leased_diesel_coaches_2024"]} '
-        'diesel coaches, "to temporarily replace" its electric coaches, which ran '
-        f'{thousands(valley["miles_of_the_leased_coaches"])} miles.',
+        f'diesel coaches, which ran {thousands(valley["miles_of_the_leased_coaches"])} miles, "to temporarily replace" its '
+        'electric coaches.',
     )
 
 
@@ -499,7 +499,7 @@ def one_week():
 
     parts = ', '.join(f'{ALL_FLEETS[fleet]["name"]} {x["buses"]}' for fleet, x in us['fleets_built_since_2022'].items())
     return (
-        'One week in Israel and the same days in US cities',
+        'Six days in Israel and the same measures in US cities',
         [
             'Buses',
             'Electric and other buses',

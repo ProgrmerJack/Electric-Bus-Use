@@ -3,7 +3,7 @@
 Reads   data/extracts/finland_buses_2026-09-30.csv.gz: heavy buses in the open vehicle register of Finland
         the 2025 inventory of US transit agencies (average lifetime miles of active buses)
 Writes  results/finland_and_us_odometers.json
-Paper   Section 2.2; Fig. 2b; Supplementary Fig. 1; Supplementary Tables 4 and 30
+Paper   Abstract; section 2.2; Methods, "Israel"; Fig. 2b; Supplementary Fig. 1; Supplementary Tables 4 and 30
 
 The Finnish register gives the odometer at the last inspection, not its date. Heavy buses are inspected every
 year, so the reading is divided by the completed years since first use. The rule is the same for every fuel.

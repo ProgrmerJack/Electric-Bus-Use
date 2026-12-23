@@ -8,7 +8,7 @@ Written by `pipeline/07_tables_and_reported_numbers/reported_numbers.py`, which 
 |---|---|
 | have covered 38% (95% interval 32–44%) of the distance of combustion buses bought beside them | since_purchase: all_makers |
 | overstates the carbon avoided 2.7-fold | since_purchase: all_makers; shortfall: carbon |
-| Of buses built since 2022, electric ones have run 40% as far as others in the United States and 83% in Israel | since_purchase: built_2022_to_2024; israel_odometers: built_since_2022_against_diesel |
+| Of buses built since 2022, electric ones have run 40–45% as far as others in the United States and 83% in Israel | since_purchase: built_2022_to_2024; finland_and_us_odometers: united_states_built_2022_to_2024; israel_odometers: built_since_2022_against_diesel |
 | California's electric state vehicles lag too (54%) | state_vehicles: all; owners_in_new_york: electric_over_other |
 
 ## Electric buses have covered two-fifths of the distance
@@ -324,7 +324,7 @@ The script checks that the results bear them out.
 | they were no more frequent than among other buses | long_absences: autumn_2026 |
 | a trace we built from incident records shows no fall for Proterra's | toronto: change_relative_to_hybrids |
 | whose combustion buses cannot cover its peak | bus_positions: the_nine_agencies |
-| more than any other city we followed | bus_positions |
+| more than any other US city we followed | bus_positions |
 | within agencies over four years we find no such link | need_for_electric_buses |
 | Five makers of diesel and gas buses closed, were sold or announced their exit without such a break | other_makers: together_each_agency_alike |
 | without its buses the ratio since purchase is still 0.46 | since_purchase: without_proterra |

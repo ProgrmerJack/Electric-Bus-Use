@@ -10,6 +10,7 @@ Governments count the clean vehicles they buy. This paper measures how far they 
 |---|---|
 | Distance of electric buses bought in 2017–2022, relative to combustion buses bought beside them | 0.38 [0.32, 0.44] |
 | The same for buses built in 2022–2024 | 0.40 [0.33, 0.48] |
+| The same for buses built in 2022–2024, by odometer | 0.45 [0.32, 0.63] |
 | The same for city buses built in 2022–2025 in Israel, by odometer | 0.83 [0.80, 0.87] |
 | The same in the United States on measures that other countries' records allow | 0.43–0.51 |
 | The lowest figure on these measures in seven other countries, latest year | 0.71 |
@@ -24,7 +25,7 @@ Governments count the clean vehicles they buy. This paper measures how far they 
 
 The paper also asks what became of buses after their maker failed, was sold or left the market. Its supplement adds the cars of one failed maker, Fisker, and a test of California's minimum mileage for state vehicles.
 
-Version 1.2.0 adds a week of positions of every bus in Israel, the same measures for the US fleets, the cost per mile, buses built in 2022–2024 and a check by fuel; all earlier results are unchanged. There is a new Fig. 4 and a new Supplementary Table 13, later tables move up by one, and Fig. 3 has lost its fourth panel. In version 1.1.0 the two topics had moved from the paper to its supplement. Versions 1.0.0 and 1.1.0 carried the earlier title of the paper, “Publicly bought electric buses are underused in the United States”.
+Version 1.2.0 adds six days of positions of every city bus in Israel, the same measures for the US fleets, the cost per mile, buses built in 2022–2024 and a check by fuel; all earlier results are unchanged. Fig. 4 is new and the former Fig. 4 is now Fig. 5; Supplementary Table 13 is new and later tables move up by one; Fig. 3 has lost its fourth panel and Fig. 1b its row on hydrogen buses. In version 1.1.0 the two topics had moved from the paper to its supplement. Versions 1.0.0 and 1.1.0 carried the earlier title of the paper, “Publicly bought electric buses are underused in the United States”.
 
 ---
 
@@ -115,10 +116,10 @@ Folders are given by their number. Each script writes the result file of the sam
 | Abstract, Fig. 1a, Supplementary Table 28 (buses since purchase) | `02/since_purchase.py` |
 | Fig. 1b, Supplementary Table 1 (subgroups in 2025) | `02/in_2025.py` |
 | Supplementary Table 29 (age, experience) | `02/age_and_experience.py` |
-| Fig. 2a, Supplementary Table 2 (gas, hybrid, hydrogen) | `02/earlier_technologies.py` |
+| Abstract, Fig. 2a, Supplementary Table 2 (gas, hybrid, hydrogen) | `02/earlier_technologies.py` |
 | Fig. 2b, Supplementary Table 3 (national statistics) | `03/national_statistics.py` |
-| Fig. 2b, Supplementary Fig. 1, Supplementary Tables 4–6 (odometers of single buses) | `03/finland_and_us_odometers.py`, `03/denmark_odometers.py`, `03/israel_odometers.py` |
-| Abstract, Fig. 4, Supplementary Table 13 (one week in Israel and the same days in US cities) | `03/israel_bus_days.py`, `04/same_clock.py` |
+| Abstract, Fig. 2b, Supplementary Fig. 1, Supplementary Tables 4–6 (odometers of single buses) | `03/finland_and_us_odometers.py`, `03/denmark_odometers.py`, `03/israel_odometers.py` |
+| Abstract, Fig. 4, Supplementary Table 13 (six days in Israel and the same measures in US cities) | `03/israel_bus_days.py`, `04/same_clock.py` |
 | Fig. 3a, Supplementary Tables 7, 8, 10 and 12 (days, hours, speed) | `04/bus_positions.py`, `04/speed_needed.py`, `03/netherlands_bus_days.py` |
 | Fig. 3b, Supplementary Tables 9 and 10 (absences) | `04/long_absences.py` |
 | Abstract, Fig. 3c, Table 1, Supplementary Table 11 (where the distance is lost; range) | `04/what_holds_the_gap.py` |
@@ -160,7 +161,7 @@ Folders are given by their number. Each script writes the result file of the sam
 | Single makers in Finland have one to six operators, so no interval is given | `03/finland_and_us_odometers.py`, `by_maker` |
 | California's register: the edition of 2021 repeats the mileage of 2020, that of 2019 mostly repeats 2018, and seven more agency-years hold lifetime readings; none of these is used | `lib/state_fleet.py`, `01/clean_state_fleet.py` |
 | State vehicles for patrol, emergencies and fire are left out; plug-in hybrids count as vehicles with an engine | `lib/state_fleet.py`, `02/state_vehicles.py` |
-| Israel's week: only buses built in 2022–2025 are compared one by one, and the electric buses built before are shown apart; beside them stand all US electric buses followed and, alone, those built since 2022. Without this the US figures would hold pilots of 2019–2021 that Israel's leave out | `03/israel_bus_days.py`, `04/same_clock.py` |
+| Israel's six days: only buses built in 2022–2025 are compared one by one, and the electric buses built before are shown apart; beside them stand all US electric buses followed and, alone, those built since 2022. Without this the US figures would hold pilots of 2019–2021 that Israel's leave out | `03/israel_bus_days.py`, `04/same_clock.py` |
 | New York: the region follows from the county of the station, because the field in the source is wrong for electric cars; police models are left out | `00/new_york_inspections.py`, `06/owners_in_new_york.py` |
 | New York: the state and local governments are one group, because the marks that tell them apart are not reliable; Teslas are shown apart, because seven in ten private electric cars but hardly any public ones are Teslas | `06/owners_in_new_york.py` |
 | Massachusetts: the census gives neither make nor body type, and patrol cars are among the others, so only the ratio of private cars is used. What the same comparison does to New York's government cars, where both are known, is shown beside it. The edition of 2026 mostly repeats that of 2025 and is not used | `06/owners_in_massachusetts.py`; `06/owners_in_new_york.py`, `as_in_massachusetts` |
@@ -168,7 +169,7 @@ Folders are given by their number. Each script writes the result file of the sam
 
 ## Reproduction
 
-On 23 December 2026 the repository was cloned, all 62 output files were deleted (38 result files, the supplementary tables, the list of findings, the derived data and the figures) and the pipeline rebuilt them from `data/raw`, `data/extracts` and `data/coded`. With Python 3.14 `git status` found no difference to the stored files. With Python 3.13 the content was the same, and only twelve compressed files (three data tables and the nine PDF figures) were packed differently. With another number of threads, four of 8,595 numbers changed in the tenth digit.
+On 24 December 2026 the repository was cloned, all 62 output files were deleted (38 result files, the supplementary tables, the list of findings, the derived data and the figures) and the pipeline rebuilt them from `data/raw`, `data/extracts` and `data/coded`. With Python 3.14 `git status` found no difference to the stored files. With Python 3.13 the content was the same, and only twelve compressed files (three data tables and the nine PDF figures) were packed differently. With another number of threads, four of 8,595 numbers changed in the tenth digit.
 
 The download scripts were tried on 22 and 23 December. The federal returns, the national statistics, the Finnish extract and Toronto's incidents came back with the same values in full; the Danish register, the Dutch messages and Chicago's positions were repeated for samples, also with the same values. For the archive of 2026, three days in three cities were counted again by a separate program: of 653 buses one differed in being in service, hours differed by up to 0.6% and miles by 0.1%. The duties of Madison and Oakland were counted again from the raw files by a separate program, with the same results to four digits, and so was the week in Israel, with the same ratios.
 

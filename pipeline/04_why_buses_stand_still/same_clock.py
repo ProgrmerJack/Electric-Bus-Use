@@ -7,7 +7,7 @@ since then are also measured alone. Each electric bus counts alike; the other bu
 
 Reads   data/extracts/us_bus_positions/, data/extracts/us_bus_duties/, data/derived/bus_panel_2002_2025.csv.gz
 Writes  results/same_clock.json
-Paper   Abstract; section 2.4; Fig. 4; Supplementary Table 13
+Paper   Section 2.4; Fig. 4a and b; Supplementary Table 13
 """
 
 import pathlib

@@ -8,7 +8,7 @@ measured apart.
 
 Reads   data/extracts/israel_week.csv.gz, israel_week_buses.csv.gz (stage 00, israel_bus_week.py)
 Writes  results/israel_bus_days.json
-Paper   Abstract; section 2.4; Fig. 4; Methods, "Israel"; Supplementary Table 13
+Paper   Abstract; section 2.4; Fig. 4c; Methods, "Israel"; Supplementary Table 13
 """
 
 import pathlib

@@ -19,19 +19,19 @@ manifest:
   - file: results/state_vehicles.json
     comment: State vehicles in California (abstract, Fig. 5a and b, Supplementary Table 24)
   - file: results/earlier_technologies.json
-    comment: Gas, hybrid, battery and hydrogen buses against diesel (Fig. 2a, Supplementary Table 2)
+    comment: Gas, hybrid, battery and hydrogen buses against diesel (abstract, Fig. 2a, Supplementary Table 2)
   - file: results/national_statistics.json
     comment: Official statistics of six countries (Fig. 2b, Supplementary Table 3)
   - file: results/finland_and_us_odometers.json
-    comment: Odometers in Finland and the United States (Fig. 2b, Supplementary Fig. 1, Supplementary Table 4)
+    comment: Odometers in Finland and the United States (abstract, Fig. 2b, Supplementary Fig. 1, Supplementary Table 4)
   - file: results/denmark_odometers.json
     comment: Odometers in Denmark (Fig. 2b, Supplementary Fig. 1, Supplementary Table 5)
   - file: results/israel_odometers.json
-    comment: Odometers in Israel (Fig. 2b, Supplementary Table 6)
+    comment: Odometers in Israel (abstract, Fig. 2b, Supplementary Table 6)
   - file: results/israel_bus_days.json
-    comment: One week of every city bus in Israel (abstract, Fig. 4c, Supplementary Table 13)
+    comment: Six days of every city bus in Israel (abstract, Fig. 4c, Supplementary Table 13)
   - file: results/same_clock.json
-    comment: US fleets by the same measures (abstract, Fig. 4a and b, Supplementary Table 13)
+    comment: US fleets by the same measures (Fig. 4a and b, Supplementary Table 13)
   - file: results/fuel_not_burned.json
     comment: Fuel per mile of service as buses became electric (Supplementary Note 1)
   - file: results/cost_per_mile.json

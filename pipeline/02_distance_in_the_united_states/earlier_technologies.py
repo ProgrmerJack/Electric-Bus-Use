@@ -3,7 +3,7 @@
 Buses one to six years old, compared within each edition with buses of the same agency, build year and type.
 
 Writes  results/earlier_technologies.json
-Paper   Section 2.2; Fig. 2a; Supplementary Table 2
+Paper   Abstract; section 2.2; Fig. 2a; Supplementary Table 2
 """
 
 import pathlib
