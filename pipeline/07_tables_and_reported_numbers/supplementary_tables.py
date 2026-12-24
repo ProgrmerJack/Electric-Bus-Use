@@ -20,7 +20,7 @@ from text import between, interval, minus, one, percent, percent_with_interval, 
 HEADING = """# Supplementary Tables
 
 Ratios are distance per electric vehicle over distance per comparison vehicle unless stated. Square brackets \
-hold 95% confidence intervals, clustered by agency."""
+hold 95% confidence intervals, clustered by agency unless stated."""
 TRANSPORTATION = 'department_of_transportation'
 NONE = '–'
 IN_WORDS = {6: 'six'}
@@ -547,7 +547,7 @@ def one_week():
         f'{with_interval(alike["hours_on_such_days"])}, speed {with_interval(alike["km_an_hour"])}, distance '
         f'{with_interval(alike["km_per_bus"])} on working days and {with_interval(alike["km_per_bus_on_all_days"])} on all six days; '
         f'the odometers of buses of the same build years give {with_interval(odometers)}. Hours a bus, days in the depot included: '
-        f'{with_interval(alike["hours_per_bus_until_seven_in_the_evening"])} until seven in the evening and '
+        f'{with_interval(alike["hours_per_bus"])} in all, {with_interval(alike["hours_per_bus_until_seven_in_the_evening"])} until seven in the evening and '
         f'{with_interval(alike["hours_per_bus_after_that"])} after that. Days, hours and distance within clusters of lines: '
         f'{variant("built_since_2022_same_cluster_of_lines")}; against diesel and gas buses: '
         f'{variant("built_since_2022_against_diesel_and_gas")}; built since 2018: {variant("built_since_2018")}. Of the '
@@ -1312,7 +1312,7 @@ def ise():
         return f'{thousands(x["miles_per_bus"])} ({x["buses"]})' if x else NONE
 
     return (
-        'Petrol-electric hybrids with drives by ISE, bankrupt in August 2010: miles a year per bus',
+        'Gasoline-electric hybrids with drives by ISE, bankrupt in August 2010: miles a year per bus',
         ['Report year', *columns],
         [[year, *(cell(column, year) for column in columns.values())] for year in years],
         'Number of buses in round brackets. The buses were built by New Flyer and NABI. The model used for bus '
