@@ -3,7 +3,7 @@
 Buses built in 2016-2022, from the 2025 inventory of data.transportation.gov.
 
 Writes  results/in_2025.json
-Paper   Section 2.1; Fig. 1b; Supplementary Note 1; Supplementary Table 1
+Paper   Section 2.1; Table 1; Fig. 1b; Supplementary Note 1; Supplementary Table 1
 """
 
 import pathlib

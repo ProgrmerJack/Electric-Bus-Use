@@ -154,7 +154,7 @@ def finland():
             'Maakunta': mainland,
             'Ajoneuvoluokka': buses,
             'Käyttövoima': lambda text: text == 'Electricity',
-            'Vuosineljännes': lambda text: '2016Q4' <= text and (text.endswith('Q4') or text == '2026Q3'),
+            'Vuosineljännes': lambda text: text >= '2016Q4' and (text.endswith('Q4') or text == '2026Q3'),
         },
     )
     save(

@@ -49,7 +49,6 @@ SAMPLE = {  # first and last day, and days from one to the next
     'newyork': ('2026-10-12', '2026-12-20', 8),
     'madison': ('2026-12-06', '2026-12-20', 1),
 }
-CITIES = ('chicago', 'newyork', 'boston', 'oakland', 'seattle', 'madison')
 A_SPELL = 5  # minutes: shorter spells of a bus on a duty are left out
 NEAR_THE_END = 30  # minutes before the end of a duty: a bus still on it then has finished it
 LATE = 60  # minutes: the first bus seen on a duty later than this after its start is not taken to have begun it
@@ -84,7 +83,8 @@ def read_boston(day):
     feeds = pd.read_csv(io.BytesIO(get(BOSTON)))
     number = int(day.replace('-', ''))
     address = feeds[(feeds.feed_start_date <= number) & (feeds.feed_end_date >= number)].iloc[0].archive_url
-    trips = pd.read_csv(zipfile.ZipFile(io.BytesIO(get(address))).open('trips.txt'), dtype=str)
+    with zipfile.ZipFile(io.BytesIO(get(address))) as timetable:
+        trips = pd.read_csv(timetable.open('trips.txt'), dtype=str)
     d = observatory_reports('boston', day, get_json(OBSERVATORY)['feeds'][OBSERVED['boston']]['dates'])
     begins = pd.Timestamp(day) + pd.Timedelta(hours=8)  # three in the morning in Boston's winter, in UTC
     d = by_trip(d, minutes_since(d.time, begins) + START_OF_DAY.total_seconds() / 60)

@@ -12,7 +12,6 @@ Paper   Abstract; section 2.7; Fig. 5a and b; Supplementary Table 24
 import pathlib
 import sys
 
-
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2]))
 import paths  # noqa: F401  (makes lib/ importable)
 from estimation import fit_ratio, group_id, ratio_leaving_one_out

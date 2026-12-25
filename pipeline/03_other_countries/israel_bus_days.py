@@ -69,7 +69,7 @@ def per_bus(buses, days):
     d['days'], d['hours'], d['km'] = working.size(), working.minutes.sum() / 60, working.km.sum()
     d['late_hours'] = working.late_minutes.sum() / 60
     d['out_at_all'], d['km_on_all_days'] = out.groupby('bus').size(), out.groupby('bus').km.sum()
-    d = d.fillna({name: 0.0 for name in ('days', 'hours', 'km', 'late_hours', 'out_at_all', 'km_on_all_days')})
+    d = d.fillna(dict.fromkeys(('days', 'hours', 'km', 'late_hours', 'out_at_all', 'km_on_all_days'), 0.0))
     d['early_hours'] = d.hours - d.late_hours
     d['working_days'], d['all_days'] = float(days[days.working_day].date.nunique()), float(days.date.nunique())
     d['is_electric'] = d.drive.eq('electric')

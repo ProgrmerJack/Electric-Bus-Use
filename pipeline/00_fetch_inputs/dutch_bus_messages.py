@@ -116,7 +116,7 @@ def positions(packed, date):
     feeder.start()
     names = ['operator', 'bus', 'time', 'x', 'y']
     table = pd.read_csv(
-        process.stdout, sep=' ', header=None, names=names, dtype={c: str for c in names}, on_bad_lines='skip'
+        process.stdout, sep=' ', header=None, names=names, dtype=dict.fromkeys(names, str), on_bad_lines='skip'
     )
     feeder.join()
     process.wait()

@@ -22,7 +22,6 @@ KM_PER_MILE = 1.609344
 FIVE_FLEETS = ('chicago', 'newyork40', 'newyork60', 'sanfrancisco', 'boston')
 AUTUMN_FLEETS = ('oakland', 'santamonica', 'seattle40', 'seattle60', 'madison')
 NOT_AWAY = ('santamonica', 'madison')  # fleets whose electric buses are in long absences no more often than others
-LINKS = ('long_absences', 'kept_in_on_other_days', 'shorter_hours', 'lower_speed')
 ISRAEL = ('against_diesel', 'against_diesel_and_gas', 'same_cluster_of_lines', 'built_since_2022_against_diesel')
 IN_WORDS = {1: 'one', 2: 'two', 4: 'four', 5: 'five', 6: 'six', 7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten'}
 
@@ -1560,12 +1559,12 @@ def claims():
         ),
         (
             "low use about doubles an electric bus's cost per mile for purchase, upkeep and power",
-            1.8 < min(low_use) and max(low_use) < 2.2,
+            min(low_use) > 1.8 and max(low_use) < 2.2,
             'cost_per_mile: own_distance_over_equal_distance',
         ),
         (
             'range explains only part',
-            0 < pooled['range_if_days_are_cut']['low'] and pooled['range_if_duties_cannot_be_split']['high'] < 1,
+            pooled['range_if_days_are_cut']['low'] > 0 and pooled['range_if_duties_cannot_be_split']['high'] < 1,
             'what_holds_the_gap: pooled',
         ),
         (

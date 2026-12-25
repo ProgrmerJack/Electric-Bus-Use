@@ -26,8 +26,7 @@ run pipeline/01_build_data build_fleet_panel clean_state_fleet
 run pipeline/01_build_data read_agency_notes                                             # needs build_fleet_panel
 
 US=pipeline/02_distance_in_the_united_states
-run $US since_purchase in_2025 earlier_technologies age_and_experience fleet_replacement share_of_fleet need_for_electric_buses \
-        state_vehicles
+run $US since_purchase in_2025 earlier_technologies age_and_experience fleet_replacement share_of_fleet need_for_electric_buses
 run $US shortfall                                                                        # needs since_purchase
 run $US cost_per_mile fuel_not_burned                                                    # the first needs both
 
@@ -41,7 +40,7 @@ run $WHY what_holds_the_gap                                                     
 
 run pipeline/05_after_a_maker_fails proterra other_makers ise_drives chicago_proterra_buses dutch_makers toronto fisker
 
-run pipeline/06_other_owners_and_a_rule owners_in_new_york owners_in_massachusetts minimum_mileage_rule
+run pipeline/06_beyond_buses state_vehicles owners_in_new_york owners_in_massachusetts minimum_mileage_rule
 
 run pipeline/07_tables_and_reported_numbers supplementary_tables reported_numbers
 run figures/scripts fig1_distance_since_purchase fig2_technologies_and_countries fig3_where_the_distance_is_lost \

@@ -45,7 +45,7 @@ def notes_by_edition():
         DERIVED / 'inventory_notes_2021_2025.csv.gz',
         dtype={'agency': str},
         keep_default_na=False,
-        na_values={column: '' for column in ('buses', 'active', 'miles', 'built')},
+        na_values=dict.fromkeys(('buses', 'active', 'miles', 'built'), ''),
     )
     totals = pd.read_csv(DERIVED / 'inventory_totals_2021_2025.csv')
     coded = pd.read_csv(CODED / 'agency_notes_on_electric_buses.csv', dtype={'agency': str})

@@ -2,7 +2,7 @@
 
 Code and data for the paper by **Abduxoliq Ashuraliyev** (Independent Researcher, Open Data Initiative, Tashkent, Uzbekistan; ORCID [0009-0003-5482-5526](https://orcid.org/0009-0003-5482-5526)).
 
-**Archive:** Zenodo, doi:[10.5281/zenodo.25578072](https://doi.org/10.5281/zenodo.25578072) · **Code:** [github.com/ProgrmerJack/Electric-Bus-Use](https://github.com/ProgrmerJack/Electric-Bus-Use) · **Version:** 1.2.0
+**Archive:** Zenodo, doi:[10.5281/zenodo.25629808](https://doi.org/10.5281/zenodo.25629808) · **Code:** [github.com/ProgrmerJack/Electric-Bus-Use](https://github.com/ProgrmerJack/Electric-Bus-Use) · **Version:** 1.2.1
 
 Governments count the clean vehicles they buy. This paper measures how far they run. It follows the full-size buses that US transit agencies reported in 21 yearly inventories from 2002 to 2025 and compares electric with combustion buses of the same agency and age. The main findings, with 95% intervals in brackets:
 
@@ -13,7 +13,7 @@ Governments count the clean vehicles they buy. This paper measures how far they 
 | The same for buses built in 2022–2024, by odometer | 0.45 [0.32, 0.63] |
 | The same for city buses built in 2022–2025 in Israel, by odometer | 0.83 [0.80, 0.87] |
 | The same in the United States on measures that other countries' records allow | 0.43–0.51 |
-| The lowest figure on these measures in seven other countries, latest year | 0.71 |
+| The same in seven other countries on these measures, latest year | 0.73–1.27 |
 | Electric buses in service on a weekday in ten US fleets, against other buses; of those built since 2022 | 55% and 80%; 63% |
 | Days in service of electric city buses built since 2022 in Israel, relative to diesel buses of the same operator and build year | 0.99 [0.93, 1.05] |
 | Cost per mile of an electric bus over a diesel bus, at the distances they run and at equal distance | 1.8–2.5 and 0.9–1.2 |
@@ -25,8 +25,6 @@ Governments count the clean vehicles they buy. This paper measures how far they 
 
 The paper also asks what became of buses after their maker failed, was sold or left the market. Its supplement adds the cars of one failed maker, Fisker, and a test of California's minimum mileage for state vehicles.
 
-Version 1.2.0 adds six days of positions of every city bus in Israel, the same measures for the US fleets, the cost per mile, buses built in 2022–2024 and a check by fuel; all earlier results are unchanged. Fig. 4 is new and the former Fig. 4 is now Fig. 5; Supplementary Table 13 is new and later tables move up by one; Fig. 3 has lost its fourth panel and Fig. 1b its row on hydrogen buses. In version 1.1.0 the two topics had moved from the paper to its supplement. Versions 1.0.0 and 1.1.0 carried the earlier title of the paper, “Publicly bought electric buses are underused in the United States”.
-
 ---
 
 ## Quick start
@@ -34,6 +32,7 @@ Version 1.2.0 adds six days of positions of every city bus in Israel, the same m
 All data are in this repository and in the archive (110 MB); nothing else has to be downloaded.
 
 ```bash
+git clone https://github.com/ProgrmerJack/Electric-Bus-Use.git && cd Electric-Bus-Use
 python -m venv .venv && source .venv/bin/activate      # Python 3.12 or later
 pip install -r requirements.txt
 ./run_pipeline.sh                                      # about a minute
@@ -68,7 +67,7 @@ Every script also runs on its own, for example `OMP_NUM_THREADS=4 python pipelin
 4. `pipeline/04_why_buses_stand_still/duties.py`: how much of the shorter days of electric buses lies in the duties they are given.
 5. `pipeline/03_other_countries/israel_bus_days.py`: every city bus of a country, electric against diesel at the same operator.
 6. `pipeline/01_build_data/clean_state_fleet.py` with `lib/state_fleet.py`: California's register, and the faults in it that had to be handled.
-7. `pipeline/06_other_owners_and_a_rule/owners_in_new_york.py`: the cars of governments, private owners and ride-hail drivers.
+7. `pipeline/06_beyond_buses/owners_in_new_york.py`: the cars of governments, private owners and ride-hail drivers.
 
 Each script starts with the question it answers, the files it reads and writes, and the place in the paper where the result appears.
 
@@ -92,11 +91,14 @@ Each script starts with the question it answers, the files it reads and writes, 
 │   ├── 00_fetch_inputs/         downloads (not needed for a rerun; new files go to data/fresh/)
 │   ├── 01_build_data/           21 yearly inventories → one panel; the agencies' notes; state vehicles
 │   ├── 02_distance_in_the_united_states/
-│   ├── 03_other_countries/
+│   │                            buses since purchase and in 2025, earlier technologies, cost, carbon
+│   ├── 03_other_countries/      national statistics, odometers, and buses followed in Israel and the Netherlands
 │   ├── 04_why_buses_stand_still/
-│   ├── 05_after_a_maker_fails/
-│   ├── 06_other_owners_and_a_rule/
+│   │                            absences, hours, duties, range, recorded reasons
+│   ├── 05_after_a_maker_fails/  Proterra and the makers it is compared with
+│   ├── 06_beyond_buses/         state vehicles in California, electric cars by owner, the minimum mileage
 │   └── 07_tables_and_reported_numbers/
+│                                the supplementary tables; the numbers of the text against the results
 ├── figures/scripts/             one script per figure; figures/output/ holds each as PDF and PNG
 ├── results/                     one JSON file per script, and the supplementary tables
 ├── data/                        see data/README.md
@@ -104,7 +106,10 @@ Each script starts with the question it answers, the files it reads and writes, 
 │   ├── extracts/                what was kept of sources too large to ship
 │   ├── coded/                   tables entered by hand from documents
 │   └── derived/                 built by stage 01
-└── docs/FINDINGS.md             reported numbers with their sources (written by stage 07)
+└── docs/
+    ├── FINDINGS.md              reported numbers with their sources (written by stage 07)
+    └── choices_and_corrections.md
+                                 what was decided or corrected in the data, and where in the code
 ```
 
 ## From the code to the paper
@@ -117,7 +122,7 @@ Folders are given by their number. Each script writes the result file of the sam
 | Fig. 1b, Supplementary Table 1 (subgroups in 2025) | `02/in_2025.py` |
 | Supplementary Table 29 (age, experience) | `02/age_and_experience.py` |
 | Abstract, Fig. 2a, Supplementary Table 2 (gas, hybrid, hydrogen) | `02/earlier_technologies.py` |
-| Abstract, Fig. 2b, Supplementary Table 3 (national statistics) | `03/national_statistics.py` |
+| Fig. 2b, Supplementary Table 3 (national statistics) | `03/national_statistics.py` |
 | Abstract, Fig. 2b, Supplementary Fig. 1, Supplementary Tables 4–6 (odometers of single buses) | `03/finland_and_us_odometers.py`, `03/denmark_odometers.py`, `03/israel_odometers.py` |
 | Abstract, Fig. 4, Supplementary Table 13 (six days in Israel and the same measures in US cities) | `03/israel_bus_days.py`, `04/same_clock.py` |
 | Fig. 3a, Supplementary Tables 7, 8, 10 and 12 (days, hours, speed) | `04/bus_positions.py`, `04/speed_needed.py`, `03/netherlands_bus_days.py` |
@@ -132,7 +137,7 @@ Folders are given by their number. Each script writes the result file of the sam
 | Supplementary Figs. 2 and 3, Supplementary Tables 21, 22 and 33 (other makers, who supplied parts, ISE) | `05/other_makers.py`, `05/ise_drives.py` |
 | Supplementary Figs. 2 and 3, Supplementary Table 23 (Ebusco, Van Hool) | `05/dutch_makers.py` |
 | Supplementary Fig. 2, Supplementary Table 34 (Fisker) | `05/fisker.py` |
-| Abstract, Fig. 5a and b, Supplementary Table 24 (state vehicles in California) | `02/state_vehicles.py` |
+| Abstract, Fig. 5a and b, Supplementary Table 24 (state vehicles in California) | `06/state_vehicles.py` |
 | Abstract, Fig. 5c, Supplementary Tables 25 and 26 (electric cars in New York by owner) | `06/owners_in_new_york.py` |
 | Fig. 5c, Supplementary Table 26 (electric cars in Massachusetts) | `06/owners_in_massachusetts.py` |
 | Supplementary Fig. 4, Supplementary Table 35 (the minimum mileage) | `06/minimum_mileage_rule.py` |
@@ -141,31 +146,6 @@ Folders are given by their number. Each script writes the result file of the sam
 | Supplementary Note 1 (fuel not burned) | `02/fuel_not_burned.py` |
 | Abstract, Discussion (miles, diesel, carbon, buses needed), Supplementary Table 30 | `02/shortfall.py`, `03/finland_and_us_odometers.py` |
 | Supplementary Table 27 (editions of the inventory) | `01/build_fleet_panel.py` |
-
-## Choices and corrections that affect results
-
-| Choice | Where |
-|---|---|
-| A retired bus counts as one that runs nothing; buses bought are counted over all build years of an agency, maker and technology, because build years are relabelled between editions | `lib/fleets.py`, `since_purchase` |
-| Active buses without mileage are a missing report; no active bus and no mileage is a true zero | `01/build_fleet_panel.py`, `main` |
-| Buses on renewable diesel filed as "Other", and hybrids filed as diesel, are put in their class | `01/build_fleet_panel.py`, `classify` |
-| New York City, 2025: articulated buses listed twice, and miles since delivery filed as miles of the year | `01/build_fleet_panel.py`, `correct_new_york_2025` |
-| Los Angeles, 2025: an implausible record for Proterra buses; results are given with and without it | `05/proterra.py`, `los_angeles_record` |
-| A day of bus positions begins at three in the morning, cut by time stamps (in Chicago it is the calendar day) | `00/us_bus_positions.py`, `00/us_bus_positions_2026.py` |
-| A bus is in service on a day with at least 30 minutes of positions; an absence is long from 14 days (also tried: 7 and 30) | `lib/positions.py`, `04/long_absences.py` |
-| Days in service are the days outside long absences times the share of these on which the bus goes out, so that all links of the chain multiply. Dividing the days by differences instead would give long absences 56% of the gap in distance, not 39% | `04/long_absences.py`, `held_by_long_absences`; `04/what_holds_the_gap.py`, `long_absences_by_differences` |
-| A duty is the "block" of the timetable: what one vehicle does between leaving the depot and coming back. The first bus seen on it has begun it. What it holds is what all buses together ran on it that day; the timetable's own times give the same picture | `00/us_bus_duties.py`; `04/duties.py` |
-| To test range, agencies are sorted by their combustion buses' mileage in 2017–2020, not in the years of the ratio | `04/what_holds_the_gap.py`, `by_length_of_duties` |
-| Proterra's earlier trend is fitted to the years before the failure only | `05/proterra.py`, `beyond_the_trend` |
-| The electric buses needed in place of all combustion buses follow from miles per bus of any age in 2025, not from the ratio since purchase, which compares buses of equal age | `02/shortfall.py`, `fleet_to_replace` |
-| Single makers in Finland have one to six operators, so no interval is given | `03/finland_and_us_odometers.py`, `by_maker` |
-| California's register: the edition of 2021 repeats the mileage of 2020, that of 2019 mostly repeats 2018, and seven more agency-years hold lifetime readings; none of these is used | `lib/state_fleet.py`, `01/clean_state_fleet.py` |
-| State vehicles for patrol, emergencies and fire are left out; plug-in hybrids count as vehicles with an engine | `lib/state_fleet.py`, `02/state_vehicles.py` |
-| Israel's six days: only buses built in 2022–2025 are compared one by one, and the electric buses built before are shown apart; beside them stand all US electric buses followed and, alone, those built since 2022. Without this the US figures would hold pilots of 2019–2021 that Israel's leave out | `03/israel_bus_days.py`, `04/same_clock.py` |
-| New York: the region follows from the county of the station, because the field in the source is wrong for electric cars; police models are left out | `00/new_york_inspections.py`, `06/owners_in_new_york.py` |
-| New York: the state and local governments are one group, because the marks that tell them apart are not reliable; Teslas are shown apart, because seven in ten private electric cars but hardly any public ones are Teslas | `06/owners_in_new_york.py` |
-| Massachusetts: the census gives neither make nor body type, and patrol cars are among the others, so only the ratio of private cars is used. What the same comparison does to New York's government cars, where both are known, is shown beside it. The edition of 2026 mostly repeats that of 2025 and is not used | `06/owners_in_massachusetts.py`; `06/owners_in_new_york.py`, `as_in_massachusetts` |
-| The rule on minimum mileage is tested at two lines, the minimum and three-quarters of it, with every pair of consecutive usable editions; a vehicle also passes with 125 days of use, which the register does not hold. The rule became stricter by January 2025, so the last pair is also reported alone | `06/minimum_mileage_rule.py` |
 
 ## Reproduction
 
@@ -181,7 +161,7 @@ Random draws (resampling, shuffling) use fixed seeds.
 
 > Ashuraliyev, A. Counting US electric buses hides how little they run (2026).
 >
-> Data, results and code: Ashuraliyev, A. Counting US electric buses hides how little they run: data, results and code, version 1.2.0. Zenodo (2026). https://doi.org/10.5281/zenodo.25578072
+> Data, results and code: Ashuraliyev, A. Counting US electric buses hides how little they run: data, results and code, version 1.2.1. Zenodo (2026). https://doi.org/10.5281/zenodo.25629808
 
 ## Licence
 

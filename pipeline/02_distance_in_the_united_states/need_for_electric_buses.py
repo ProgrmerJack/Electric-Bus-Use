@@ -3,7 +3,7 @@
 It could if its combustion buses alone cover the vehicles it operates at peak, with 20% to spare.
 
 Writes  results/need_for_electric_buses.json
-Paper   Section 2.5; Supplementary Note 1; Supplementary Tables 15 and 16
+Paper   Section 2.5; Table 1; Supplementary Note 1; Supplementary Tables 15 and 16
 """
 
 import pathlib

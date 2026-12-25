@@ -21,7 +21,7 @@ manifest:
   - file: results/earlier_technologies.json
     comment: Gas, hybrid, battery and hydrogen buses against diesel (abstract, Fig. 2a, Supplementary Table 2)
   - file: results/national_statistics.json
-    comment: Official statistics of six countries (abstract, Fig. 2b, Supplementary Table 3)
+    comment: Official statistics of six countries (Fig. 2b, Supplementary Table 3)
   - file: results/finland_and_us_odometers.json
     comment: Odometers in Finland and the United States (abstract, Fig. 2b, Supplementary Fig. 1, Supplementary Table 4)
   - file: results/denmark_odometers.json
